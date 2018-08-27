@@ -6,6 +6,8 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 
 2. Familiarize yourself with the [class repo](https://github.com/rebleo/infoWeb2018) (website) and this wiki. We will go over the syllabus in detail during tomorrow’s class. 
 
+3. Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/). Make you have it installed on your machine before class tomorrow
+
 #### Class 02 - August 30
 * Intro to Course, Class Participants & Instructor   
 * What is the WWW
