@@ -7,3 +7,12 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 2. Familiarize yourself with the [class repo](https://github.com/rebleo/infoWeb2018) (website) and this wiki. We will go over the syllabus in detail during tomorrow’s class. 
 
 #### Class 02 - August 30
+* Intro to Course, Class Participants & Instructor   
+* What is the WWW
+* GitHub, Markdown + the Class Wiki
+* Working with Text Editors + creating html, .css + .js files
+
+###### Assignment:
+* Read: As We May Think - Vanneaver Bush
+* Read: Long Live the Web - Tim Berners-Lee
+* Share: Write 1 - 3 paragraphs in response to the readings.
