@@ -11,8 +11,9 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 #### Class 02 - August 30
 * Intro to Course, Class Participants & Instructor   
 * What is the WWW
+* What is [Sublime](https://www.sublimetext.com/)
 * GitHub, Markdown + the Class Wiki
-* Working with Text Editors + creating html, .css + .js files
+* Working with Text Editors + creating an HTML file
 
 ###### Tools:
 * [Markdown Editor](https://stackedit.io/)
