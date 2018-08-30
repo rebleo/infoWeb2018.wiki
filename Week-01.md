@@ -59,7 +59,7 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 
 * Lacore, Kasey E.
 
-* Logerfo, Hannah R.
+* Logerfo, Hannah R.- asdfljasdlf;jsadfja
 
 * Moore-Gillon, Katherine L.
 
