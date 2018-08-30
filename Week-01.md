@@ -14,6 +14,16 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 * GitHub, Markdown + the Class Wiki
 * Working with Text Editors + creating html, .css + .js files
 
+###### Tools:
+* [Markdown Editor](https://stackedit.io/)
+* [Markdown Cheat Sheet](https://www.google.com/search?hl=en&q=markdown%20cheat%20sheet)
+##### Resources:
+* [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
+  1. Introducting HTML
+  2. Basic Page Structure
+  3. Formatting Page Content
+* [W3 Schools - HTML](https://www.w3schools.com/html/default.asp)
+
 ###### Assignment:
 * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vanneaver Bush
 * Read: [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners-Lee
