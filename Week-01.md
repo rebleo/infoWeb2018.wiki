@@ -83,6 +83,7 @@ Personally, I found the Tim Berners-Lee article a lot more interesting.  This ar
 * Santos, Leonardo C.
 
 * Shinozuka, Theodore
+
 In the piece by Vannevar Bush, I found his discussion of camera technology interesting. His thoughts about a small, forehead-mounted camera combined with specially marked glasses is particularly prescient. The forehead-mounted camera is like a GoPro or similar products, and the glasses is like Google Glass. A stranger modern parallel is the method of using your head movements to direct the camera. When I read this, I first thought of the Joint HelmetMounted Cueing System, a special helmet that some pilots in military aircraft wear that allows them to control the direction of their weapons simply by turning their head and looking at the target. It also reminds me of the helmets in the new F-35 fighter jet, with a projector, visor-mounted screen, and computer that enable the wearer to do things like look through the bottom of the aircraft, with cameras mounted around the fuselage that provide video feeds to the screen in the pilot's visor.
 
 For the Tim Berners-Lee article, I found his mention of China's demand for a censored version of Google to be very topical. When this article was written back in 2010, China was simply making a demand of Google, but just recently, it was discovered that Google themselves are developing a censored version of its search engine specifically for use in China. This is certainly not a positive connection to make, but an interesting one nonetheless.
