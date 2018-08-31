@@ -66,6 +66,9 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 * Nguyen, Johnny
 
 * Claire Nunez:   
+Honestly, it is difficult for me to imagine the world in 1945 as Vanneaver Bush describes it.  Every morning, I wake up and I can check my email, texts, calls, social media accounts— all within a five minute span.  It is so easy for me to forget that communication was once so difficult.  Bush wrote, “The world has arrived at an age of cheap complex devices of great reliability; and something is bound to come of it.” Something definitely did come of it— an easier way to communicate. We now have so many devices that are made relatively cheaply and quickly.  We have so much processing power in the palms of our hands that in 1945, was really just used for war. It is fascinating to read about Bush’s thoughts on future technology and to see how it has actually progressed.
+
+Personally, I found the Tim Berners-Lee article a lot more interesting.  This article was written in 2010, but he foreshadows some issues that we faced rather recently.  When Berners-Lee talks about how social media takes your information and creates databases, it is almost as if he saw Mark Zuckerburg sitting in front of Congress in 2018.  I found the whole discussion on new neutrality very pertinent.  I work at Consumer Reports and we fight for net neutrality constantly through our advocacy teams so this whole part of the article was very interesting to me. I am always in meetings about our campaigns on this. Overall, I was a fan of this article and it really provided me with a lot of insight on the Web. 
 
 * Palamara, Anthony
 
