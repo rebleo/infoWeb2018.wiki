@@ -65,7 +65,7 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 
 * Nguyen, Johnny
 
-* Nunez, Claire E. 
+* Claire Nunez:   
 
 * Palamara, Anthony
 
