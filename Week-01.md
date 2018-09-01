@@ -37,6 +37,15 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 
 * Bulfamante, Mariano
 
+# As We May Think Response
+
+In response to the reading of “As We May Think” by Vannevar Bush, I started to draw my own parallels to today from Bush’s 1945 thinkings. The main thought I had while reading about the expansion of human knowledge, rather than expansion of senses like touch, hearing, and seeing that has already been accomplished so far, is artificial intelligence. A.I. is kind of the answer to that line of thinking - but almost inverse. The AI companies of today have developed technological programs, or beings, that can interpret massive amounts of data by just feeding it new information over and over and then making it process that information and come to is own conclusions (with their guidance) on how its all connected. Bush, from what I understand from the article, wanted to send all that data to the human, rather than making the robot do the learning. To have the ability to send the data directly to the humans, rather than waiting for some sort of medium to carry and store the information and then pass it along is absolutely bonkers and amazing to me. But in any way, there has to be some sort of medium that gather out the information that we don’t have and deliver it to us…right?
+
+  
+# Long Live the Web Response
+
+In response to the reading of “Long Live the Web” by Tim Berners-Lee, I really connected with the ideas about the ability of the Internet and Internet access. Being a New Media and Digital Design major and working as an Administrator/Marketing Specialist for a real estate company, I am not 3 steps away from a computer that is connected to the Internet. For both school and work, having a connected, fully-abled computer is an absolute necessity. Now people will argue that all of which was done without use of the Internet but I would like to challenge that. How, in my particular example, can a student have the major of New Media and *Digital* Design without the Internet, in which the *Digital* comes from? It is no more the era that there is the option to work with or without computers but the necessity because the Internet has forever changed the way we work, go to school, interact, live. That thought might seem critical of the Internet but rather a show of its importance in our lives, an importance that I quite fondly like.
+
 * Cavan, Kaylin 
 
 * Cimato, Isabella M. 
