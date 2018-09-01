@@ -35,7 +35,7 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 
 * Akhand, Sumaia
 
-* Bulfamante, Mariano
+* Mariano Bulfamante
 
 # As We May Think Response
 
