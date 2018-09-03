@@ -99,6 +99,10 @@ For the Tim Berners-Lee article, I found his mention of China's demand for a cen
 
 * Slattery, Ryan T.
 
+Vannevar Bush’s 1945 article, “As We May Think,” raised the question of what the future of technology held for us. I am always astounded to look back in the past and see how many advances we have made through our own human intelligence. Music stored on records and wax discs have evolved into MP3 and WAV files. Photography and Film have advanced their technologies to use different lenses and digital film technologies. It even makes me think about the more recent past, looking at the improvements of artificial intelligence and video game technology. My very first gaming system was a Sega Saturn, and the quality of gaming systems have improved a ton over the 20 year period between the release of that same system and today's systems. Information can be transmitted through faster means as well. The waiting time of receiving information for humans has decreased exponentially, especially with the invention of the internet.
+
+Tim Berners-Lee raises very interesting points about the web in his article. The web is a relatively new entity in technology, only being around for less than 30 years. Yet, Government and Corporate interests already have a stranglehold on how people use the web. Human rights violations occur almost everyday (just say hello to the FBI and NSA looking at you through your webcam) and large social media websites are harnessing information from their users and selling it. Cable companies and corporations alike slow and restrict internet access for individuals to try to market their products or compete with others. The big decentralized sandbox of the web, along with the tools that people have to use it, are slowly being taken from the people’s hands.
+
 * Smith, Rachel M.
 
 * Truelson, Hannah C.
