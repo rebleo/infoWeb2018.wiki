@@ -75,6 +75,9 @@ In response to the reading of “Long Live the Web” by Tim Berners-Lee, I real
 * Logerfo, Hannah R.- asdfljasdlf;jsadfja
 
 * Moore-Gillon, Katherine L.
+In my opinion, Vannevar Bush’s essay, As We May Think, is a fascinating record of the road to today’s technology. The way Bush describes developing technologies as though they are an extension of the human mind was something I had not carefully thought about before. But a lot of technology aligns with how our brains work. For example, storing data alphabetically is not the same as how our brain stores it, which is through association. It seemed to me that there was also some emphasis on accessibility. That is, the more accessible we can make technology, the better off we will be. I think that’s a really interesting point, because while technology is still evolving, some people are excluded from those changes (whether it’s due to censorship, financial issues or something else). 
+
+Tim Berners-Lee also emphasized the web as a decentralizing and democratizing entity. That is particularly interesting especially for me as a journalism major, as I know that media gatekeeping is an issue and access to information is not universal. I thought it was interesting that the originator of the web is still emphasizing the importance of its decentralization, especially in our current political climate. It’s definitely critical to explore power dynamics within this new kind of world that is the web and  I thought Lee did a good job of discussing that. The idea that all these incredible mediums for storing information are coming up is great. However, when only certain people get to access information and others are restricted from accessing information, it becomes a problem. 
 
 * Nguyen, Johnny
 
