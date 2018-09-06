@@ -7,8 +7,8 @@
   * HTML Elements/Tags
   * HTML + Images
 
-###### [**Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week02/week2.pdf)
-####### addendum: If you are running Python 3.0+ the command prompt for [running a local HTTP server](https://stackoverflow.com/questions/7943751/what-is-the-python-3-equivalent-of-python-m-simplehttpserver) is: python -m http.server
+##### [**Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week02/week2.pdf)
+###### addendum: If you are running Python 3.0+ the command prompt for [running a local HTTP server](https://stackoverflow.com/questions/7943751/what-is-the-python-3-equivalent-of-python-m-simplehttpserver) is: python -m http.server
 
 ##### Resources:
 * MDN - [Installing Python on Windows Machine](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server#Running_a_simple_local_HTTP_server)
