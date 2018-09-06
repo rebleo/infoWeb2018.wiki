@@ -160,4 +160,8 @@ Tim Berners-Lee raises very interesting points about the web in his article, and
 
 * Truelson, Hannah C.
 
+1. Written just months after the official end of World War II, Vannevar Bush's article "As We May Think" is a fascinating window into the mindset of scientists and the advancement of scientific thought after the war's end. Bush advocates for the continual development of science and technology for knowledge's sake, rather than for the gratification seeing an immediate outcome of scientific advancement (as many scientists devoted their time and thought to war efforts). Bush sees the importance of developing science and technology to give to the people of the present and the future; of developing technology that my seem "useless", but in fact is the start of something new. I enjoyed reading Bush's thoughts on the "modern" technology of the mid-20th century, and his thoughts on how technology might progress throughout time. I also think his message resonates even today; we should focus on the development and pursuit of new scientific and technological endeavors not for its immediate results, but for what it can pave the way for.
+
+2. 
+
 * Wu, Yuxuan
