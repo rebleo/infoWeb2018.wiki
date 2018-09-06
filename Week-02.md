@@ -9,6 +9,7 @@
 
 ##### Resources:
 * Dan Shiffman [HTML Tutorial](https://www.youtube.com/watch?v=URSH0QpxKo8)
+* Dan Shiffman [Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY)
 * Wired [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
 
 ##### Assignment:
