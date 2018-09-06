@@ -10,7 +10,7 @@
 ###### [**Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week02/week2.pdf)
 
 ##### Resources:
-* MDN - [Local Servers](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server)
+* MDN - [Installing Python on Windows Machine](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server#Running_a_simple_local_HTTP_server)
 * MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * MDN - [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images)
 * W3 Schools - [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
