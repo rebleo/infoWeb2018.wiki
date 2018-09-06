@@ -8,9 +8,9 @@
   * HTML + Images
 
 ##### Resources:
-* Dan Shiffman [HTML Tutorial](https://www.youtube.com/watch?v=URSH0QpxKo8)
-* Dan Shiffman [Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY)
-* Wired [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
+* W3 Schools [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
+* Wired - [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
+* Josh Buchea - [HTML HEAD](hhttps://github.com/joshbuchea/HEAD)
 
 ##### Assignment:
 * Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
