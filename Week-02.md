@@ -17,6 +17,6 @@
 ##### Assignment:
 * Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
 * Using the sample code from class + basic HTML structure + styling create a webpage that responds to the reading. You can use a quote, image, or concept you would like to illustrate. 
-* [Share](https://github.com/rebleo/infoWeb2018/wiki/Week-02#student-work): Please take a screen shot of your webpage, post it online somewhere and post a link to the image on the wiki. If you have web experience, host the webpage + post a link instead so we can visit it!
+* [Share](https://github.com/rebleo/infoWeb2018/wiki/Week-02#student-work): Please take a screen shot of your webpage, post it online + post a link to the image on the wiki. If you have web experience, host the webpage + post a link so we can visit it!
 
 ###### Student Work:
