@@ -11,7 +11,7 @@
 Addendum: 
 * If you are running Python 3.0+ the command prompt for [running a local HTTP server](https://stackoverflow.com/questions/7943751/what-is-the-python-3-equivalent-of-python-m-simplehttpserver) is: python -m http.server
 * [Installing Python on Windows Machine](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server#Running_a_simple_local_HTTP_server)
-* [List of Windows command prompt to Mac Unix translations](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
+* [List of Windows command prompt to Unix (Mac OS) translations](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
 
 ##### Resources:
 * MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
