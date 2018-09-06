@@ -2,10 +2,10 @@
 * Web Dev Work Flow: _assets + Directories
 * Running a Local Server
 * The Browser as Creative Tool
-* Living Coding!
- * HTML Architecture
- * HTML Elements/Tags
- * HTML + Images
+* Living Coding, File Path + Local Server Exercise:
+  * HTML Architecture
+  * HTML Elements/Tags
+  * HTML + Images
 
 ##### Assignment:
 * Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
