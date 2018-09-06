@@ -12,14 +12,15 @@
 * MDN - [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images)
 * W3 Schools - [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
 * Wired - [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
-* Josh Buchea - [HTML HEAD](hhttps://github.com/joshbuchea/HEAD)
+* Josh Buchea - [HTML HEAD](https://github.com/joshbuchea/HEAD)
 
 ##### Assignment:
-* Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
+* Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud, 1993
 * Using the sample code from class + basic HTML structure + styling create a webpage that responds to the reading. You can use a quote, image, or concept you would like to illustrate. 
 * [Share](https://github.com/rebleo/infoWeb2018/wiki/Week-02#student-work): Please take a screen shot of your webpage, post it online + post a link to the image on the wiki. If you have web experience, host the webpage + post a link so we can visit it!
 
 ###### Student Work:
+Fix your name so it's more "human readable"
 * Akhand, Sumaia
 
 * Bulfamante, Mariano
