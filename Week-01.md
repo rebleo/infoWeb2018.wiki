@@ -31,7 +31,7 @@ Due to a scheduling conflict I will not be able to make it to class today. Pleas
 * [Share](https://github.com/rebleo/infoWeb2018/wiki/Week-01#student-work): Write 1 - 3 paragraphs in response to the readings.
 
 ###### Student Work:
-* Rebecca - Here is some sample text. 
+* Rebecca - ;alkdjfal;kdjfa;lsdjfasl;djfa;lsdjas;ldjfasl;dfjas;ldfjas;ldkfjas;ldkfjasd;lfkjasd;lkfjasd
 
 * Sumaia Akhand: 
 
@@ -52,11 +52,6 @@ In response to the reading of “Long Live the Web” by Tim Berners-Lee, I real
 
 * Cavan, Kaylin 
 
-After reading Vannevar Bush’s “As We May Think”, I was especially intrigued by Bush’s mentions of “dry photography” since I took darkroom photography in high school. Bush explains that “the process is now slow but someone may speed it up” and how it would be much easier “to be able to snap the camera and look at the picture immediately”, which I think is something that we take for granted today with our cell phones. Bush’s discussion of photography sparked the thought in me of what the world would be like if photography had not made its significant advancements. While reading the rest of Bush’s piece, it was refreshing to hear his hopes and dreams for technology we have today, such as the picture-capturing eyeglasses and voice-to-text that is now in most phones today. Throughout the article it was hard to not feel inspired that since so much has been accomplished since this publication, there is still so much more in store for advancements in technology. 
-
-Tim Berners-Lee’s “Long Live the Web” provides the reader with a call to protect the Web and preserve its universality. Since I have very little computer programming experience I really appreciated this reading and it allowed me to better understand the important difference between the Web and the Internet. In addition, since this article was written in 2010, it’s as if Berners-Lee foresaw the scandals of Facebook and the repeal of net neutrality. It seems as though now more than ever the Web should be universal and accessible to anyone so that the world can be connected and make advancements together. The Internet and the Web is often something that many can take for granted since it is used everyday by millions of people, however as Berners-Lee states, “the goal of the Web is to serve humanity” and through the Web great things can be accomplished, as long as its universality is protected and preserved. 
-
-
 * Cimato, Isabella M. 
 
 * Connelly, Michaela M. 
@@ -75,15 +70,19 @@ Tim Berners-Lee’s “Long Live the Web” provides the reader with a call to p
 * Hong, Yiyang
 
 * Huelskamp, Isabel M.
+As We May Think- Vannevar Bush, 1945
+In the opening paragraph of As We May Think, Bush claims that in the past, inventions primarily allowed people to complete physical tasks with ease.  However, when he wrote his article, Bush found that for the first time, inventions allowed for the accumulation of knowledge.   What immediately stood out to me was the need to recognize the context and time period.  If As We May Think was written over 70 years ago, why is it relevant today, and what can we take away from it?  After reading the article, these answers became clear.    
+Towards the beginning, Bush brings up cameras.  He discusses the process of developing photos.  However, he does more than just that.  Bush’s ability to recognize the gap in his current technology and see where it will head is incredible.  He says “Often it would be advantageous to be able to snap the camera and to look at the picture immediately.”  This struck me because, we can do exactly that now.  Not just with cameras, but especially with phones.   
+Then he moves from photos to words, saying “To make the record, we now push a pencil or tap a typewriter. Then comes the process of digestion and correction, followed by an intricate process of typesetting, printing, and distribution.”  This sentence stood out to me because although certain technologies and their subsequent processes are always evolving, there are certain methods for digesting information that we will likely keep forever.  Typesetting is not the same today, but we still need to edit our work and publish it somehow.  This goes along with the fact that your research has to reach people for it to make a difference.  Inventions have to be more than just a valuable function to be successful.  Business start-ups often fail, but not always because the idea is bad.
+	Another pattern that I noticed was that I did not recognize the names of many of the devices he mentioned.  The Vocoder and memex are two examples.  This makes me wonder: which technologies that are so familiar to us today, will be obsolete in 70 years?  
+
+Long Live the Web- Tim Berners-Lee, 2010
+Long Live the Web is a significant article because it is written by the creator of the web.  Due to this, we are able to understand his initial aims for the web and what he wants to keep in mind for the future.  Berners-Lee reveals his goal “the simple setup demonstrated a profound concept: that any person could share information with anyone else, anywhere.”  When Berners-Lee wrote this article, 20 years had passed since the start of the web.  Since then, it has been eight more.  A lot has changed in that timeframe.  Many students today can not remember the world without it.  Many people would struggle without it in their everyday lives.  However, this large timeframe has also made room for corruption.  “Why should you care? Because the Web is yours. It is a public resource on which you, your business, your community and your government depend. The Web is also vital to democracy, a communications channel that makes possible a continuous worldwide conversation. The Web is now more critical to free speech than any other medium.”  Many millennials are using the web as their way to voice their opinions.  For the most part that is good but there can be dangerous posts.  Overall, the Web’s principles need to remain intact, not just to protect what has been established already, but to protect what’s to come.  
+In one section of the article, Berners-Lee says that the web was crucial to the success of so many businesses.  Amazon is one of them, they needed no permission, and did not have extraneous expenses, which allowed it to grow.  Now it’s even bigger than it was in 2010.  Another point that I had never thought about was the distinction between the internet and the web.  “The separation of layers is crucial for innovation.  The ISP could determine every URI that any customer was browsing. The ISP could then create a profile of the sites the user went to in order to produce targeted advertising.”  I do find targeted advertising a little scary.  Personally, if I am going to buy something online, I will, but I don’t like the constant reminders.  Berners-Lee ends with “The goal of the Web is to serve humanity. We build it now so that those who come to it later will be able to create things that we cannot ourselves imagine.”  Undoubtedly, the web has a lot of beneficial aspects.  I don’t think that it always serves humanity though.  
 
 * Jaenichen, Evan M.
 
 * Lacore, Kasey E.
-
-As a photographer, I found that the most compelling part of Vannevar Bush’s article was the section on the development of camera technology.  He begins this section with the line “A record if it is to be useful to science, must be continuously extended, it must be stored, and above all it must be consulted.” The most intriguing aspect of his discussion of camera technology is how it must be continuously extended in order to remain useful. Bush goes into several examples of how the inconveniences of older cameras led to the creation of new technologies. As a photographer, I don’t often think about what specific advancements could come from my current camera model. After describing an outdated camera process, Bush says that “It would be a brave a man who would predict that such a process would always remain clumsy, slow and fault in detail.” Although I don’t often think of where camera technology can go from here, I do know that in my lifetime it will likely change drastically. 
-
-I find it surprising that I did not know the name “Tim Berners-Lee” prior to reading this article. Berners-Lee states that people seem to view the web as though it were a part of nature- it’s so thoroughly integrated into our lives that we expect it to be available at any moment, and trust that it will be that way forever. I think the most compelling part of this article was when he refers to apps as “closed worlds.” It’s always been odd to me that apps often require internet access but are still closed off from the rest of the web. I was most surprised by the way that Berners-Lee is wholly against the closed-off-ness of apps. However, he does make a convincing argument that the closed off nature of apps prevents them from access the same diversity and growth of the web. 
-
 
 * Logerfo, Hannah R.- asdfljasdlf;jsadfja
 
