@@ -72,6 +72,8 @@
 
 * Smith, Rachel M.
 
+It's actually very interesting to me that I would see this reading again. I read this in one of the first classes for my Digital Storytelling course last fall. What I enjoy so much about this reading is that it doesn't describe and explain the uses of comics in literary form but actually using comics. Comics use imagery as language and employ pretty simple and abstract icons to tell a story. One of my favorite points made in chapter two is how readers often respond just as much or even more to a cartoon image as they do to a realistic one. One of the points made is that when our eyes see a realistic image of someone else's face, our minds see it as that -- someone else. But when we see something as abstract as a smiley or frown face, a circle with two dots and a curved line, we still recognize it as a human face, and even identify with it. We see ourselves in these simple cartoons because our minds are so incredible at piecing together little bits of abstract information.
+
 * Truelson, Hannah C.
 
 * Wu, Yuxuan
