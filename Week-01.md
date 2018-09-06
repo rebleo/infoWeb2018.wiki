@@ -52,6 +52,11 @@ In response to the reading of “Long Live the Web” by Tim Berners-Lee, I real
 
 * Cavan, Kaylin 
 
+After reading Vannevar Bush’s “As We May Think”, I was especially intrigued by Bush’s mentions of “dry photography” since I took darkroom photography in high school. Bush explains that “the process is now slow but someone may speed it up” and how it would be much easier “to be able to snap the camera and look at the picture immediately”, which I think is something that we take for granted today with our cell phones. Bush’s discussion of photography sparked the thought in me of what the world would be like if photography had not made its significant advancements. While reading the rest of Bush’s piece, it was refreshing to hear his hopes and dreams for technology we have today, such as the picture-capturing eyeglasses and voice-to-text that is now in most phones today. Throughout the article it was hard to not feel inspired that since so much has been accomplished since this publication, there is still so much more in store for advancements in technology. 
+
+Tim Berners-Lee’s “Long Live the Web” provides the reader with a call to protect the Web and preserve its universality. Since I have very little computer programming experience I really appreciated this reading and it allowed me to better understand the important difference between the Web and the Internet. In addition, since this article was written in 2010, it’s as if Berners-Lee foresaw the scandals of Facebook and the repeal of net neutrality. It seems as though now more than ever the Web should be universal and accessible to anyone so that the world can be connected and make advancements together. The Internet and the Web is often something that many can take for granted since it is used everyday by millions of people, however as Berners-Lee states, “the goal of the Web is to serve humanity” and through the Web great things can be accomplished, as long as its universality is protected and preserved. 
+
+
 * Cimato, Isabella M. 
 
 * Connelly, Michaela M. 
