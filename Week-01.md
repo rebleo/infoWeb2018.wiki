@@ -71,6 +71,16 @@ In response to the reading of “Long Live the Web” by Tim Berners-Lee, I real
 
 * Halasinski, Erinn F.
 
+As We May Think - 
+Dr. Vannevar Bush discusses his predictions in technology of the future. He wrote this article in July of 1945, right before World War II ended. As a scientific researcher, he is accustomed to using the most up to date technology while constantly reflecting on how it can be improved. The predictions he writes about are all advances that would make his life a little easier. 
+
+Bush makes several predictions for the potential advances of photography. He writes about a futuristic person wearing a camera the size of a walnut on their forehead and working from the push of a button that they hold in their hand. As he described the walnut, I pictured a person wearing a GoPro. It's interesting how Bush describes using this device in the lab and being able to quickly snap photos of his work. I associate GoPros today with adventures, sports, and youtube videos. People won't normally buy a GoPro to take pictures of what they're doing around the office. For most of the population, the use of a GoPro is not an everyday experience. However, most people do have their phone with them at all times. In a science lab, it would be helpful to snap photos of work that one is doing so they can review them later. I was struck by Bush's comment, "Often it would be advantageous to be able to snap the camera and to look at the picture immediately.”. It is so convenient to take a picture and immediately look at it to see if I enjoy it or not. Toward the end of the article, Bush writes about trails connecting similar thoughts so that a scientist could easily find what they are looking for. Google is this. You can search for anything and find millions of trails off of one search term. He comments, "the chemist, struggling with the synthesis of an organic compound, has all the chemical literature before him in his laboratory.” With a smartphone, anyone can access almost any piece information when there is a cell signal. 
+
+Long Live the Web - 
+First of all, it’s so powerful to have these words come from the person they do. It’s really great to have someone want their creation to be accessible to everyone. Secondly, this reading supports Bush’s ideas of making lives easier. With the web and connectivity, people can collaborate, schools get can more resources, freedom of speech lives digitally, etc. I believe that Bush would agree with Lee because they both desire a world with open access to everyone wanting information. Net neutrality is so important!!!!! Freedom of access!!!! In one small paragraph in a little graphic in the article, he talks about free bandwidth, especially for those in developing countries. Without net neutrality and cheap/free bandwidth, the divide between the rich and poor will only grow greater as the ones who can afford the web are the ones who have access to information and technology. 
+
+
+
 * Hong, Yiyang
 
 * Huelskamp, Isabel M.
