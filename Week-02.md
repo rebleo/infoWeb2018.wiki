@@ -1,8 +1,11 @@
 #### Class 03 - Thursday September 06
-* Web dev work flow: Running a local server
+* Web Dev Work Flow: _assets + Directories
+* Running a Local Server
 * The Browser as Creative Tool
 * HTML Architecture
-* HTML Elements/Tags, Attributes
+* HTML Elements/Tags
+* HTML + Images
+
 ##### Assignment:
 * 
 *
