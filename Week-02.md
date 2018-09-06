@@ -7,7 +7,7 @@
   * HTML Elements/Tags
   * HTML + Images
 
-###### [Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week02/week2.pdf)
+###### [**Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week02/week2.pdf)
 
 ##### Resources:
 * MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
