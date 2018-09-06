@@ -1,3 +1,4 @@
+### Information + Web Programming
 #### Class 03 - Thursday September 06
 * Web Dev Work Flow: Assets + Directories
 * Running a Local Server
@@ -20,9 +21,6 @@
 * [Share](https://github.com/rebleo/infoWeb2018/wiki/Week-02#student-work): Please take a screen shot of your webpage, post it online + post a link to the image on the wiki. If you have web experience, host the webpage + post a link so we can visit it!
 
 ###### Student Work:
-### Information + Web Programming
-
-Students:
 * Akhand, Sumaia
 
 * Bulfamante, Mariano
