@@ -53,7 +53,7 @@ Fix your name so it's more "human readable"
 
 * Nguyen, Johnny
 
-* Nunez, Claire E. 
+*Claire Nunez
 
 * Palamara, Anthony
 
