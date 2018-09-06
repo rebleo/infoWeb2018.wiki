@@ -1,5 +1,5 @@
 #### Class 03 - Thursday September 06
-* Web Dev Work Flow: _assets + Directories
+* Web Dev Work Flow: Assets + Directories
 * Running a Local Server
 * The Browser as Creative Tool
 * Living Coding, File Path + Local Server Exercise:
