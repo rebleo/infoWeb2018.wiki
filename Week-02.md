@@ -8,7 +8,7 @@
   * HTML + Images
 
 ##### Resources:
-* Stanford [HTML Cheat Sheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
+* Dan Shiffman [HTML Tutorial](https://www.youtube.com/watch?v=URSH0QpxKo8)
 * Wired [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
 
 ##### Assignment:
