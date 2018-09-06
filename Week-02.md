@@ -8,7 +8,8 @@
   * HTML + Images
 
 ##### Resources:
-* MDV - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* MDN - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* MDN - [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images)
 * W3 Schools - [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
 * Wired - [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
 * Josh Buchea - [HTML HEAD](hhttps://github.com/joshbuchea/HEAD)
