@@ -7,6 +7,10 @@
   * HTML Elements/Tags
   * HTML + Images
 
+##### Resources:
+* [HTML Cheat Sheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
+* 
+
 ##### Assignment:
 * Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
 * Using the sample code from class + basic HTML structure + styling create a webpage that responds to the reading. You can use a quote, image, or concept you would like to illustrate. 
