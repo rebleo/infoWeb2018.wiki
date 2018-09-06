@@ -1,4 +1,3 @@
-### Information + Web Programming
 #### Class 03 - Thursday September 06
 * Web Dev Work Flow: Assets + Directories
 * Running a Local Server
