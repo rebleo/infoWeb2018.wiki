@@ -101,6 +101,9 @@ Personally, I found the Tim Berners-Lee article a lot more interesting.  This ar
 
 * Palamara, Anthony
 
+In “As We May Think,” Vannevar Bush points out all that science has done for mankind.  In the years preceding the publishing of this essay, many scientists were occupied with the development of weapons for the world wars.  Bush called for them to dedicate themselves to improving human life since the World War 2 was dying down.  He pointed out that it was too difficult for people to access and read previous scientific writings.  There was so much of it and no one person could sort through it all and make sense of it.  He predicted and suggests that all books, articles and newspapers be put into photographs that could be stored and projected.  He also suggests a device that people could use to look at two items at a time and link them together if they want.  This would be a more useful method of sorting items than indexing was.  He predicted that if there were 1 billion writings in the world, they would soon be able to be stored in a moving van.  The World Wide Web seems to be the answer to many of Bush’s prophecies and hopes.  As Tim Berners-Lee describes it in “Long Live the Web,” the Web allows everyone to share anything with anyone.  He emphasizes that we have to maintain certain principles in order for the Web to continue to thrive.
+
+
 * Panlilio, Emmanuel E.
 
 * Piagentini, Destin R.
