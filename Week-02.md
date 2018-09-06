@@ -8,8 +8,8 @@
   * HTML + Images
 
 ##### Resources:
-* [HTML Cheat Sheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
-* 
+* Stanford [HTML Cheat Sheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
+* Wired [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
 
 ##### Assignment:
 * Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
