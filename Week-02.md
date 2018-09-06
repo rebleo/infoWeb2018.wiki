@@ -8,7 +8,8 @@
   * HTML + Images
 
 ##### Resources:
-* W3 Schools [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
+* MDV - [Intro HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* W3 Schools - [Intro HTML](https://www.w3schools.com/html/html_intro.asp)
 * Wired - [HTML Cheat Sheet](https://www.wired.com/2010/02/html_cheatsheet/)
 * Josh Buchea - [HTML HEAD](hhttps://github.com/joshbuchea/HEAD)
 
