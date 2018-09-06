@@ -79,6 +79,9 @@ Tim Berners-Lee’s “Long Live the Web” provides the reader with a call to p
 * Jaenichen, Evan M.
 
 * Lacore, Kasey E.
+As a photographer, I found that the most compelling part of Vannevar Bush’s article was the section on the development of camera technology.  He begins this section with the line “A record if it is to be useful to science, must be continuously extended, it must be stored, and above all it must be consulted.” The most intriguing aspect of his discussion of camera technology is how it must be continuously extended in order to remain useful. Bush goes into several examples of how the inconveniences of older cameras led to the creation of new technologies. As a photographer, I don’t often think about what specific advancements could come from my current camera model. After describing an outdated camera process, Bush says that “It would be a brave a man who would predict that such a process would always remain clumsy, slow and fault in detail.” Although I don’t often think of where camera technology can go from here, I do know that in my lifetime it will likely change drastically. 
+I find it surprising that I did not know the name “Tim Berners-Lee” prior to reading this article. Berners-Lee states that people seem to view the web as though it were a part of nature- it’s so thoroughly integrated into our lives that we expect it to be available at any moment, and trust that it will be that way forever. I think the most compelling part of this article was when he refers to apps as “closed worlds.” It’s always been odd to me that apps often require internet access but are still closed off from the rest of the web. I was most surprised by the way that Berners-Lee is wholly against the closed-off-ness of apps. However, he does make a convincing argument that the closed off nature of apps prevents them from access the same diversity and growth of the web. 
+
 
 * Logerfo, Hannah R.- asdfljasdlf;jsadfja
 
