@@ -8,8 +8,8 @@
  * HTML + Images
 
 ##### Assignment:
-* Read: [Understanding Comics](http://scottmccloud.com/2-print/1-uc/) [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
-* Using the sample code from class + basic HTML styling create a webpage that 
+* Read: Understanding Comics [Chapter 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud
+* Using the sample code from class + basic HTML structure + styling create a webpage that responds to the reading. You can use a quote, image, or concept you would like to illustrate. 
 * [Share](https://github.com/rebleo/infoWeb2018/wiki/Week-02#student-work): 
 
 ###### Student Work:
