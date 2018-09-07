@@ -29,7 +29,7 @@ Addendum:
 
 ###### Student Work:
 Fix your name so it's more "human readable"
-* Akhand, Sumaia
+* Sumaia Akhand: http://localhost:8000/hw1.html 
 
 * Bulfamante, Mariano
 
