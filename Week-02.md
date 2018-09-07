@@ -40,7 +40,7 @@ Fix your name so it's more "human readable"
 
 * Czochanski, Kelly F.
 
-* Dillon, Claire M. 
+* Claire Dillon 
 
 * Grispino, Kasper B. 
 
