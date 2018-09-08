@@ -45,7 +45,7 @@ Fix your name so it's more "human readable"
 
 * Grispino, Kasper B. 
 
-* Halasinski, Erinn F.
+*Erinn Halasinski
 
 * Hong, Yiyang
 
