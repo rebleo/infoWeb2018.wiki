@@ -41,7 +41,7 @@ Fix your name so it's more "human readable"
 
 * Czochanski, Kelly F.
 
-* Claire Dillon 
+* Claire Dillon [CodePen View](https://codepen.io/clairedilly/full/oPpXgv/)
 
 * Grispino, Kasper B. 
 
