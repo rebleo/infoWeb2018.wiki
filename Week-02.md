@@ -61,7 +61,7 @@ Fix your name so it's more "human readable"
 ![](file:///Users/KatieMoore-Gillon/Desktop/Comp%20Sci/index.html)
 * Nguyen, Johnny
 
-*Claire Nunez
+*Claire Nunez: https://codepen.io/cnunez8/full/zJpPdB
 
 * Palamara, Anthony
 
