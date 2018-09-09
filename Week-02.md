@@ -29,7 +29,7 @@ Addendum:
 
 ###### Student Work:
 Fix your name so it's more "human readable"
-* Sumaia Akhand: 
+* Sumaia Akhand: https://codepen.io/sumaiaakhand/full/ZMvXqP/
 
 * Mariano Bulfamante: [Ben 10: Evolution of Simplicity](https://codepen.io/mbulfamante/pen/wEpegQ)
 
