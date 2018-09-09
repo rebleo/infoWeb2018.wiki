@@ -73,7 +73,7 @@ Fix your name so it's more "human readable"
 
 * Sanchez, Brenda L.
 
-* Santos, Leonardo C.
+* Santos, Leo [Cars] (https://codepen.io/thatboy_leo/pen/QVaQbq)
 
 * Shinozuka, Theodore
 
