@@ -29,6 +29,8 @@ Students:
 
 * Logerfo, Hannah R.
 
+* Mays, Kathryn A.
+
 * Moore-Gillon, Katherine L.
 
 * Nguyen, Johnny
