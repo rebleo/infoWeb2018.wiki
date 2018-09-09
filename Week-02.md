@@ -31,7 +31,7 @@ Addendum:
 Fix your name so it's more "human readable"
 * Sumaia Akhand: http://localhost:8000/hw1.html 
 
-* Bulfamante, Mariano
+* Mariano Bulfamante
 
 * Cavan, Kaylin 
 
