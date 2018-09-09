@@ -57,8 +57,8 @@ Fix your name so it's more "human readable"
 
 * Logerfo, Hannah R.
 
-* Moore-Gillon, Katherine L.
-![](file:///Users/KatieMoore-Gillon/Desktop/Comp%20Sci/index.html)
+* Moore-Gillon, Katherine L.:https://codepen.io/kmgkmg3097/pen/QVarWb
+
 * Nguyen, Johnny
 
 *Claire Nunez: https://codepen.io/cnunez8/full/zJpPdB
