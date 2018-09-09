@@ -7,3 +7,11 @@
 ##### Resources:
 
 ##### Assignment:
+
+#### Class 05 - Thursday September 13
+*
+*
+*
+##### Resources:
+
+##### Assignment:
