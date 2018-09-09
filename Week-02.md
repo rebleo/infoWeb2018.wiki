@@ -29,7 +29,7 @@ Addendum:
 
 ###### Student Work:
 Fix your name so it's more "human readable"
-* Sumaia Akhand: http://localhost:8000/hw1.html 
+* Sumaia Akhand: 
 
 * Mariano Bulfamante: [Ben 10: Evolution of Simplicity](https://codepen.io/mbulfamante/pen/wEpegQ)
 
