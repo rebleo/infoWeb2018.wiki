@@ -70,7 +70,7 @@ Fix your name so it's more "human readable"
 
 * Palamara, Anthony
 
-* Panlilio, Emmanuel E.
+* Panlilio, Emmanuel E. https://codepen.io/epanlilio/pen/BOYwZp 
 
 * Piagentini, Destin R. [My Reaction](https://codepen.io/Destin715/full/dqJjPN/)
 
