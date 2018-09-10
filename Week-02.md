@@ -45,7 +45,7 @@ Fix your name so it's more "human readable"
 
 * Grispino, Kasper B. 
 
-*Erinn Halasinski
+* [Erinn Halasinski](https://codepen.io/ehalasinski/full/vzdZPR/)
 
 *Julia Rose Herman http://juliarose.online/2018/09/10/the-language-of-icons-in-cartoons/
 
