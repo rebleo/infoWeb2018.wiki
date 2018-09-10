@@ -33,7 +33,7 @@ Fix your name so it's more "human readable"
 
 * Mariano Bulfamante: [Ben 10: Evolution of Simplicity](https://codepen.io/mbulfamante/pen/wEpegQ)
 
-* Cavan, Kaylin 
+* Kaylin Cavan: https://codepen.io/kaylincavan/pen/bxLYmO
 
 * Isabella Cimato: https://codepen.io/isabella20/pen/ZMrWaM
 
