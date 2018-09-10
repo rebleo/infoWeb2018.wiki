@@ -1,8 +1,9 @@
 #### Class 04 - Monday September 10
 * Look at Homework
-* Review Text + Structural Tags
-* Links + File Paths
+* Text + Structural Tags
+* URL Links + File Paths
 * Images w/ HTML
+* iFrame Tag
 
 ##### Resources:
 * [Code Academy HTML](https://www.codecademy.com/learn/learn-html)
