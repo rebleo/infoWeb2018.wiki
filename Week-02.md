@@ -37,7 +37,7 @@ Fix your name so it's more "human readable"
 
 * Isabella Cimato: https://codepen.io/isabella20/pen/ZMrWaM
 
-* Connelly, Michaela M. 
+* Connelly, Michaela: https://codepen.io/mconnelly18/details/aaqZOz
 
 * Czochanski, Kelly F.
 
