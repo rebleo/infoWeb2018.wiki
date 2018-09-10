@@ -80,7 +80,7 @@ Fix your name so it's more "human readable"
 
 * Santos, Leo [Cars](https://codepen.io/thatboy_leo/full/QVaQbq/)
 
-* Shinozuka, Theodore
+* Theodore Shinozuka (screencap of webpage: https://i.imgur.com/9v7YAoP.png)
 
 * Slattery, Ryan T.
 
