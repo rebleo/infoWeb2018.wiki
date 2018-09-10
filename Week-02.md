@@ -58,7 +58,7 @@ Fix your name so it's more "human readable"
 
 * Lacore, Kasey E.
 
-* Logerfo, Hannah R.
+* Hannah Logerfo : https://codepen.io/hannah-logerfo/pen/PdQKVo 
 
 // **Mays, Kathryn A.** [Link to the photo of my site here.](http://contusio.tumblr.com/image/177927941529)
 
