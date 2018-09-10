@@ -49,7 +49,7 @@ Fix your name so it's more "human readable"
 
 *Julia Rose Herman http://juliarose.online/2018/09/10/the-language-of-icons-in-cartoons/
 
-* Hong, Yiyang(Antonio):https://codepen.io/antoniohyy/pen/MqQoax
+* Hong, Yiyang(Antonio):https://codepen.io/antoniohyy/full/MqQoax/
 
 
 * Huelskamp, Isabel M.
