@@ -83,7 +83,7 @@ Fix your name so it's more "human readable"
 
 * Slattery, Ryan T.
 
-* Smith, Rachel M.
+* Smith, Rachel M. (https://codepen.io/rachel-smith/pen/yxpEpx)
 
 * Truelson, Hannah C.
 
