@@ -47,6 +47,8 @@ Fix your name so it's more "human readable"
 
 *Erinn Halasinski
 
+*Julia Rose Herman http://juliarose.online/2018/09/10/the-language-of-icons-in-cartoons/
+
 * Hong, Yiyang
 
 * Huelskamp, Isabel M.
