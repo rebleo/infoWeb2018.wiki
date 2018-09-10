@@ -59,6 +59,8 @@ Fix your name so it's more "human readable"
 
 * Logerfo, Hannah R.
 
+//Mays, Kathryn A.
+
 * Moore-Gillon, Katherine L.:https://codepen.io/kmgkmg3097/pen/QVarWb
 
 * Nguyen, Johnny
