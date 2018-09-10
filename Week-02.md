@@ -71,7 +71,7 @@ Fix your name so it's more "human readable"
 
 * Panlilio, Emmanuel E.
 
-* Piagentini, Destin R. [My Reaction] (https://codepen.io/Destin715/full/dqJjPN/)
+* Piagentini, Destin R. [My Reaction](https://codepen.io/Destin715/full/dqJjPN/)
 
 * Roberts, Jeremy D.
 
