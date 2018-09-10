@@ -56,7 +56,7 @@ Fix your name so it's more "human readable"
 
 * Jaenichen, Evan M. https://codepen.io/ejaenichen/pen/xapzjK
 
-* Lacore, Kasey E.
+* Kasey Lacore. https://codepen.io/kaseynmdd/pen/mGXBGr
 
 * Hannah Logerfo : https://codepen.io/hannah-logerfo/pen/PdQKVo 
 
