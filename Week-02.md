@@ -35,7 +35,7 @@ Fix your name so it's more "human readable"
 
 * Cavan, Kaylin 
 
-* Cimato, Isabella M. 
+* Isabella Cimato: [Week 2 Assignment] (https://codepen.io/isabella20/pen/ZMrWaM)
 
 * Connelly, Michaela M. 
 
