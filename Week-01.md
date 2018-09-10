@@ -59,6 +59,9 @@ Tim Berners-Lee’s “Long Live the Web” provides the reader with a call to p
 
 * Cimato, Isabella M. 
 
+* Clancy, John
+"As We May Think," was an incredible article that gave insight into the technology of the mid 20th century and how they foresaw technology advancing in the decades to come. Bush imagines the evolution of technology as a means to improve the lives of humans and society as a whole. It is fascinating to imagine a world without the technologies of today at our disposal, and after reading this article, I imagine people in the future will wonder what it was like to live without the technologies that have evolved in their lifetime. One of the technologies that is hard to imagine living without is the world wide web, which is discussed by its creator, Tim Berners-Lee, in "Long Live the Web." Though written 8 years ago, the article touches on many topics that are in the news today such as the current war over net-neutrality. After reading this article, I lean towards agreeing with its author in that the web was meant to be free and open, and if we are going to continue technological advancement as discussed in "As We May Think," it is vital that it remains that way.  
+
 * Connelly, Michaela M. 
 
 After reading “As We May Think”, I let everything I had read sink in and I found it incredibly hard to imagine a world without the advanced technology that we now have. In the article, Bush was thinking of all the advances and inventions that the future held in regards to new technologies. When I think to the future, it is hard for me to really imagine that our technology will continue to drastically evolve. It is crazy to wrap my brain around the fact that technology will continue to advance because I feel as though we are already extremely advanced. 
