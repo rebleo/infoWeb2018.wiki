@@ -27,3 +27,4 @@
 * MDN - [Video + Audio](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content)
 
 ##### Assignment:
+* Read Mozilla Developer Network's [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images) + complete the Active Learning Exercise at the End. 
