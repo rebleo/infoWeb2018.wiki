@@ -13,6 +13,7 @@
 ##### Assignment:
 * By running a local server - create a second HTML page that relates to the one you made for class today. Consider the design of the page using structural tags, headers, lists, breaks and divs to create an appealing layout. Make sure the user is able to navigate to the new page from the index.html and back. 
 
+---
 #### Class 05 - Thursday September 13
 * HTML + Video
 HTML Tables, Forms, Inputs + Buttons
