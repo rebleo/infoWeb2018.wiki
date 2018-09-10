@@ -86,6 +86,6 @@ Fix your name so it's more "human readable"
 
 * Smith, Rachel M. (https://codepen.io/rachel-smith/pen/yxpEpx)
 
-* Truelson, Hannah C.
+* Hannah Truelson ([My Response](https://codepen.io/htruelson/full/NLygdL/))
 
 * Wu, Yuxuan
