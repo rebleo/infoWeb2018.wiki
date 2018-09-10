@@ -51,8 +51,7 @@ Fix your name so it's more "human readable"
 
 * Huelskamp, Isabel M.
 
-* Jaenichen, Evan M.
-
+* Jaenichen, Evan M. https://codepen.io/pen
 * Lacore, Kasey E.
 
 * Logerfo, Hannah R.
