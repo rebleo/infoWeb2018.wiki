@@ -10,6 +10,7 @@
 ##### Resources:
 * [Code Academy HTML](https://www.codecademy.com/learn/learn-html)
 * W3 Schools - [Color + HTML](https://www.w3schools.com/html/html_colors.asp)
+* w3 Schools - [Comments in HTML](https://www.w3schools.com/tags/tag_comment.asp)
 
 ##### Assignment:
 * Create a second HTML page that relates to the one you made for class today. Consider the design of the page using structural tags, headers, lists, breaks and divs to create an appealing layout. Make sure the user is able to navigate to the new page from the index.html and back. Make sure to research on [W3 Schools](https://www.w3schools.com/) and add AT LEAST [3 HTML tags](https://www.w3schools.com/html/html_elements.asp) + [3 attributes](https://www.w3schools.com/html/html_attributes.asp) NOT included in the sample code. Make note of your research by including links to where you found the elements in a comment above the HTML code.
