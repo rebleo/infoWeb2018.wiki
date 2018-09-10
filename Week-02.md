@@ -88,6 +88,6 @@ Fix your name so it's more "human readable"
 
 * Hannah Truelson ([My Response](https://codepen.io/htruelson/full/NLygdL/))
 
-* Wu, Yuxuan
+* Wu, Yuxuan (https://codepen.io/haliwoo/pen/XPZZMP)
 
 *Clancy, John   (https://jclancy7.tumblr.com/image/177953947404)
