@@ -43,7 +43,7 @@ Fix your name so it's more "human readable"
 
 * Claire Dillon [CodePen View](https://codepen.io/clairedilly/full/oPpXgv/)
 
-* Grispino, Kasper B. 
+* Grispino, Kasper B. https://codepen.io/kgrispino/full/ZMrJxK
 
 * [Erinn Halasinski](https://codepen.io/ehalasinski/full/vzdZPR/)
 
