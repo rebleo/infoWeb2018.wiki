@@ -1,5 +1,6 @@
 #### Class 06 - Monday September 17
 * Intro to hosting w/ Storm?
+* Intro to CSS
 
 ##### Resources:
 
