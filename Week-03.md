@@ -11,7 +11,7 @@
 * [Code Academy HTML](https://www.codecademy.com/learn/learn-html)
 
 ##### Assignment:
-* By running a local server - create a second HTML page that relates to the one you made for class today. Consider the design of the page using structural tags, headers, lists, breaks and divs to create an appealing layout. Make sure the user is able to navigate to the new page from the index.html and back. 
+* With proper file organization + by running a local server - create a second HTML page that relates to the one you made for class today. Consider the design of the page using structural tags, headers, lists, breaks and divs to create an appealing layout. Make sure the user is able to navigate to the new page from the index.html and back. Zip the directory + email it to me at rLeopold@Forham.edu
 
 ---
 #### Class 05 - Thursday September 13
