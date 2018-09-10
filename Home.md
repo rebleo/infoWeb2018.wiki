@@ -9,6 +9,8 @@ Students:
 
 * Cimato, Isabella M. 
 
+* Clancy, John
+
 * Connelly, Michaela M. 
 
 * Czochanski, Kelly F.
