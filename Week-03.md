@@ -18,8 +18,7 @@
 ---
 #### Class 05 - Thursday September 13
 * HTML + Video
-HTML Tables, Forms, Inputs + Buttons
-*
+* HTML Tables, Forms, Inputs + Buttons
 * Designing a Website: Wire Frames
 
 ##### Resources:
