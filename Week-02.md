@@ -59,7 +59,7 @@ Fix your name so it's more "human readable"
 
 * Logerfo, Hannah R.
 
-//Mays, Kathryn A.
+// **Mays, Kathryn A.** [Link to the photo of my site here.](http://contusio.tumblr.com/image/177927941529)
 
 * Moore-Gillon, Katherine L.:https://codepen.io/kmgkmg3097/pen/QVarWb
 
