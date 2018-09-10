@@ -63,7 +63,7 @@ Fix your name so it's more "human readable"
 
 * Moore-Gillon, Katherine L.:https://codepen.io/kmgkmg3097/pen/QVarWb
 
-* Nguyen, Johnny
+* Nguyen, Johnny - https://codepen.io/jnguyen20/full/gdvbgy/
 
 *Claire Nunez: https://codepen.io/cnunez8/full/zJpPdB
 
