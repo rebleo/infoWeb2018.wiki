@@ -39,7 +39,7 @@ Fix your name so it's more "human readable"
 
 * Connelly, Michaela: https://codepen.io/mconnelly18/details/aaqZOz
 
-* Czochanski, Kelly F.
+* Czochanski, Kelly F.: https://codepen.io/kczochanski/full/JrdXvB/
 
 * Claire Dillon [CodePen View](https://codepen.io/clairedilly/full/oPpXgv/)
 
