@@ -82,7 +82,7 @@ Fix your name so it's more "human readable"
 
 * Theodore Shinozuka (screencap of webpage: https://i.imgur.com/9v7YAoP.png)
 
-* Slattery, Ryan T.
+* Slattery, Ryan T. 
 
 * Smith, Rachel M. (https://codepen.io/rachel-smith/pen/yxpEpx)
 
