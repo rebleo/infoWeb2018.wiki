@@ -9,6 +9,7 @@
 
 ##### Resources:
 * [Code Academy HTML](https://www.codecademy.com/learn/learn-html)
+* MDN - [HTML + Images](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)
 * W3 Schools - [Color + HTML](https://www.w3schools.com/html/html_colors.asp)
 * w3 Schools - [Comments in HTML](https://www.w3schools.com/tags/tag_comment.asp)
 
