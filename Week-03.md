@@ -1,11 +1,6 @@
 #### Class 04 - Monday September 10
 * Look at Homework
 * Review Running a Local Server
-* Text + Structural Tags
-* URL Links + File Paths
-* Images w/ HTML
-* iFrame Tag
-* Designing a Website: Site Maps
 
 ##### Resources:
 * [Code Academy HTML](https://www.codecademy.com/learn/learn-html)
@@ -19,9 +14,13 @@
 
 ---
 #### Class 05 - Thursday September 13
+* Review Text + Structural Tags
+* URL Links + File Paths
+* Images w/ HTML
+* iFrame Tag
 * HTML + Video
 * HTML Tables, Forms, Inputs + Buttons
-* Designing a Website: Wire Frames
+* Designing a Website: Wire Frames + Site Maps
 
 ##### Resources:
 * MDN - [Video + Audio](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content)
