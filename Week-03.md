@@ -37,6 +37,7 @@
 * [Mikel Panlilio](https://emmanuelpanlilio.squarespace.com/blog/)
 
 * [Devoirs Deux](http://rachfortheskyy.tumblr.com/post/178053241862/hey-this-is-for-a-class-assignment-and-i-really)
+* [Claire Nunez] (http://claire-nunez.website/2018/09/13/website-for-class/)
 
 * [Katie Moore-Gillon](http://localhost:8000/)
 ---
