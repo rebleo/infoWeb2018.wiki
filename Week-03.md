@@ -51,7 +51,7 @@
 
 *[Leo](https://www.youtube.com/watch?v=LyMEJj0HvA4&feature=youtu.be)
 
-* Mariano Bulfamante (https://marianobulfamante.tumblr.com/post/178056543199/second-html-page-connected-to-assignment-1)
+* [Mariano Bulfamante] (https://marianobulfamante.tumblr.com/post/178056543199/second-html-page-connected-to-assignment-1)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
