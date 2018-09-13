@@ -36,6 +36,7 @@
 
 * [Mikel Panlilio](https://emmanuelpanlilio.squarespace.com/blog/)
 
+* [Devoirs Deux](http://rachfortheskyy.tumblr.com/post/178053329887/maybe-this-will-work-better-devoirs-deux)
 
 ---
 #### Class 05 - Thursday September 13
