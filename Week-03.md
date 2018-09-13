@@ -47,6 +47,8 @@
 
 * [Antonio Hong](https://codepen.io/antoniohyy/full/MqQoax/)
 
+* Kaylin Cavan https://imgur.com/gallery/7VmspUm
+
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
