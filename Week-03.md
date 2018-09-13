@@ -26,7 +26,7 @@
 
 * [John Clancy](https://www.tumblr.com/blog/jclancy7)
 
-* [Ryan Slattery](https://imgur.com/edit?deletehash=CB8DLSxtOfQ6y7x&album_id=0v9R7kN)
+* [Ryan Slattery](https://imgur.com/a/m6ZXcPF)
 
 
 ---
