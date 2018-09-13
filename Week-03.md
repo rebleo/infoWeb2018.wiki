@@ -38,6 +38,7 @@
 
 * [Devoirs Deux](http://rachfortheskyy.tumblr.com/post/178053241862/hey-this-is-for-a-class-assignment-and-i-really)
 
+* [Katie Moore-Gillon](http://localhost:8000/)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
