@@ -28,6 +28,8 @@
 
 * [Ryan Slattery](https://imgur.com/a/m6ZXcPF)
 
+* [Ted Shinozuka](https://imgur.com/a/JN0M1Qq)
+
 
 ---
 #### Class 05 - Thursday September 13
