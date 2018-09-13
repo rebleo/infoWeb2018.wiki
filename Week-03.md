@@ -21,6 +21,8 @@
 * [Erinn Halasinski](https://goo.gl/9quduF)
 
 * [Kasper Grispino](https://imgur.com/a/o6HtsQm)
+
+*[Hannah Truelson](https://truelsonnmdd.blogspot.com/2018/09/information-and-web-programming-hw2.html)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
