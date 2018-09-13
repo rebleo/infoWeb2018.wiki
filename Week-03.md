@@ -18,7 +18,7 @@
 
 [Claire Dillon](https://cdillondesign.com/info-web-programming)
 
-* [Erinn Halasinski](https://goo.gl/8HnYSn)
+* [Erinn Halasinski](https://goo.gl/9quduF)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
