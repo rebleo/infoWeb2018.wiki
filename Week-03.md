@@ -25,6 +25,8 @@
 * [Hannah Truelson](https://truelsonnmdd.blogspot.com/2018/09/information-and-web-programming-hw2.html)
 
 * [John Clancy](https://www.tumblr.com/blog/jclancy7)
+
+* [Michaela Connelly] (file:///Users/michaelaconnelly/Desktop/web%20class/index1.html)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
