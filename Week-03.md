@@ -13,7 +13,7 @@
 
 ##### Student Work:
 ##### *Julia Rose Herman http://localhost:8000/spongebob4.html
-#### Kasey Lacore file:///C:/Users/Kasey/Desktop/index2.html
+#### Kasey Lacore [Website](file:///C:/Users/Kasey/Desktop/index2.html)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
