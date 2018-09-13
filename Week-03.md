@@ -34,7 +34,7 @@
 
 * [Michaela Connelly](https://imgur.com/a/POuwu5J)
 
-* [Mikel Panlilio] (https://emmanuelpanlilio.squarespace.com/blog/)
+* [Mikel Panlilio](https://emmanuelpanlilio.squarespace.com/blog/)
 
 
 ---
