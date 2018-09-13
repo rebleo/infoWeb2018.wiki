@@ -40,6 +40,8 @@
 * [Claire Nunez](http://claire-nunez.website/2018/09/13/website-for-class/)
 
 * [Katie Moore-Gillon](http://localhost:8000/)
+
+* [Anthony Palamara](https://imgur.com/a/EKadzXC)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
