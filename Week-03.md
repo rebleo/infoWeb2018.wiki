@@ -49,6 +49,8 @@
 
 * Kaylin Cavan https://imgur.com/gallery/7VmspUm
 
+*[Leo](https://www.youtube.com/watch?v=LyMEJj0HvA4&feature=youtu.be)
+
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
