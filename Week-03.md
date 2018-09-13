@@ -56,3 +56,6 @@
 ##### Assignment:
 * Pick a website you think is well designed. Sketch out (by hand or digitally) a site map of at least three layers of HTML pages + a wireframe of the front page of this website.
 * Read Mozilla Developer Network's [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images) + complete the Active Learning Exercise at the End. 
+
+##### Student Work:
+###### Responsive Images Assignment
