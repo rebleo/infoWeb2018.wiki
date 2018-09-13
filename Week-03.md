@@ -43,7 +43,8 @@
 
 * [Anthony Palamara](https://imgur.com/a/EKadzXC)
 
-** Sumaia Akhand - https://sumaia860326412.wordpress.com/?page_id=11
+* Sumaia Akhand - https://sumaia860326412.wordpress.com/?page_id=11
+
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
