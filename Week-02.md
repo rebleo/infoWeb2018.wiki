@@ -68,7 +68,7 @@ Fix your name so it's more "human readable"
 
 *Claire Nunez: https://codepen.io/cnunez8/full/zJpPdB
 
-* Palamara, Anthony
+* Anthony Palamara: https://imgur.com/Fx9eyy6
 
 * Panlilio, Emmanuel E. https://codepen.io/epanlilio/pen/BOYwZp 
 
