@@ -14,6 +14,7 @@
 ##### Student Work:
 ##### *Julia Rose Herman http://localhost:8000/spongebob4.html
 #### Kasey Lacore https://kaseynmdd.tumblr.com/
+[Claire Dillon](https://cdillondesign.com/info-web-programming)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
