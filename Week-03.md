@@ -12,7 +12,7 @@
 * Create a second HTML page that relates to the one you made for class today. Consider the design of the page using structural tags, headers, lists, breaks and divs to create an appealing layout. Make sure the user is able to navigate to the new page from the index.html and back. Make sure to research on [W3 Schools](https://www.w3schools.com/) + [Mozilla Developer's Network](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure) and add AT LEAST [3 HTML tags](https://www.w3schools.com/html/html_elements.asp) + [3 attributes](https://www.w3schools.com/html/html_attributes.asp) NOT included in the sample code. Make note of your research by including links to where you found the elements in a comment above the HTML code.
 
 ##### Student Work:
-* [Julia Rose Herman](http://localhost:8000/spongebob4.html)
+* [Julia Rose Herman](https://github.com/rebleo/infoWeb2018/wiki)
 * [Kasey Lacore](https://kaseynmdd.tumblr.com/)
 * [Destin Piagentini](https://imgur.com/a/8Dr75IK)
 
