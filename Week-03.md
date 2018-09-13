@@ -23,6 +23,8 @@
 * [Kasper Grispino](https://imgur.com/a/o6HtsQm)
 
 * [Hannah Truelson](https://truelsonnmdd.blogspot.com/2018/09/information-and-web-programming-hw2.html)
+
+* [John Clancy](https://www.tumblr.com/blog/jclancy7)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
