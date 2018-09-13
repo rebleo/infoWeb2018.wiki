@@ -30,6 +30,8 @@
 
 * [Ted Shinozuka](https://imgur.com/a/JN0M1Qq)
 
+* [Kelly Czochanski](https://kelczo.tumblr.com/post/178052113067/week-3-assignment)
+
 
 ---
 #### Class 05 - Thursday September 13
