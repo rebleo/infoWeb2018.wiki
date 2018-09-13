@@ -62,6 +62,7 @@
 ##### Resources:
 * MDN - [Video + Audio](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content)
 * [Text Buttons](https://www.w3schools.com/howto/howto_css_text_buttons.asp)
+* [Input](https://www.w3schools.com/tags/tag_input.asp)
 
 ##### Assignment:
 * Pick a website you think is well designed. Sketch out (by hand or digitally) a site map of at least three layers of HTML pages + a wireframe of the front page of this website. Take pictures or scan your drawings - post a link to your work below along with the website you researched below. 
