@@ -32,6 +32,8 @@
 
 * [Kelly Czochanski](https://kelczo.tumblr.com/post/178052113067/week-3-assignment)
 
+* [Michaela Connelly](https://imgur.com/a/POuwu5J)
+
 
 ---
 #### Class 05 - Thursday September 13
