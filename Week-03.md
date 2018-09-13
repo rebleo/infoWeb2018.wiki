@@ -54,8 +54,8 @@
 * MDN - [Video + Audio](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content)
 
 ##### Assignment:
-* Pick a website you think is well designed. Sketch out (by hand or digitally) a site map of at least three layers of HTML pages + a wireframe of the front page of this website.
-* Read Mozilla Developer Network's [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images) + complete the Active Learning Exercise at the End. 
+* Pick a website you think is well designed. Sketch out (by hand or digitally) a site map of at least three layers of HTML pages + a wireframe of the front page of this website. Take pictures or scan your drawings - post a link to your work below along with the website you researched below. 
+* Code Assignment: Read Mozilla Developer Network's [Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images#Why_responsive_images) + complete the Active Learning Exercise at the End. 
 
 ##### Student Work:
-###### Responsive Images Assignment
+###### Sitemaps + Wireframes
