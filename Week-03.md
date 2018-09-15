@@ -52,6 +52,8 @@
 *[Leo](https://www.youtube.com/watch?v=LyMEJj0HvA4&feature=youtu.be)
 
 * [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178056543199/second-html-page-connected-to-assignment-1)
+
+* [Katie Mays](http://contusio.tumblr.com/post/178115559422/i-noticed-that-when-i-locally-hosted-the-site)
 ---
 #### Class 05 - Thursday September 13
 * Review Text + Structural Tags
@@ -74,3 +76,6 @@
 
 ##### Student Work:
 ###### Sitemaps + Wireframes
+
+###### Responsive Images
+* [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
