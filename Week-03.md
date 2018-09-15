@@ -76,6 +76,7 @@
 
 ##### Student Work:
 ###### Sitemaps + Wireframes
+* [Katie Mays] (http://contusio.tumblr.com/post/178117678799)| Click [here] (https://www.jessieandrewsofficial.com/) for the website I chose.
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
