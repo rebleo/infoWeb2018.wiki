@@ -9,6 +9,7 @@
 * Google - [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
 * MDN - [Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
 * MDN - [Simple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
+* MDN - [Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
 
 ##### Assignment:
