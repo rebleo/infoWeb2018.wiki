@@ -87,4 +87,6 @@
 
 * [Sumaia Akhand](https://ibb.co/kJcc7K)
 
+* [Claire Nunez](http://claire-nunez.website/2018/09/16/responsive-images/)
+
 
