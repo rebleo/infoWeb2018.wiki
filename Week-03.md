@@ -93,3 +93,5 @@
 * [Claire Nunez](http://claire-nunez.website/2018/09/16/responsive-images/)
 
 * [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178148153624/responsive-image-activity-i-got-the-first)
+
+* [Claire Dillon](https://cdillondesign.com/info-web-programming)
