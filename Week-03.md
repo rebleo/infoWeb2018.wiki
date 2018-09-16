@@ -82,11 +82,12 @@
 
 * Claire Nunez [Sitemap/Wireframe](http://claire-nunez.website/2018/09/16/website-wireframe-site-map/) || [Original Website](http://pollenlondon.com/)
 
+* Mariano Bulfamante - [Sitemap & Wireframe](https://marianobulfamante.tumblr.com/post/178147883409/wireframe-sitemap-for-thevergecom) | [Website](http://www.theverge.com/)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
 * [Sumaia Akhand](https://ibb.co/kJcc7K)
 
 * [Claire Nunez](http://claire-nunez.website/2018/09/16/responsive-images/)
-
 
