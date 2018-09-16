@@ -1,5 +1,8 @@
 #### Class 06 - Monday September 17
+* Discuss HW
 * Intro to CSS
+* CSS Selectors
+* Clases + IDs
 
 ##### Resources:
 * Google - [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
