@@ -78,7 +78,7 @@
 ###### Sitemaps + Wireframes
 * [Katie Mays](http://contusio.tumblr.com/post/178117678799) | Click [here](https://www.jessieandrewsofficial.com/) for the website I chose.
 
-* [Sumaia](https://sitemap.mockflow.com/editor.jsp?editor=on&publicid=M0bbc3740ed4e5969573a6f6023ce2c1e1537060423570&projectid=Mff3f820a12938a5d21c2d0f17d8030351537060423570&perm=Owner#/nodeid/M1b408cf90099608975a3e85cc9685a501537060620950)[Akhand](https://wireframepro.mockflow.com/editor.jsp?editor=off&publicid=M42ead9e099e0af3b3522894467e9c5a51537061011247&projectid=Mc376ff14a520aeca099602bd5b26c8021537061011247&perm=Owner#/page/5136b24ae13a416192d660c703fe8bf1)
+* [Sumaia](https://sitemap.mockflow.com/editor.jsp?editor=on&publicid=M0bbc3740ed4e5969573a6f6023ce2c1e1537060423570&projectid=Mff3f820a12938a5d21c2d0f17d8030351537060423570&perm=Owner#/nodeid/M1b408cf90099608975a3e85cc9685a501537060620950) [Akhand](https://wireframepro.mockflow.com/editor.jsp?editor=off&publicid=M42ead9e099e0af3b3522894467e9c5a51537061011247&projectid=Mc376ff14a520aeca099602bd5b26c8021537061011247&perm=Owner#/page/5136b24ae13a416192d660c703fe8bf1)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
