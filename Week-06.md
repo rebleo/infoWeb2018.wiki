@@ -5,7 +5,7 @@
 * 
 
 ##### Assignment:
-* 
+* Ggl Chrome - [CSS + Developer Tool Exercise](https://developers.google.com/web/tools/chrome-devtools/css/)
 
 ---
 #### Class 11 - Thursday October 4
