@@ -92,6 +92,8 @@
 
 * [Sumaia Akhand](https://ibb.co/kJcc7K)
 
+*[Julia Rose Herman] (http://juliarose.online/2018/09/16/responsive-images/)
+
 * [Claire Nunez](http://claire-nunez.website/2018/09/16/responsive-images/)
 
 * [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178148153624/responsive-image-activity-i-got-the-first)
