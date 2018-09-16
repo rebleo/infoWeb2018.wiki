@@ -15,7 +15,8 @@
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
 
 ##### Assignment:
-* 
+*
+* Code Challenge - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page
 
 ---
 #### Class 07 - Thursday September 20
