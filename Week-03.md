@@ -83,4 +83,4 @@
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
-* [Sumaia Akhand](https://drive.google.com/drive/recent?ogsrc=32)
+* [Sumaia Akhand](https://ibb.co/kJcc7K)
