@@ -19,6 +19,7 @@
 
 ---
 #### Class 07 - Thursday September 20
+* Intro to Storm Server + SFTP
 ##### Resources:
 
 
