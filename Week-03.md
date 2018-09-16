@@ -92,7 +92,7 @@
 
 * [Sumaia Akhand](https://ibb.co/kJcc7K)
 
-*[Julia Rose Herman](http://juliarose.online/2018/09/16/responsive-images/)
+* Julia Rose Herman [Responsive Image] (http://juliarose.online/2018/09/16/responsive-images/)
 
 * [Claire Nunez](http://claire-nunez.website/2018/09/16/responsive-images/)
 
