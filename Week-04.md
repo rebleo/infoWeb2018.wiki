@@ -2,6 +2,7 @@
 * Discuss HW
 * Intro to CSS
 * CSS Selectors
+* Interactive: Psuedo-Classes
 * Clases + IDs
 
 ##### Resources:
