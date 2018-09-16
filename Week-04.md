@@ -15,7 +15,7 @@
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
 
 ##### Assignment:
-* Ggl Chrome - [CSS + Developer Tool Exercise](https://developers.google.com/web/tools/chrome-devtools/css/)
+* 
 
 ---
 #### Class 07 - Thursday September 20
