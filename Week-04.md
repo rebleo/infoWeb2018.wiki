@@ -16,7 +16,7 @@
 
 ##### Assignment:
 *
-* Code Challenge - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 04 rebleo/infoWeb2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
+* Code Challenge - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 04 - rebleo/infoWeb2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
 
 ---
 #### Class 07 - Thursday September 20
