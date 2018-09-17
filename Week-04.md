@@ -7,6 +7,7 @@
 
 ##### Resources:
 * Google - [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
+* W3 - [Semantic HTML](https://www.w3schools.com/html/html5_semantic_elements.asp)
 * MDN - [Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
 * MDN - [Simple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
 * MDN - [Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
