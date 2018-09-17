@@ -123,3 +123,5 @@
 * [Katie Moore-Gillon](https://katieinfoweb.tumblr.com/post/178184633936/i-was-having-a-lot-of-trouble-with-this-i-tried)
 * [Johnny Nguyen](https://imgur.com/a/udUoqdD)
 * [Kasper Grispino](https://imgur.com/a/cdGuFLE) It's a Gif so wait for it to load
+
+* [Kelly Czochanski](https://kelczo.tumblr.com/post/178184968602)
