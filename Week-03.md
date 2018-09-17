@@ -61,6 +61,7 @@
 
 * [Johnny Nguyen](https://imgur.com/a/ypffpNn)
 
+* [Isabella Cimato](https://www.tumblr.com/blog/bellawebinfo)
 
 ---
 
