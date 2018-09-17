@@ -115,4 +115,4 @@
 * [Ryan Slattery](https://imgur.com/a/miGHiNw)
 
 * [Johnny Nguyen](https://imgur.com/a/udUoqdD)
-* [Kasper Grispino](https://imgur.com/a/cdGuFLE)
+* [Kasper Grispino](https://imgur.com/a/cdGuFLE) Its a Gif so wait for it to load
