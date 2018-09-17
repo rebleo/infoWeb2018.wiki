@@ -158,4 +158,4 @@
 
 * [Ted Shinozuka](https://imgur.com/a/am4K0aX)
 * [Yuxuan Wu](https://imgur.com/a/MjBxxr1)
-* [Isabella Cimato](<div class="tumblr-post" data-href="https://embed.tumblr.com/embed/post/1mI83IpzuJU98VJcOsdzyg/178190240610" data-did="c7668006cb0e1dbc6549fe4d5842de83b9e7251e"><a href="https://bellawebinfo.tumblr.com/post/178190240610/web-assignment-3-part-b">https://bellawebinfo.tumblr.com/post/178190240610/web-assignment-3-part-b</a></div>)
+* [Isabella Cimato](https://www.tumblr.com/blog/bellawebinfo)
