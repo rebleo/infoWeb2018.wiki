@@ -155,6 +155,7 @@
 * [Antonio Hong](https://imgur.com/gallery/HHlKQWe)
 * [Kaylin Cavan](https://imgur.com/gallery/RDiloFy)
 * [John Clancy](https://jclancy7.tumblr.com/image/178189144354)
+* [Kasey Lacore](https://www.tumblr.com/dashboard)
 
 * [Ted Shinozuka](https://imgur.com/a/am4K0aX)
 * [Yuxuan Wu](https://imgur.com/a/MjBxxr1)
