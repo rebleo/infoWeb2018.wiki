@@ -101,7 +101,7 @@
 
 * Katie Moore-Gillon [SiteMap/Wireframe](https://katieinfoweb.tumblr.com/) , [Website](https://www.vogue.com/)
 
-* Destin Piagentini [Sketch/Wireframe] (https://imgur.com/a/Wt9ZdrV)
+* Destin Piagentini [Sketch/Wireframe](https://imgur.com/a/Wt9ZdrV)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
