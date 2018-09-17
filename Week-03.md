@@ -62,7 +62,6 @@
 * [Johnny Nguyen](https://imgur.com/a/ypffpNn)
 
 * [Isabella Cimato](https://www.tumblr.com/blog/bellawebinfo)
-* [Destin Piagentini](https://imgur.com/a/yIaQYno)
 
 ---
 
@@ -162,3 +161,4 @@
 * [Yuxuan Wu](https://imgur.com/a/MjBxxr1)
 * [Isabella Cimato](https://www.tumblr.com/blog/bellawebinfo)
 * [Hannah Logerfo](https://wordpress.com/post/hannahlogerfo.wordpress.com/27)
+* [Destin Piagentini](https://imgur.com/a/yIaQYno)
