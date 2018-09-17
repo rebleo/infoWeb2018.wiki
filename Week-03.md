@@ -116,6 +116,8 @@
 
 * Hannah Truelson [Wireframe + Sitemap](https://truelsonnmdd.blogspot.com/2018/09/information-web-programming-wireframe.html) | [Website](https://www.moma.org)
 
+* Kasey Lacore [Wireframe and sitemap](https://kaseynmdd.tumblr.com/) | [Original website] (https://www.shop601.com/)
+
 * Ted Shinozuka [Wireframe and sitemap](https://imgur.com/a/LkE1njK) | [Original website](https://militaryaviationmuseum.org/)
 
 * Hannah Logerfo [Sitemap and Wireframe](https://hannahlogerfo.wordpress.com/2018/09/17/sitemap-wireframe-of-coldplay-com/) | [Website](http://coldplay.com/)
