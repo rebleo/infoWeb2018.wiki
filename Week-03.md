@@ -41,6 +41,8 @@
 
 * [Katie Moore-Gillon](http://localhost:8000/)
 
+* [Evan Jaenichen]
+
 * [Anthony Palamara](https://imgur.com/a/EKadzXC)
 
 * Sumaia Akhand - https://sumaia860326412.wordpress.com/?page_id=11
