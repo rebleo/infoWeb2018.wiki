@@ -23,7 +23,7 @@
 ##### Assignment:
 * Your assignment this week is to create a web-based self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. The finished project should be posted to your storm server and the [link posted below](https://github.com/rebleo/infoWeb2018/wiki/Week-04#self-portrait-sites) for Monday's class. For Thursday: create a sitemap and wireframe for your site. Post pictures of your process. 
 * Read: [Who Controls Your Data](https://www.engadget.com/2018/09/04/who-controls-your-data/) - 
-Write 1-3 paragraphs on your blog or [below](https://github.com/rebleo/infoWeb2018/wiki/Week-04#student-work) in reaction to the article.
+Write 1-3 paragraphs on your blog and post a link to it [below](https://github.com/rebleo/infoWeb2018/wiki/Week-04#student-work) in reaction to the article.
 * Code Exercise - [CSS - Learn Layout](http://learnlayout.com/)
 * Code Challenge - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 04 - rebleo/infoWeb2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
 
