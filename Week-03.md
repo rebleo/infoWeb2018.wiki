@@ -107,6 +107,8 @@
 
 * Kaylin Cavan [Sitemap/Wireframe](https://imgur.com/gallery/hLdB00E), [Website](https://www.glossier.com/)
 
+* John Clancy [Sitemap/Wireframe](https://www.tumblr.com/blog/jclancy7) | [Website](https://www.starbucks.com)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
