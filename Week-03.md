@@ -105,7 +105,7 @@
 
 * Mikel Panlilio [Sitemap/Wireframe](https://www.mikelpanlilio.com/blog/)
 
-* Kaylin Cavan [Sitemap/Wireframe] (https://imgur.com/gallery/hLdB00E), [Website](https://www.glossier.com/)
+* Kaylin Cavan [Sitemap/Wireframe](https://imgur.com/gallery/hLdB00E), [Website](https://www.glossier.com/)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
