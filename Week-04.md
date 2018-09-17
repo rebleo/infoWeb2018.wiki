@@ -16,7 +16,7 @@
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
 
 ##### Assignment:
-* Your assignment this week is to create a web-based self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. The finished project must be posted to your Server for Monday's class. For Thursday: create a sitemap and wireframe for your site. Post pictures of your process. 
+* Your assignment this week is to create a web-based self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. The finished project must be posted to your storm server for Monday's class. For Thursday: create a sitemap and wireframe for your site. Post pictures of your process. 
 * Code Challenge - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 04 - rebleo/infoWeb2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
 
 ---
