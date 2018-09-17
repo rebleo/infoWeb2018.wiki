@@ -99,3 +99,5 @@
 * [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178148153624/responsive-image-activity-i-got-the-first)
 
 * [Claire Dillon](https://cdillondesign.com/info-web-programming)
+
+* [Leo](https://www.youtube.com/watch?v=qqTxV97A2yc&feature=youtu.be)
