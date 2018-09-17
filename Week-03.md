@@ -122,7 +122,7 @@
 
 * Michaela Connelly [Sitemap and Wireframe](https://imgur.com/gallery/RuuoP3K)
 
-* Isabella Cimato [Sitemap and Wireframe](https://www.tumblr.com/blog/bellawebinfo) [Original Website](https://shop.nordstrom.com/?origin=tab-logo)
+* Isabella Cimato [Sitemap and Wireframe](https://www.tumblr.com/blog/bellawebinfo) | [Original Website](https://shop.nordstrom.com/?origin=tab-logo)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
