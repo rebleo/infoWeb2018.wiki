@@ -61,7 +61,7 @@
 
 * [Johnny Nguyen](https://imgur.com/a/ypffpNn)
 
-* [Michaela Connelly](https://imgur.com/gallery/RuuoP3K)
+
 ---
 
 #### Class 05 - Thursday September 13
