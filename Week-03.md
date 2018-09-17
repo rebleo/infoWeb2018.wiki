@@ -60,6 +60,8 @@
 * [Hannah Logerfo](https://wordpress.com/post/hannahlogerfo.wordpress.com/16)
 
 * [Johnny Nguyen](https://imgur.com/a/ypffpNn)
+
+* [Michaela Connelly](https://imgur.com/gallery/RuuoP3K)
 ---
 
 #### Class 05 - Thursday September 13
