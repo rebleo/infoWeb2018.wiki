@@ -80,7 +80,7 @@
 
 *Julia Rose Herman  (https://juliarose.online/2018/09/16/sitemap-wireframe/)
 
-* Sumaia Akhand - [Sitemap](https://ibb.co/mm7yzz)| [Wireframe](https://ibb.co/d8wDXK) | [Website](http://www.ximenavengoechea.com/)
+* Sumaia Akhand - [Sitemap](https://ibb.co/mm7yzz) | [Wireframe](https://ibb.co/d8wDXK) | [Website](http://www.ximenavengoechea.com/)
 
 * Claire Nunez [Sitemap/Wireframe](http://claire-nunez.website/2018/09/16/website-wireframe-site-map/) || [Original Website](http://pollenlondon.com/)
 
