@@ -4,6 +4,7 @@
 * CSS Selectors
 * Interactive: Psuedo-Classes
 * Classes + IDs
+* Web as Self Portrait
 
 ##### Resources:
 * Google - [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
