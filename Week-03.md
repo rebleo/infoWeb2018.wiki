@@ -80,7 +80,7 @@
 
 *Julia Rose Herman  (https://juliarose.online/2018/09/16/sitemap-wireframe/)
 
-* Sumaia Akhand - [Sitemap](https://ibb.co/cDWu6e) | [Wireframe](https://ibb.co/mvaFCK) | [Website](http://www.ximenavengoechea.com/)
+* Sumaia Akhand - [Sitemap](https://ibb.co/mm7yzz)| [Wireframe](https://ibb.co/d8wDXK) | [Website](http://www.ximenavengoechea.com/)
 
 * Claire Nunez [Sitemap/Wireframe](http://claire-nunez.website/2018/09/16/website-wireframe-site-map/) || [Original Website](http://pollenlondon.com/)
 
@@ -90,7 +90,7 @@
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
-* [Sumaia Akhand](https://ibb.co/kJcc7K)
+* [Sumaia Akhand](https://ibb.co/e6yhRe)
 
 * Julia Rose Herman (http://juliarose.online/2018/09/16/responsive-images/)
 
