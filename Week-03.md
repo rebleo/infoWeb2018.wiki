@@ -99,7 +99,7 @@
 
 * Antonio Hong [SiteMap&Wireframe](https://imgur.com/gallery/vhkFvEf) | [Original Website](https://www.nike.com/us/en_us/)
 
-* Katie Moore-Gillon [SiteMap/Wireframe] (https://katieinfoweb.tumblr.com/) , [Website] (https://www.vogue.com/)
+* Katie Moore-Gillon [SiteMap/Wireframe](https://katieinfoweb.tumblr.com/) , [Website](https://www.vogue.com/)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
