@@ -107,7 +107,7 @@
 
 * Kaylin Cavan [Sitemap/Wireframe](https://imgur.com/gallery/hLdB00E), [Website](https://www.glossier.com/)
 
-* John Clancy [Sitemap](https://78.media.tumblr.com/1f220f51949e355ed4a71e0c1befdb9f/tumblr_pf7q2x0YWX1xg6a96o2_1280.png) | [Wireframe] (https://78.media.tumblr.com/79b72831eec514d9d86372227ad40cfb/tumblr_pf7q2x0YWX1xg6a96o1_1280.png) | [Website](https://www.starbucks.com)
+* John Clancy [Sitemap](https://78.media.tumblr.com/1f220f51949e355ed4a71e0c1befdb9f/tumblr_pf7q2x0YWX1xg6a96o2_1280.png) | [Wireframe](https://78.media.tumblr.com/79b72831eec514d9d86372227ad40cfb/tumblr_pf7q2x0YWX1xg6a96o1_1280.png) | [Website](https://www.starbucks.com)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
