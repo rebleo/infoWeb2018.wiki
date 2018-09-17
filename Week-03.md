@@ -113,6 +113,8 @@
 
 * Hannah Truelson [Wireframe + Sitemap](https://truelsonnmdd.blogspot.com/2018/09/information-web-programming-wireframe.html) | [Website](https://www.moma.org)
 
+* Ted Shinozuka [Wireframe and sitemap](https://imgur.com/a/LkE1njK) | [Original website](https://militaryaviationmuseum.org/)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
