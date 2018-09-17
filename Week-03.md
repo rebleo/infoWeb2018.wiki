@@ -115,7 +115,7 @@
 
 * Ted Shinozuka [Wireframe and sitemap](https://imgur.com/a/LkE1njK) | [Original website](https://militaryaviationmuseum.org/)
 
-* Hannah Logerfo [Sitemap and Wireframe](https://hannahlogerfo.wordpress.com/2018/09/17/sitemap-wireframe-of-coldplay-com/) | [Website] (http://coldplay.com/)
+* Hannah Logerfo [Sitemap and Wireframe](https://hannahlogerfo.wordpress.com/2018/09/17/sitemap-wireframe-of-coldplay-com/) | [Website](http://coldplay.com/)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
