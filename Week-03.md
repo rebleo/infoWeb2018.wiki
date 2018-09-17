@@ -41,7 +41,7 @@
 
 * [Katie Moore-Gillon](http://localhost:8000/)
 
-* [Evan Jaenichen] (https://imgur.com/a/j2oejeY)
+* [Evan Jaenichen] <a href="https://imgur.com/a/j2oejeY">Evan Jaenichen</a>
 
 * [Anthony Palamara](https://imgur.com/a/EKadzXC)
 
