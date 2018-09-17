@@ -94,6 +94,8 @@
 
 * Ryan Slattery - [Sitemap and Wireframe](https://imgur.com/a/vsoHKCa) || [Original Site](https://voyager.jpl.nasa.gov)
 
+* Johnny Nguyen [SiteMap/Wireframe](https://imgur.com/a/bv3svcU) , [Website](https://packershoes.com/)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
@@ -111,4 +113,3 @@
 
 * [Ryan Slattery](https://imgur.com/a/miGHiNw)
 
-* Johnny Nguyen [SiteMap/Wireframe](https://imgur.com/a/bv3svcU) , [Website](https://packershoes.com/)
