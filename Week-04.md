@@ -21,7 +21,8 @@
 ---
 #### Class 07 - Thursday September 20
 * Intro to Storm Server + SFTP
-##### Resources:
+##### Tools:
+* SFTP Software - [Cyber Duck](https://cyberduck.io/sftp/)
 
 
 ##### Assignment:
