@@ -128,6 +128,7 @@
 
 * Kelly Czochanski: [Sitemap/Wireframe](https://kelczo.tumblr.com/post/178189713292/wireframessitemap)| [Website](https://www.toofaced.com/)
 
+* Yuxuan Wu: [sitemap/wireframe] (https://imgur.com/a/ic99Bf8)
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
