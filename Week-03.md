@@ -103,6 +103,8 @@
 
 * Destin Piagentini [Sitemap/Wireframe](https://imgur.com/a/Wt9ZdrV)
 
+* Mikel Panlilio [Sitemap/Wireframe](https://www.mikelpanlilio.com/blog/)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
