@@ -150,3 +150,5 @@
 * [Antonio Hong](https://imgur.com/gallery/HHlKQWe)
 * [Kaylin Cavan](https://imgur.com/gallery/RDiloFy)
 * [John Clancy](https://jclancy7.tumblr.com/image/178189144354)
+
+* [Ted Shinozuka](https://imgur.com/a/am4K0aX)
