@@ -24,7 +24,7 @@
 
 * [Hannah Truelson](https://truelsonnmdd.blogspot.com/2018/09/information-and-web-programming-hw2.html)
 
-* [John Clancy](https://www.tumblr.com/blog/jclancy7)
+* John Clancy [Page 1](https://78.media.tumblr.com/2a6883e1a16ebe5f90d80355fdb3ec56/tumblr_pf0dm2UL0n1xg6a96o1_1280.png) | [Page 2](https://78.media.tumblr.com/d366dd4c976d29e90fc331238d5e53dc/tumblr_pf0dm2UL0n1xg6a96o2_1280.png)
 
 * [Ryan Slattery](https://imgur.com/a/m6ZXcPF)
 
@@ -107,7 +107,7 @@
 
 * Kaylin Cavan [Sitemap/Wireframe](https://imgur.com/gallery/hLdB00E), [Website](https://www.glossier.com/)
 
-* John Clancy [Sitemap/Wireframe](https://www.tumblr.com/blog/jclancy7) | [Website](https://www.starbucks.com)
+* John Clancy [Sitemap](https://78.media.tumblr.com/1f220f51949e355ed4a71e0c1befdb9f/tumblr_pf7q2x0YWX1xg6a96o2_1280.png) | [Wireframe] (https://78.media.tumblr.com/79b72831eec514d9d86372227ad40cfb/tumblr_pf7q2x0YWX1xg6a96o1_1280.png) | [Website](https://www.starbucks.com)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
