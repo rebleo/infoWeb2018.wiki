@@ -56,6 +56,8 @@
 * [Katie Mays](http://contusio.tumblr.com/post/178115559422/i-noticed-that-when-i-locally-hosted-the-site)
 
 * [Hannah Logerfo](https://wordpress.com/post/hannahlogerfo.wordpress.com/16)
+
+* [Johnny Nguyen](https://imgur.com/a/ypffpNn)
 ---
 
 #### Class 05 - Thursday September 13
