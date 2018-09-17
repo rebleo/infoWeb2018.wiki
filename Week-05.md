@@ -12,6 +12,8 @@
 ##### Resources:
 * W3 - [CSS Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
 * Google - [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
+* [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
+
 ##### Assignment:
 * Chrome - [Dev Tools + CSS](https://developers.google.com/web/tools/chrome-devtools/css/)
 * [Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
