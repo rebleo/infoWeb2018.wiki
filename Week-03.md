@@ -156,3 +156,4 @@
 * [John Clancy](https://jclancy7.tumblr.com/image/178189144354)
 
 * [Ted Shinozuka](https://imgur.com/a/am4K0aX)
+* [Yuxuan Wu](https://imgur.com/a/MjBxxr1)
