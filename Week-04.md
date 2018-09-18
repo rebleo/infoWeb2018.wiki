@@ -6,6 +6,8 @@
 * Classes + IDs
 * Web as Self Portrait
 
+  * [Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week04/week04-1.pdf)
+
 ##### Tools:
 * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
 * SFTP Software - [Cyber Duck](https://cyberduck.io/sftp/)
@@ -17,7 +19,6 @@
 * MDN - [Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
 * MDN - [Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
 * MDN - [Psuedo-Classes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
-
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
 
 ##### Assignment:
