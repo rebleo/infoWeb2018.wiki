@@ -28,7 +28,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Code Challenge - Look at the top left of this browser window. See that little black + white image in the tab next to the name of this page: "Week 04 - rebleo/infoWeb2018"? See if you can figure out what that little image is called and find the HTML that will enable you to host your own image or icon in your projects.
 
 ##### Student Work:
-* 
+* Claire Nunez [Article Response](http://claire-nunez.website/2018/09/18/data-article-response/) || [Sitemap/Wireframe]
 * 
 ---
 #### Class 07 - Thursday September 20
