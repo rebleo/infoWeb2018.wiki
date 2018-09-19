@@ -21,6 +21,7 @@
 * MDN - [Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
 * MDN - [Psuedo-Classes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
+* MDN [Size/Length](https://developer.mozilla.org/en-US/docs/Web/CSS/length) 
 * MDN - [Styling Boxes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_boxes)
 * MDN - [CSS Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
 * MDN - [More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
@@ -38,10 +39,6 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 ---
 #### Class 07 - Thursday September 20
 * Your Storm Server + SFTP
-* [Storm + SFTP Notes](https://github.com/rebleo/infoWeb2018/blob/master/week04/strmSrvr.pdf)
-
-##### Resources:
-* MDN [Size/Length](https://developer.mozilla.org/en-US/docs/Web/CSS/length) 
 
 ##### Self Portrait Sites:
 * 
