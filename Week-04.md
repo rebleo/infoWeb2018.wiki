@@ -23,6 +23,7 @@
 * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
 * MDN - [Styling Boxes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_boxes)
 * MDN - [CSS Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
+* MDN - [More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
 
 ##### Assignment:
 * Your assignment this week is to create a web-based self portrait. Try to think of things about yourself that aren't already categorized online. The website must be at least three HTML pages with 2 different CSS styling - one that controls multiple pages. The finished project should be posted to your storm server and the [link posted below](https://github.com/rebleo/infoWeb2018/wiki/Week-04#self-portrait-sites) for Monday's class. For Thursday: create a sitemap and wireframe for your site. Post pictures of your process. 
