@@ -37,6 +37,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Claire Nunez [Article Response](http://claire-nunez.website/2018/09/18/data-article-response/) || [Sitemap/Wireframe](http://claire-nunez.website/my-journey-sitemap-wireframe/)
 * [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178255324719/a-few-of-my-favorite-things-self-portrait) 
 * Julia Rose Herman [Sitemap/Wireframe](http://juliarose.online/2018/09/19/wireframe-sitemap/)
+* Katie Moore-Gillon [SiteMap+Wireframe](https://katieinfoweb.tumblr.com/post/178260729936/sitemap-and-wireframe)
 ---
 #### Class 07 - Thursday September 20
 * Your Storm Server + SFTP
