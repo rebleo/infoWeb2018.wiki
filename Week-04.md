@@ -35,7 +35,8 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 
 ##### Student Work:
 * Claire Nunez [Article Response](http://claire-nunez.website/2018/09/18/data-article-response/) || [Sitemap/Wireframe](http://claire-nunez.website/my-journey-sitemap-wireframe/)
-* 
+* [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178255324719/a-few-of-my-favorite-things-self-portrait) 
+
 ---
 #### Class 07 - Thursday September 20
 * Your Storm Server + SFTP
