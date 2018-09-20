@@ -41,6 +41,8 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Sumaia Akhand - [Article Response](https://sumaiasblog.wordpress.com/2018/09/18/who-controls-your-data/) | [Sitemap](https://sumaiasblog.wordpress.com/2018/09/20/sitemap/) | [Wireframe](https://sumaiasblog.wordpress.com/2018/09/20/wireframe/)
 * Antonio Hong [Sitemap+wireframe](https://imgur.com/gallery/DoGNBTY)
 * Evan Jaenichen <a href="https://imgur.com/a/uvnuuvU">Sitemap+Wireframe</a>
+* Anthony Palamara: [Sitemap & Wireframe](https://imgur.com/a/6563wZA)
+
 ---
 #### Class 07 - Thursday September 20
 * Your Storm Server + SFTP
