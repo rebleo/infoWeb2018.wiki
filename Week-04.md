@@ -54,6 +54,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Johnny Nguyen [Sitemap/Wireframe/Response](https://imgur.com/a/gxrUZKd)
 * Ryan Slattery: [Sitemap/Wireframe/Response](https://imgur.com/a/rza6GsJ)
 * Theodore Shinozuka: [Sitemap & Wireframe](https://imgur.com/a/LvimC3S) | [Article response](https://docs.google.com/document/d/e/2PACX-1vQ5Ez0t-9fDYt97YuzYkZPdG4RylslvWQS241sY9cwYB-dtRpLTTblJRyUW7nzqQPTaw9VqWJcUQiHq/pub)
+* Hannah Truelson [Response to Reading](http://truelsonnmdd.blogspot.com/2018/09/info-web-programming-response-to-who.html) |
 ---
 #### Class 07 - Thursday September 20
 * Quick Data Moment
