@@ -47,6 +47,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Leo](https://imgur.com/a/EUXPuQK)
 * [Claire Dillon](https://cdillondesign.com/info-web-programming)
 * Hannah Logerfo:[Response/ Sitemap and Wireframe](https://wordpress.com/post/hannahlogerfo.wordpress.com/30)
+* Kasper Grispino: [Sitemap](https://www.gloomaps.com/HqcCr9Ziwb) || [Wireframe](https://wireframe.cc/7rk5gG)
 
 
 ---
