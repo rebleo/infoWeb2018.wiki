@@ -52,7 +52,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Mikel Panlilio: [Self Portrait Work](https://www.mikelpanlilio.com/blog/)
 * Destin Piagentini [Sitemap and Wireframe](https://imgur.com/a/sifUjhg)
 * Johnny Nguyen [Sitemap/Wireframe/Response](https://imgur.com/a/gxrUZKd)
-* Ryan Slattery: [Sitemap/Wireframe/Response](https://imgur.com/a/cDnsar4)
+* Ryan Slattery: [Sitemap/Wireframe/Response](https://imgur.com/a/rza6GsJ)
 ---
 #### Class 07 - Thursday September 20
 * Quick Data Moment
