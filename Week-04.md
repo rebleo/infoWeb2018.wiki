@@ -47,7 +47,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Leo](https://imgur.com/a/EUXPuQK) | [Response](https://imgur.com/a/rlG1aJD)
 * [Claire Dillon](https://cdillondesign.com/info-web-programming)
 * Hannah Logerfo:[Response/ Sitemap and Wireframe](https://wordpress.com/post/hannahlogerfo.wordpress.com/30)
-* Kasper Grispino: [Sitemap](https://www.gloomaps.com/HqcCr9Ziwb) || [Wireframe](https://wireframe.cc/7rk5gG)
+* Kasper Grispino: [Sitemap](https://www.gloomaps.com/HqcCr9Ziwb) || [Wireframe](https://wireframe.cc/7rk5gG) || [Response](https://pastebin.com/PhQTkndY)
 * Michaela Connelly: [Response/Sitemap & Wireframe](https://docs.google.com/document/d/1YmOA_itSC1PF88QCU8gDhnpCuImIgq7ytJKPEukoDrA/edit)
 * Mikel Panlilio: [Self Portrait Work](https://www.mikelpanlilio.com/blog/)
 * Destin Piagentini [Sitemap and Wireframe](https://imgur.com/a/sifUjhg)
