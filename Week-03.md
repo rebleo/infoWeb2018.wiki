@@ -130,7 +130,7 @@
 
 * Yuxuan Wu: [sitemap/wireframe] (https://imgur.com/a/ic99Bf8)
 
-* Erinn Halasinski [Sitemap/Wireframe](https://goo.gl/25Ujv2) | [Original Site](katemagee.com)
+* Erinn Halasinski [Sitemap/Wireframe](https://goo.gl/25Ujv2) / [Original Site](katemagee.com)
 
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
