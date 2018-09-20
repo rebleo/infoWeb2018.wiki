@@ -38,7 +38,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178255324719/a-few-of-my-favorite-things-self-portrait) 
 * Julia Rose Herman [Sitemap/Wireframe](http://juliarose.online/2018/09/19/wireframe-sitemap/)
 * Katie Moore-Gillon [SiteMap+Wireframe](https://katieinfoweb.tumblr.com/post/178260729936/sitemap-and-wireframe)
-* Sumaia Akhand - [Article Response](https://sumaiasblog.wordpress.com/2018/09/18/who-controls-your-data/)
+* Sumaia Akhand - [Article Response](https://sumaiasblog.wordpress.com/2018/09/18/who-controls-your-data/) | [Sitemap](https://sumaiasblog.wordpress.com/2018/09/20/sitemap/) | [Wireframe](https://sumaiasblog.wordpress.com/2018/09/20/wireframe/)
 * Antonio Hong [Sitemap+wireframe](https://imgur.com/gallery/DoGNBTY)
 ---
 #### Class 07 - Thursday September 20
