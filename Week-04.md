@@ -53,6 +53,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 ---
 #### Class 07 - Thursday September 20
 * Your Storm Server + SFTP
+* Designing For the Web
 * CSS Positioning
 
 ##### Self Portrait Sites:
