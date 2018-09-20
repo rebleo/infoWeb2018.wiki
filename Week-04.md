@@ -44,6 +44,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Anthony Palamara: [Sitemap & Wireframe](https://imgur.com/a/6563wZA)
 * Kelly Czochanski: [Sitemap and Wireframe](https://kelczo.tumblr.com/post/178286931472/sitemaps-and-wireframes-for-website) | [Response](https://kelczo.tumblr.com/post/178286955112/week-4-response-on-data-article)
 * John Clancy: [Sitemap & Wireframe](https://jclancy7.tumblr.com/image/178287080714)
+* [Leo](https://imgur.com/a/EUXPuQK)
 
 
 ---
