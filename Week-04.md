@@ -42,7 +42,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Antonio Hong [Sitemap+wireframe](https://imgur.com/gallery/DoGNBTY)
 * Evan Jaenichen <a href="https://imgur.com/a/uvnuuvU">Sitemap+Wireframe</a> | <a href="https://imgur.com/a/oF2OlSb">Article Response</a> 
 * Anthony Palamara: [Sitemap & Wireframe](https://imgur.com/a/6563wZA)
-* Rachel Smith [SiteMap, me vs legit](http://rachfortheskyy.tumblr.com/post/178286208572) and [Wireframe](http://rachfortheskyy.tumblr.com/post/178286422302/class)
+
 
 ---
 #### Class 07 - Thursday September 20
