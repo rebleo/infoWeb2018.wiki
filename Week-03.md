@@ -134,6 +134,8 @@
 
 * Anthony Palamara [Sitemap/Wireframe](https://imgur.com/a/vVYQ2m6) / [Original Site](https://www.imdb.com)
 
+* Rachel Smith [SiteMap, me vs legit](http://rachfortheskyy.tumblr.com/post/178286208572) and [Wireframe](http://rachfortheskyy.tumblr.com/post/178286422302/class)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
