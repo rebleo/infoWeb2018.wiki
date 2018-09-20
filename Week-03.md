@@ -132,6 +132,8 @@
 
 * Erinn Halasinski [Sitemap/Wireframe](https://goo.gl/25Ujv2) / [Original Site](https://www.katemagee.com)
 
+* Anthony Palamara [Sitemap/Wireframe](https://imgur.com/a/vVYQ2m6) / [Original Site](https://www.imdb.com)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
