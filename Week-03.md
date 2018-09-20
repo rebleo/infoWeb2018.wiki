@@ -129,6 +129,9 @@
 * Kelly Czochanski: [Sitemap/Wireframe](https://kelczo.tumblr.com/post/178189713292/wireframessitemap)| [Website](https://www.toofaced.com/)
 
 * Yuxuan Wu: [sitemap/wireframe] (https://imgur.com/a/ic99Bf8)
+
+* Erinn Halasinski [Sitemap/Wireframe](https://goo.gl/25Ujv2) | [Original Site](katemagee.com)
+
 ###### Responsive Images
 * [Katie Mays](http://contusio.tumblr.com/post/178116476769/my-image-resizes-at-the-different-points-noted)
 
@@ -162,3 +165,4 @@
 * [Isabella Cimato](https://www.tumblr.com/blog/bellawebinfo)
 * [Hannah Logerfo](https://wordpress.com/post/hannahlogerfo.wordpress.com/27)
 * [Destin Piagentini](https://imgur.com/a/yIaQYno)
+
