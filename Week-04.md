@@ -40,7 +40,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Katie Moore-Gillon [SiteMap+Wireframe](https://katieinfoweb.tumblr.com/post/178260729936/sitemap-and-wireframe)
 * Sumaia Akhand - [Article Response](https://sumaiasblog.wordpress.com/2018/09/18/who-controls-your-data/) | [Sitemap](https://sumaiasblog.wordpress.com/2018/09/20/sitemap/) | [Wireframe](https://sumaiasblog.wordpress.com/2018/09/20/wireframe/)
 * Antonio Hong [Sitemap+wireframe](https://imgur.com/gallery/DoGNBTY)
-* Evan Jaenichen <a href="https://imgur.com/a/uvnuuvU">SiteMap and Wireframe</a>
+* Evan Jaenichen <a href="https://imgur.com/a/uvnuuvU">Sitemap+Wireframe</a>
 ---
 #### Class 07 - Thursday September 20
 * Your Storm Server + SFTP
