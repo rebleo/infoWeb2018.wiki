@@ -7,7 +7,7 @@
 * Classes + IDs
 * Web as Self Portrait
 
-* [Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week04/week04-1.pdf)
+[** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week04/week04-1.pdf)
 
 ##### Tools:
 * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
