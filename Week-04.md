@@ -66,5 +66,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Designing For the Web
 * CSS Positioning
 
+[** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week04/week04-2.pdf)
+
 ##### Self Portrait Sites:
 * 
