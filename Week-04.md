@@ -46,7 +46,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * John Clancy: [Sitemap & Wireframe](https://jclancy7.tumblr.com/image/178287080714)
 * [Leo](https://imgur.com/a/EUXPuQK) | [Response](https://imgur.com/a/rlG1aJD)
 * [Claire Dillon](https://cdillondesign.com/info-web-programming)
-* Hannah Logerfo:[Response/ Sitemap and Wireframe](https://wordpress.com/post/hannahlogerfo.wordpress.com/30)
+* Hannah Logerfo:[Response/ Sitemap and Wireframe](https://hannahlogerfo.wordpress.com/2018/09/20/response-sitemap-and-wireframe/)
 * Kasper Grispino: [Sitemap](https://www.gloomaps.com/HqcCr9Ziwb) || [Wireframe](https://wireframe.cc/7rk5gG) || [Response](https://pastebin.com/PhQTkndY)
 * [Kasey Lacore](https://kaseynmdd.tumblr.com/)
 * Michaela Connelly: [Response/Sitemap & Wireframe](https://docs.google.com/document/d/1YmOA_itSC1PF88QCU8gDhnpCuImIgq7ytJKPEukoDrA/edit)
