@@ -170,4 +170,5 @@
 * [Hannah Logerfo](https://wordpress.com/post/hannahlogerfo.wordpress.com/27)
 * [Destin Piagentini](https://imgur.com/a/yIaQYno)
 * [Anthony Palamara](https://imgur.com/a/aq4KHDm)
+* [Erinn Halasinski](https://goo.gl/nQLuXM)
 
