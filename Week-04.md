@@ -70,4 +70,4 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 [** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week04/week04-2.pdf)
 
 ##### Self Portrait Sites:
-* [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178380684524/website-is-working-on-my-end-but-the-storm-server)
+* Mariano Bulfamante- [Storm Server Link](http://storm.cis.fordham.edu/~mbulfamante/) | [Tumblr Link](https://marianobulfamante.tumblr.com/post/178380684524/website-is-working-on-my-end-but-the-storm-server) HTML is working on Storm Server but CSS is not
