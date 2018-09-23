@@ -167,7 +167,7 @@
 * [Ted Shinozuka](https://imgur.com/a/am4K0aX)
 * [Yuxuan Wu](https://imgur.com/a/MjBxxr1)
 * [Isabella Cimato](https://www.tumblr.com/blog/bellawebinfo)
-* [Hannah Logerfo](https://wordpress.com/post/hannahlogerfo.wordpress.com/27)
+* [Hannah Logerfo](https://hannahlogerfo.wordpress.com/2018/09/17/responsive-image/)
 * [Destin Piagentini](https://imgur.com/a/yIaQYno)
 * [Anthony Palamara](https://imgur.com/a/aq4KHDm)
 * [Erinn Halasinski](https://goo.gl/nQLuXM)
