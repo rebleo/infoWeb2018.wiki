@@ -73,3 +73,4 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 ##### Self Portrait Sites:
 * Mariano Bulfamante- [Storm Server Link](http://storm.cis.fordham.edu/~mbulfamante/) | [Tumblr Link](https://marianobulfamante.tumblr.com/post/178380684524/website-is-working-on-my-end-but-the-storm-server) HTML is working on Storm Server but CSS is not
 * [Leo](http://storm.cis.fordham.edu/~leonardosantos/)
+* [Julia Rose Herman](http://storm.cis.fordham.edu/~jherman17/newsndvid.html)
