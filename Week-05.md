@@ -1,6 +1,7 @@
 #### Class 08 - Monday September 24
 * Quick Data Moment
 * Discuss data reading
+* Randomize Student Crit Schedule
 * Discuss Self Portrait HW
 * Web + Typography
 
