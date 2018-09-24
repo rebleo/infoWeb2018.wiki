@@ -98,6 +98,6 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/self%20portrait/)
 * [Theodore Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/index.html)
 * [Destin Piagentini](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Week5/index.html)
-* [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/)
+* [Ryan Slattery](http://storm.cis.fordham.edu/%7Erslattery3/aboutme.html)
 * [Katie Moore-Gillon](https://katieinfoweb.tumblr.com/post/178423690336/here-is-my-website-im-still-having-trouble-with)
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/)
