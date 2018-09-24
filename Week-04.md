@@ -62,6 +62,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Kaylin Cavan [SiteMap/Wireframe](https://imgur.com/gallery/Bvmf87I)
 * Katie Mays [Wireframe](http://contusio.tumblr.com/image/178320190354) | [Response](http://contusio.tumblr.com/post/178320625289/who-controls-your-data) 
 * Erinn Halasinski [Article Response](https://goo.gl/rdAj2H)
+* Isabella Cimato [Article Response](https://bellawebinfo.tumblr.com/post/178422291525/article-response)
 ---
 #### Class 07 - Thursday September 20
 * HW - The Random Five
