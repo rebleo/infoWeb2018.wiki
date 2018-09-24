@@ -88,6 +88,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/index2.html)
 
 * [Kasey Lacore](https://kaseynmdd.tumblr.com/post/178423133164/i-dont-have-access-to-the-storm-server-so-here) I don't have access to storm server
+* [Kelly Czochanski](http://storm.cis.fordham.edu/~kczochanski/Website%20Assignment/Self%20Portrait.html)
 
 * [Hannah Truelson](http://storm.cis.fordham.edu/~htruelson/SelfPortrait/) || [What it's Supposed to Look Like](http://truelsonnmdd.blogspot.com/2018/09/info-web-3-page-website.html) (It's showing up differently on my roommate's computer)
 * [Hannah Logerfo](https://hannahlogerfo.wordpress.com/2018/09/24/my-website/) Still don't have access to storm
