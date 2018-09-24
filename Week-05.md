@@ -2,7 +2,7 @@
 * Discuss data reading
 * Discuss Self Portrait HW
 
-##### Inspiration:
+##### Inspiration + Resources:
 * Good website design!
   * [SiteInspire](https://www.siteinspire.com)
   * [Brutalist Websites](http://brutalistwebsites.com)
@@ -15,8 +15,7 @@
   * [Fonts in Use](https://fontsinuse.com/)
   * [Canva - Font Pairing](https://www.canva.com/learn/the-ultimate-guide-to-font-pairing/)
   * [Canva - Font Pairing Tool](https://www.canva.com/font-combinations)
-
-##### Resources:
+  * [Type.io](http://typ.io/)
 * W3 - [CSS Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
 * [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
 * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
