@@ -1,4 +1,5 @@
 #### Class 08 - Monday September 24
+* Quick Data Moment
 * Discuss data reading
 * Discuss Self Portrait HW
 * Web + Typography
