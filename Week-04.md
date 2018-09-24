@@ -82,3 +82,4 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Rachel Smith](http://storm.cis.fordham.edu/~rsmith108/)
 * [John Clancy](https://storm.cis.fordham.edu/~clancy/Week4/index.html)
 * [Kasper Grispino](http://storm.cis.fordham.edu/~grispino/index.html)
+* [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/aboutme.html)
