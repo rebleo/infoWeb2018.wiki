@@ -8,9 +8,13 @@
   * [Brutalist Websites](http://brutalistwebsites.com)
   * [SiteSee](https://sitesee.co/)
   * [Awwwards](https://www.awwwards.com/websites/)
-* [Google Font API](https://developers.google.com/fonts/)
-* [Google Chrome Plug-in - What Font is that?](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)
-* [Typewolf](https://www.typewolf.com/)
+* Good web typography!  
+  * [Google Font API](https://developers.google.com/fonts/)
+  * [Google Chrome Plug-in - What Font is that?](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)
+  * [Typewolf](https://www.typewolf.com/)
+  * [Fonts in Use](https://fontsinuse.com/)
+  * [Canva - Font Pairing](https://www.canva.com/learn/the-ultimate-guide-to-font-pairing/)
+  * [Canva - Font Pairing Tool](https://www.canva.com/font-combinations)
 
 ##### Resources:
 * W3 - [CSS Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
