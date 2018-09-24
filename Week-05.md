@@ -15,9 +15,9 @@
 * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
 
 ##### Assignment:
-* Chrome - [Dev Tools + CSS](https://developers.google.com/web/tools/chrome-devtools/css/)
-* [Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
-* * Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write a few sentences either on your blog or [below]
+All hw is due on Monday October 1
+* Code Exercise: [Chrome Dev Tools + CSS](https://developers.google.com/web/tools/chrome-devtools/css/)
+* Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write a few sentences either on your blog or [below] + [A Five Minute Guide to Better Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
 
 ---
 #### Class 09 - Thursday September 27
