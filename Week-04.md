@@ -37,7 +37,8 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Claire Nunez [Article Response](http://claire-nunez.website/2018/09/18/data-article-response/) || [Sitemap/Wireframe](http://claire-nunez.website/my-journey-sitemap-wireframe/)
 * Mariano Bulfamante - [Sitemap & Wireframe](https://marianobulfamante.tumblr.com/post/178255324719/a-few-of-my-favorite-things-self-portrait) | [Article Response](https://marianobulfamante.tumblr.com/post/178381015469/who-controls-your-data-response)
 * Julia Rose Herman [Sitemap/Wireframe](http://juliarose.online/2018/09/19/wireframe-sitemap/)
-*** [Article Response](http://juliarose.online/2018/09/24/response-to-who-controls-your-data/)
+***
+[Article Response](http://juliarose.online/2018/09/24/response-to-who-controls-your-data/)
 
 * Katie Moore-Gillon [SiteMap+Wireframe](https://katieinfoweb.tumblr.com/post/178260729936/sitemap-and-wireframe)
 * Sumaia Akhand - [Article Response](https://sumaiasblog.wordpress.com/2018/09/18/who-controls-your-data/) | [Sitemap](https://sumaiasblog.wordpress.com/2018/09/20/sitemap/) | [Wireframe](https://sumaiasblog.wordpress.com/2018/09/20/wireframe/)
