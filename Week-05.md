@@ -21,5 +21,6 @@ All hw is due on Monday October 1
 ---
 #### Class 09 - Thursday September 27
 * Discuss Self Portrait HW
+* Intro to Midterm
 
 ##### Student Work:
