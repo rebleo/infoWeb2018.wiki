@@ -77,6 +77,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Mariano Bulfamante- [Storm Server Link](http://storm.cis.fordham.edu/~mbulfamante/) | [Tumblr Link](https://marianobulfamante.tumblr.com/post/178380684524/website-is-working-on-my-end-but-the-storm-server) HTML is working on Storm Server but CSS is not
 * [Leo](http://storm.cis.fordham.edu/~leonardosantos/)
 * [Julia Rose Herman](http://storm.cis.fordham.edu/~jherman17/)
+* [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/myweb/homepage.html)
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming/page1.html)
 * [Sumaia Akhand](https://storm.cis.fordham.edu/~suakhand/week%2004/)
 * [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/self_portrait/index.html)
