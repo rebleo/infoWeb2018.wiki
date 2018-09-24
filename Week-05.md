@@ -1,6 +1,7 @@
 #### Class 08 - Monday September 24
 * Discuss data reading
 * Discuss Self Portrait HW
+* Web + Typography
 
 ##### Inspiration + Resources:
 * Good website design!
