@@ -9,6 +9,7 @@
   * [SiteSee](https://sitesee.co/)
   * [Awwwards](https://www.awwwards.com/websites/)
 * [Google Font API](https://developers.google.com/fonts/)
+* [Google Chrome Plug-in - What Font is that?](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)
 * [Typewolf](https://www.typewolf.com/)
 
 ##### Resources:
