@@ -9,6 +9,7 @@
   * [SiteSee](https://sitesee.co/)
   * [Awwwards](https://www.awwwards.com/websites/)
 * [Google Font API](https://developers.google.com/fonts/)
+* [Typewolf](https://www.typewolf.com/)
 
 ##### Resources:
 * W3 - [CSS Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
