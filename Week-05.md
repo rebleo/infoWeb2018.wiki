@@ -1,6 +1,5 @@
 #### Class 08 - Monday September 24
 * Discuss Self Portrait HW
-* Layout - Grid System 
 
 ##### Inspiration:
 * Good website design!
