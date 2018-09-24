@@ -101,4 +101,4 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Ryan Slattery](http://storm.cis.fordham.edu/%7Erslattery3/aboutme.html)
 * [Katie Moore-Gillon](https://katieinfoweb.tumblr.com/post/178423690336/here-is-my-website-im-still-having-trouble-with)
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/)
-* [Kaylin Cavan](https://imgur.com/gallery/aBdyENT) Couldn't upload to storm
+* [Kaylin Cavan](http://storm.cis.fordham.edu/~kcavan/)
