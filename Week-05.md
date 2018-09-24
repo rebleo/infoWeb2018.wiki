@@ -1,4 +1,5 @@
 #### Class 08 - Monday September 24
+* Discuss data reading
 * Discuss Self Portrait HW
 
 ##### Inspiration:
