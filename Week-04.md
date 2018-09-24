@@ -83,5 +83,5 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [John Clancy](https://storm.cis.fordham.edu/~clancy/Week4/index.html)
 * [Kasper Grispino](http://storm.cis.fordham.edu/~grispino/index.html)
 
-*<a href="https://imgur.com/a/qBzqJG9">Evan Jaenichen</a> Pictures would not appear on storm server
+* Evan Jaenichen - <a href="https://imgur.com/a/qBzqJG9">Screenshot of Site</a> Pictures would not appear on storm server - storm.cis.fordham.edu/~ejaenichen
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/index2.html)
