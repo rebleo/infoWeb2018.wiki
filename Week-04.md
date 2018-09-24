@@ -87,3 +87,4 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/index2.html)
 
 * [Hannah Truelson](http://storm.cis.fordham.edu/~htruelson/SelfPortrait/)
+* [Hannah Logerfo](https://hannahlogerfo.wordpress.com/2018/09/24/my-website/) Still don't have access to storm
