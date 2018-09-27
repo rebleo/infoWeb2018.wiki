@@ -61,7 +61,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Rachel Smith [SiteMap/Wireframe](http://rachfortheskyy.tumblr.com/post/178291473282/for-classssssss)
 * Kaylin Cavan [SiteMap/Wireframe](https://imgur.com/gallery/Bvmf87I)
 * Katie Mays [Wireframe](http://contusio.tumblr.com/image/178320190354) | [Response](http://contusio.tumblr.com/post/178320625289/who-controls-your-data) 
-* Erinn Halasinski [Article Response](https://goo.gl/rdAj2H)
+* Erinn Halasinski [Article Response](https://goo.gl/rdAj2H) [Wireframe/SiteMap](https://goo.gl/7jAQkG)
 * Isabella Cimato [Article Response](https://bellawebinfo.tumblr.com/post/178422291525/article-response)
 ---
 #### Class 07 - Thursday September 20
