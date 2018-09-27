@@ -28,7 +28,7 @@
 ##### Assignment:
 All hw is due on Monday October 1
 * Code Exercise: [Chrome Dev Tools + CSS](https://developers.google.com/web/tools/chrome-devtools/css/)
-* Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write a few sentences either on your blog or [below](https://github.com/rebleo/infoWeb2018/wiki/Week-05#student-work) + [A Five Minute Guide to Better Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
+* Read: [The Follower Factory](https://www.nytimes.com/interactive/2018/01/27/technology/social-media-bots.html) - write 1-3 paragraphs either on your blog or [below](https://github.com/rebleo/infoWeb2018/wiki/Week-05#student-work) + [A Five Minute Guide to Better Type](https://www.pierrickcalvez.com/journal/a-five-minutes-guide-to-better-typography)
 
 ---
 #### Class 09 - Thursday September 27
