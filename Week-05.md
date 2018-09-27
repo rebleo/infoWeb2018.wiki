@@ -36,4 +36,4 @@ All hw is due on Monday October 1
 
 ##### Student Work:
 
-*Claire Dillon - This article's format? Super cool. Stealing someone else's identity and buying fake followers on Twitter for notoriety? Not cool at all. 
+* Claire Dillon - This article's format? Super cool. Stealing someone else's identity and buying fake followers on Twitter for notoriety? Not cool at all. 
