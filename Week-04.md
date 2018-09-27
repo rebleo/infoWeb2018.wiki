@@ -103,3 +103,4 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/)
 * [Mikel Panlilio](https://www.mikelpanlilio.com/blog/)
 * [Kaylin Cavan](http://storm.cis.fordham.edu/~kcavan/)
+* [Erinn Halasinski](https://codepen.io/ehalasinski/full/BOEOZq/)
