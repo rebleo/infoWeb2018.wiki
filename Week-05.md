@@ -33,6 +33,5 @@ All hw is due on Monday October 1
 * Discuss Self Portrait HW
 * Responsive CSS
 * Intro to Automated Grid Systems
-* Intro to Midterm
 
 ##### Student Work:
