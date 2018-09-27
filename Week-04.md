@@ -101,4 +101,5 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Ryan Slattery](http://storm.cis.fordham.edu/%7Erslattery3/aboutme.html)
 * [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/Week_4/Self_Portrait.html)
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/)
+* [Mikel Panlilio](https://www.mikelpanlilio.com/blog/)
 * [Kaylin Cavan](http://storm.cis.fordham.edu/~kcavan/)
