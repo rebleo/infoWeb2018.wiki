@@ -85,7 +85,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [John Clancy](https://storm.cis.fordham.edu/~clancy/Week4/index.html)
 * [Kasper Grispino](http://storm.cis.fordham.edu/~grispino/index.html)
 
-* [Evan Jaenichen](https://imgur.com/a/qBzqJG9) Pictures would not appear on storm server - [Storm Server](http://storm.cis.fordham.edu/~ejaenichen/?C=M;O=A)
+* [Evan Jaenichen](http://storm.cis.fordham.edu/~ejaenichen/?C=M;O=A) 
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/index2.html)
 
 * [Kasey Lacore](https://kaseynmdd.tumblr.com/post/178423133164/i-dont-have-access-to-the-storm-server-so-here) I don't have access to storm server
