@@ -3,7 +3,7 @@
 
 
 ##### Resources:
-* 
+* [960 Grid System](https://960.gs/)
 
 ##### Assignment:
 * Ggl Chrome - [CSS + Developer Tool Exercise](https://developers.google.com/web/tools/chrome-devtools/css/)
