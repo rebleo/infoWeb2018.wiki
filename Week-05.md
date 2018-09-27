@@ -5,6 +5,8 @@
 * Discuss Self Portrait HW
 * Web + Typography
 
+[** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week05/week05.pdf)
+
 ##### Inspiration + Resources:
 * Good website design!
   * [SiteInspire](https://www.siteinspire.com)
@@ -33,6 +35,8 @@ All hw is due on Monday October 1
 * Discuss Self Portrait HW
 * Responsive CSS
 * Intro to Automated Grid Systems
+
+[** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week05/week05.pdf)
 
 ##### Student Work:
 
