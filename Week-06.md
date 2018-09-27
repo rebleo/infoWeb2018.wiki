@@ -1,5 +1,6 @@
 #### Class 10 - Monday October 1
-* 
+* Intro to Midterm
+
 
 ##### Resources:
 * 
