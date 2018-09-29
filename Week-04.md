@@ -100,7 +100,7 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * [Destin Piagentini](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Week5/index.html)
 * [Ryan Slattery](http://storm.cis.fordham.edu/%7Erslattery3/aboutme.html)
 * [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/Week_4/Self_Portrait.html)
-* [Katie Mays](http://storm.cis.fordham.edu/~kmays/)
+* [Katie Mays](http://storm.cis.fordham.edu/~kmays/WebProgramming/SelfPortrait/)
 * [Mikel Panlilio](https://www.mikelpanlilio.com/blog/)
 * [Kaylin Cavan](http://storm.cis.fordham.edu/~kcavan/)
 * [Erinn Halasinski](https://codepen.io/ehalasinski/full/BOEOZq/)
