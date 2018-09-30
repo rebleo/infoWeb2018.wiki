@@ -39,4 +39,4 @@ All hw is due on Monday October 1
 [** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week05/week05.pdf)
 
 ##### Student Work:
-
+* [Leo](https://imgur.com/a/rBxcRD1)
