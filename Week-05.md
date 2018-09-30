@@ -45,3 +45,7 @@ All hw is due on Monday October 1
 > Okay, first something must be said about the fluid design and reading effects of this article. If javascript is the brew that makes this sorcery, sign me up. That was the coolest article I have read in a while, probably my life.
 >
 > I had no idea that the relatively elite celebrities bought bots for a fake following. For some reason, I always believed that it was only the wanna-be-famous and the influencers. This new knowledge makes me feel better about my online presence and following—as if I cared that much to begin with—because these people who I thought "made it" are actually still trying to make it, and care probably more than the average Twitter user about making it. That being said, Devumi is a weird company. If Twitter bans the use of fake followers, how are companies like that legal, let alone thrive? 
+
+**Claire Dillon**
+>The design and execution of this article? Super cool. Buying fake followers on Twitter whose identities were stolen from real people? Not cool at all. 
+>I can't believe the social media giants aren't doing something about this growing bot problem. Did they not see our most recent presidential election?? Don't get me wrong, some bots are really funny and cool. Like the Big Ben Bong account (that I personally follow) or the Everyword bot which has been tweeting every word in the English language. But there is zero regulation on Twitter when it comes to these bots, just like how there is zero regulation when it comes to reporting Twitter accounts - it's all up to Twitter users to report.
