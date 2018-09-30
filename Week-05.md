@@ -40,6 +40,7 @@ All hw is due on Monday October 1
 
 ##### Student Work:
 * [Leo](https://imgur.com/a/rBxcRD1)
+
 **Katie Mays**
 > Okay, first something must be said about the fluid design and reading effects of this article. If javascript is the brew that makes something this sorcery, sign me up. That was the coolest article I have read in a while, probably my life.
 >
