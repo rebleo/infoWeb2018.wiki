@@ -36,7 +36,7 @@ For Thursday:
 * Midterm Project Proposals
 * Code Studio
 
-##### Midterm Project Propoals:
+##### Midterm Project Proposals:
 1. Katie Mays
 2. Kasper
 3. Claire N.
