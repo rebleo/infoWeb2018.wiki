@@ -16,6 +16,7 @@
 * [Mouchett](http://www.mouchette.org)
 
 ##### Resources:
+* [MDN CSS Positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
 * [W3 Responsive Web Design - Grids](https://www.w3schools.com/Css/css_rwd_grid.asp)
 * [W3 Media Queries](https://www.w3schools.com/cssref/css3_pr_mediaquery.asp)
 * [MDN Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
