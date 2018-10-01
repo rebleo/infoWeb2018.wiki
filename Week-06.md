@@ -8,6 +8,7 @@
 * [Rhizome - Hyper Text Narratives](https://rhizome.org/art/artbase/collections/collection-hypertext/)
 * [Dia - Web-based Art](https://diaart.org/program/exhibitions-projects/type/web-project)
 * [MTAA](http://mtaa.net/)
+* [Yami Ichi](http://yami-ichi.biz/)
 * [My Boyfriend Came Back From War](http://www.teleportacia.org/war/)
 * [wwwwwwwww.jodi.org/](http://wwwwwwwww.jodi.org/)
 * [Depression Quest](http://www.depressionquest.com/)
