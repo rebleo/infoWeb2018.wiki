@@ -1,5 +1,4 @@
 #### Class 17 - Monday October 29
-* Intro to Midterm
 
 
 ##### Resources:
