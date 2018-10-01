@@ -132,4 +132,9 @@ Kasper Grispino
 
 Also, design of the article was so cool at first! The interactivity with the scrolling was really cool. I don't think the action itself was completely tied to the meat of the article, but it was a very cool and seamless scrolling feature. Definitely something that could be incorporated, with different styling, into many articles and stories. 
 
+
+**Erinn Halasinski**
+>This article is dope 10/10. I agree with what everyone is saying about the design. I wish more of the article was the cool scrolling thing; it’s easier to pay attention when I’m not just reading blocks of text. Also I read this on my phone, so I’ll have to check out what it looks like on a computer. 
+>It’s hard to believe that only 15% of users on Twitter are bots. I work for a social media company and we see so many bots everyday. I wonder if the accounts we run just attract more bots than others. Why doesn’t twitter delete the bois? Maybe not the good ones or the funny ones, but the bad, problematic hate speech ones. How can twitter balance controlling hate speech with not overstepping free speech? Also, should bots be given the same rights as regular users? 
+>I did a project for a different class on Venmo recently where someone used a Twitter bot to live tweet every Venmo transaction that contained words like drugs, sex, and money. He coded this bot just to be funny, but it blew up so big within an hour that he was asked to speak to many news sources and people started to have real conversations about privacy on Venmo. I think this kind of bot is super powerful and gathering data like that can be beneficial for society as a whole because of the ideas it makes people think about. But it’s still a bot. And there are other ways to gather the info like that, for example, check out vicemo.com. So why twitter, why the impact there?
 ***
