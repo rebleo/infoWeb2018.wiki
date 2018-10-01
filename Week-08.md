@@ -1,15 +1,12 @@
 #### Class 13 - Monday October 15
 
-##### Resources:
-
-
-##### Assignment:
-
-
+##### Midterm Presentations:
+*
+*
+*
 ---
+
 #### Class 14 - Thursday October 18
-##### Resources:
-
-
-##### Assignment:
-* 
+##### Midterm Presentations:
+*
+*
