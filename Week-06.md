@@ -1,8 +1,8 @@
 #### Class 10 - Monday October 1
 * Discuss Reading
+* Responsive CSS
 * Intro to Net Art
 * Intro to Midterm
-* Responsive CSS
 
 ##### Inspiration (net art):
 * [Rhizome - Hyper Text Narratives](https://rhizome.org/art/artbase/collections/collection-hypertext/)
