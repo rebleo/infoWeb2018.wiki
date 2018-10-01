@@ -5,7 +5,10 @@
 ##### Inspiration:
 * [Rhizome - Hyper Text Narratives](https://rhizome.org/art/artbase/collections/collection-hypertext/)
 * [Dia - Web-based Art](https://diaart.org/program/exhibitions-projects/type/web-project)
-* [Web Design](https://www.webdesign-inspiration.com/web-designs/type/product)
+* [My Boyfriend Came Back From War](http://www.teleportacia.org/war/)
+* [wwwwwwwww.jodi.org/](http://wwwwwwwww.jodi.org/)
+* [Depression Quest](http://www.depressionquest.com/)
+* [Mouchett](http://www.mouchette.org)
 
 ##### Resources:
 * [W3 Responsive Web Design - Grids](https://www.w3schools.com/Css/css_rwd_grid.asp)
