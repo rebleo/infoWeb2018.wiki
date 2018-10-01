@@ -1,4 +1,6 @@
 #### Class 10 - Monday October 1
+* Discuss Reading
+* Intro to Net Art
 * Intro to Midterm
 * Responsive CSS
 
