@@ -33,6 +33,17 @@ For Thursday:
 
 ---
 #### Class 11 - Thursday October 4
+* Midterm Project Proposals
+* Code Studio
 
-##### Assignment:
-* 
+##### Midterm Project Propoals:
+1. Katie Mays
+2. Kasper
+3. Claire N.
+4. Rachel
+5. Mariano
+6. Leo
+7. Hannah T.
+8. Destin
+9. Kasey
+10. Isabella
