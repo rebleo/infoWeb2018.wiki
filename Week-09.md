@@ -1,5 +1,4 @@
 #### Class 15 - Monday October 22
-* Intro to Midterm
 
 
 ##### Resources:
