@@ -27,7 +27,7 @@
 
 ##### Assignment:
 For Thursday:
-* Create a midterm project proposal. A slide deck or pdf that illustrates the concept and purpose of your site as well as a sitemap and wireframes for the different pages. This is due Thursday October 4th + October 11. We will (quickly) look at everyone’s proposal on those days.  Be prepared to spend 5 minutes discussing your idea with your classmates. 
+* Create a midterm project proposal. A slide deck or pdf that illustrates the concept and purpose of your site as well as a sitemap and wireframes for the different pages. This is due Thursday October 4th + October 11. We will (quickly) look at everyone’s proposal on those days. 
 
 ---
 #### Class 11 - Thursday October 4
