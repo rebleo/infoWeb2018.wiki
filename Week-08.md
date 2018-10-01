@@ -5,6 +5,8 @@
 *
 *
 ---
+##### Assignment:
+* Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 
 #### Class 14 - Thursday October 18
 ##### Midterm Presentations:
