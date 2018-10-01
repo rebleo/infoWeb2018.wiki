@@ -79,3 +79,9 @@ I think Twitter recently cleared a ton of fake accounts, but I know that with In
 
 **Johnny Nguyen**
 >The fancy/flashy designs on the website are cool. They make the website seem more interactive than it really is. The topic of bots in social media is not something that is new. This has been a thing since MySpace and other public forums. The only reason I believe that people seem to pay more attention to it now due to its prevalent appearance within the Trump/Hillary election. The problem all boils down to the cyber security of that company's website/platform. If these companies increased their security measures and cracked down on these bots, then it would probably be harder to write scripts for them in the first place. Bots are easy to spot due to their promotion of advertisements or their click-baiting messages. Although it is surprising to see how much these bots can influence others, they should not be a real threat to somebody's livelihood. In an age where social media can influence the opinions of millions of people, these bots can be used to exploit and gain profit off of many networks and platforms but at what actual cost. The bots are just something that misrepresents other people's identities and are nothing but a nuisance to the platform and everyone on it. Whatever  people post on the internet essentially become public information about themselves. People can choose to use that information whether it be good or bad through these bots but its up to the owner of the platforms to secure each person's identity. I'm not in support of these bots or anything but all i'm saying is that they're something that can be detected and remove if the right actions are taken.
+
+Kasper Grispino
+`sdsffs`
+***
+
+***
