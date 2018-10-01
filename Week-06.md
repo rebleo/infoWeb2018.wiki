@@ -4,7 +4,8 @@
 * Intro to Net Art
 * Intro to Midterm
 
-* [Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week06/week06.pdf)
+#### Class Notes
+* [Notes](https://github.com/rebleo/infoWeb2018/blob/master/week06/week06.pdf)
 * [Midterm](https://github.com/rebleo/infoWeb2018/blob/master/week06/mdtrm.pdf)
 
 ##### Inspiration (net art):
