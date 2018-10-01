@@ -2,6 +2,11 @@
 * Intro to Midterm
 * Responsive CSS
 
+##### Inspiration:
+* [Rhizome - Hyper Text Narratives](https://rhizome.org/art/artbase/collections/collection-hypertext/)
+* [Dia - Web-based Art](https://diaart.org/program/exhibitions-projects/type/web-project)
+* [Web Design](https://www.webdesign-inspiration.com/web-designs/type/product)
+
 ##### Resources:
 * [W3 Responsive Web Design - Grids](https://www.w3schools.com/Css/css_rwd_grid.asp)
 * [CSS-Tricks on Grids](https://css-tricks.com/snippets/css/css-grid-starter-layouts/)
