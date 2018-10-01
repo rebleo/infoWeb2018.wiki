@@ -1,6 +1,6 @@
 #### Class 10 - Monday October 1
 * Intro to Midterm
-
+* Responsive CSS
 
 ##### Resources:
 * [W3 Responsive Web Design - Grids](https://www.w3schools.com/Css/css_rwd_grid.asp)
@@ -9,12 +9,10 @@
 * [960 Grid System](https://960.gs/)
 
 ##### Assignment:
-* Ggl Chrome - [CSS + Developer Tool Exercise](https://developers.google.com/web/tools/chrome-devtools/css/)
+* Google Chrome - [CSS + Developer Tool Exercise](https://developers.google.com/web/tools/chrome-devtools/css/)
 
 ---
 #### Class 11 - Thursday October 4
-##### Resources:
-
 
 ##### Assignment:
 * 
