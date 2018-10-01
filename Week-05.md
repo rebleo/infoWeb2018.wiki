@@ -73,3 +73,4 @@ I think Twitter recently cleared a ton of fake accounts, but I know that with In
 > Before this article, when I thought of someone buying social media followers, the image of a young Soundcloud rapper or high school student came to mind. Never did I think people of this caliber would sink to this level. As I think more about it, though, I'm less surprised. It makes sense. Celebrities want to boost their status, so what better way to do it then by buying followers? 
 
 > The scary part, for me, arises with how the bots mimic actual users. Those bots use the pictures, names, and bios of non-consenting users to impersonate real people. This is a major breach of security as this could lead to real life consequences if any user is confused for their real counterpart. Though Devumi is shut down, the fact that there are other companies still doing this is scary to me.
+
