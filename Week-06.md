@@ -5,6 +5,7 @@
 * Intro to Midterm
 
 [** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week06/week06.pdf)
+[** Midterm](https://github.com/rebleo/infoWeb2018/blob/master/week06/mdtrm.pdf)
 
 ##### Inspiration (net art):
 * [Rhizome - Hyper Text Narratives](https://rhizome.org/art/artbase/collections/collection-hypertext/)
