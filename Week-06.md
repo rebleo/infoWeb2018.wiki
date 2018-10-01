@@ -9,7 +9,9 @@
 * [960 Grid System](https://960.gs/)
 
 ##### Assignment:
+(All hw is due 
 * Google Chrome - [CSS + Developer Tool Exercise](https://developers.google.com/web/tools/chrome-devtools/css/)
+* Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 
 ---
 #### Class 11 - Thursday October 4
