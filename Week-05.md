@@ -102,6 +102,11 @@ Kasper Grispino
 
 >On a lighter note and aside from the topic of bots, I found the design of the webpage very amusing and creative.
 
+**Mikel Panlilio**
+>To start, I thought the design of the article was great. The images at the start combined with the captions served as a good hook to the piece. Additionally, the interactive pieces throughout really helped clarify the points being made. That being said, I found the piece itself to be very eye opening. In a precious class, I learned about the dangers of the web, it's issues with privacy as well as the influence of social media. However, this article really put what I'd learned before in perspective. “Social media is a virtual world that is filled with half bots, half real people” was a quote that struck me. It's crazy to think that many social media influencers pay for followers and people don't bat at eye. This was also my first time hearing of Devumi. It's interesting/psychotic that people really use a service to boost a number on a phone. 
+
+>This article is also relevant because of the Facebook hack that just happened this weekend. Apparently, 50 millions accounts were hacked leading to security breaches. Facebook was unable to protect their users. This just shows how although social media may give people are certain "power" or "influence". Ultimately, it is just a flawed and vulnerable software.
+
 ***
 
 ***
