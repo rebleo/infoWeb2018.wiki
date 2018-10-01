@@ -107,6 +107,11 @@ Kasper Grispino
 
 >This article is also relevant because of the Facebook hack that just happened this weekend. Apparently, 50 millions accounts were hacked leading to security breaches. Facebook was unable to protect their users. This just shows how although social media may give people are certain "power" or "influence". Ultimately, it is just a flawed and vulnerable software.
 
+**Kasey Lacore**
+>On the one hand, what a beautifully designed article! I absolutely love how the designers were able to mimic what is actually like to scroll through twitter on the iPhone graphics. 
+
+>On the other hand, I had no idea that purchasing followers was such a common phenomenon. I think everyone is aware of how much having a high social media following can change your life. It was shocking to learn just the extent to which these followers are essentially fake. I feel like a hot topic nowadays is how social media effects self-confidence, and I know follower count and number of likes plays a big role in this. It is crazy to me that we let things like that effect us when in reality, the followers and likes aren't even genuine. Also, it is so, so creepy that these bots use real people's names and photos. 
+
 ***
 
 ***
