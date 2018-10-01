@@ -10,7 +10,7 @@
 
 ##### Assignment:
 For Thursday:
-
+* Create a midterm project proposal... Be prepared to spend 5 minutes discussing your idea with your classmates. 
 
 ---
 #### Class 11 - Thursday October 4
