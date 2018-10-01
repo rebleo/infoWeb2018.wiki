@@ -88,6 +88,9 @@ Kasper Grispino
 
 >While at times I think people tend to get too paranoid about technology, there is something to be said about this trend. I’ve read a couple of articles about how social media affects self-esteem, and the number of followers can play a big role in that. Funnily enough, Kanye wrote on twitter I think last week about how on social media platforms like Instagram and twitter, the number of followers you have shouldn’t be visible. I think there can definitely be a superiority complex among people who have tons and tons of followers even though it definitely should not correlate to self-worth. Maybe hiding the likes and followers would lead to a more authentic social media experience?  
 
+**Michaela Connelly**
+>I didn’t truly realize just how fake social media sites actually are. How do you know what's real anymore if social media is “filled with half bots, half real people.” And while I knew people could buy followers, the whole concept to me is a little embarrassing. It is sad that we live in a world where we are sometimes judged based on the amount of followers or likes we get on social media accounts. When the article revealed some of the people who have these fake Devumi followers, all I could think was how embarrassing that must be because it reveals just how badly they want to feel liked and important. And on an unrelated note, I thought the design elements on the website were super cool. My favorite part was how they got the iPhone screen to scroll as you scrolled down the page. 
+
 ***
 
 ***
