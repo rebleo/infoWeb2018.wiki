@@ -91,6 +91,11 @@ Kasper Grispino
 **Michaela Connelly**
 >I didn’t truly realize just how fake social media sites actually are. How do you know what's real anymore if social media is “filled with half bots, half real people.” And while I knew people could buy followers, the whole concept to me is a little embarrassing. It is sad that we live in a world where we are sometimes judged based on the amount of followers or likes we get on social media accounts. When the article revealed some of the people who have these fake Devumi followers, all I could think was how embarrassing that must be because it reveals just how badly they want to feel liked and important. And on an unrelated note, I thought the design elements on the website were super cool. My favorite part was how they got the iPhone screen to scroll as you scrolled down the page. 
 
+**Ryan Slattery**
+>My Mom always used to tell me to “believe in half of what you see and none of what you hear.” My Dad remixed this: “believe in some things, but don’t believe in anything on a computer or phone screen.”
+
+>Social Media and Bots are an issue in today’s technology. The fact that people use Devumi to make this fake image of themselves is absolutely outrageous. Shouldn’t people be using their money on something, perhaps, more beneficial to their actual lives and the people around them? Despite the stupidity that lingers around using fake accounts to make yourself look more popular on something the size of a pack of gum, the real danger lies within the ways these accounts are generated. Some of these bots create doppelgängers of actual users by using real pictures and names. They are even programmed to like photos, make posts, and interact with other accounts. But what is the expense of generating fake accounts? Are we putting our own privacy at risk for these bots to use our photos and information?
+
 ***
 
 ***
