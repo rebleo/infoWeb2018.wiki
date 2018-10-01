@@ -112,6 +112,11 @@ Kasper Grispino
 
 >On the other hand, I had no idea that purchasing followers was such a common phenomenon. I think everyone is aware of how much having a high social media following can change your life. It was shocking to learn just the extent to which these followers are essentially fake. I feel like a hot topic nowadays is how social media effects self-confidence, and I know follower count and number of likes plays a big role in this. It is crazy to me that we let things like that effect us when in reality, the followers and likes aren't even genuine. Also, it is so, so creepy that these bots use real people's names and photos. 
 
+**Ted Shinozuka**
+>From the perspective of web development, the article was very well done. Some of the effects and transitions contained within the article were genuinely impressive and creative, and I haven't seen many other webpages employ these kinds of effects.
+
+>Regarding the actual subject matter of the article, I found it to be well-researched, but unsurprising. The paid social-media-follower-bot phenomenon is something that I think most people already knew about or at least suspected. Whether it is a serious problem or not is a better question, and I am still unconvinced either way. I certainly see the issues that arise from virtual identity theft and the deception of artificially boosting influence, but it is not illegal. Perhaps selling something or making a deal based on your notoriety, using the amount of followers you have as a proxy, could be considered to be fraud. However, that does not represent the majority of the cases cited in the article, and the only real violations of any kind are those of terms of service on the social media platform itself. Again, this is not a legal violation, and the only consequence would be termination of your use of that platform. In summary, I'm not sure how harmful this phenomenon is, and the article did not convince me.
+
 ***
 
 ***
