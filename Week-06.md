@@ -14,6 +14,8 @@
 
 ##### Resources:
 * [W3 Responsive Web Design - Grids](https://www.w3schools.com/Css/css_rwd_grid.asp)
+* [W3 Media Queries](https://www.w3schools.com/cssref/css3_pr_mediaquery.asp)
+* [MDN Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
 * [CSS-Tricks on Grids](https://css-tricks.com/snippets/css/css-grid-starter-layouts/)
 * [CSS Frameworks Overview](https://webdesign.tutsplus.com/articles/using-the-960-grid-system-as-a-design-framework--webdesign-2036)
 * [960 Grid System](https://960.gs/)
