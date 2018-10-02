@@ -51,3 +51,4 @@ For Thursday:
 8. Destin
 9. Kasey
 10. Isabella
+11. [Julia Rose Herman] (https://docs.google.com/presentation/d/17OcoJp5aAznZ8i1zYJtoFlAzBCaVbkCYNd35pKW_Uug/edit?usp=sharing) 
