@@ -45,7 +45,7 @@ For Thursday:
 2. Kasper
 3. Claire N.
 4. Rachel
-5. Mariano
+5. [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178700079609/mid-term-proposal-pixar-theory)
 6. Leo
 7. Hannah T.
 8. Destin
