@@ -60,7 +60,11 @@ Write 1-3 paragraphs on your blog and post a link to it [below](https://github.c
 * Hannah Truelson [Response to Reading](http://truelsonnmdd.blogspot.com/2018/09/info-web-programming-response-to-who.html) | [Sitemap/Wireframe](http://truelsonnmdd.blogspot.com/2018/09/info-web-sitemapwirefram.html)
 * Rachel Smith [SiteMap/Wireframe](http://rachfortheskyy.tumblr.com/post/178291473282/for-classssssss)
 * Kaylin Cavan [SiteMap/Wireframe](https://imgur.com/gallery/Bvmf87I)
-* Katie Mays [Wireframe](http://contusio.tumblr.com/image/178320190354) | [Response](http://contusio.tumblr.com/post/178320625289/who-controls-your-data) 
+* Katie Mays [Wireframe](http://contusio.tumblr.com/image/178320190354) | Response below 👍 
+>I am scared. The article outlined the horror that is the modern era, a reality I try not to think about. I have a true love-hate relationship with my devices. They, alongside the world wide web and internet, make life so much easier (probably too much easier). But at the same time, the mystery question that is what they plan to do with this data is as fascinating as it is utterly terrifying. How can the sharing of personal data be legal? Aren’t there laws against that…? Yes? and you’re saying that doesn’t stop them? Well, what now? All the vague language surrounding their user agreements needs to be clarified. 
+>
+>I am unsure if I will now go forward to request my data from these big companies because I do not think it will answer the question: “Well what are they using this for?” If I can find an optimal way to hold safe my data first, then I would request it for keeping. For now, I suppose I am just going to remain victim to the big data companies I feel I cannot live without (Spotify mainly honestly). I hope to one day drop off the grid and drop Snapchat, Instagram, and Facebook altogether. 
+
 * Erinn Halasinski [Article Response](https://goo.gl/rdAj2H) [Wireframe/SiteMap](https://goo.gl/7jAQkG)
 * Isabella Cimato [Article Response](https://bellawebinfo.tumblr.com/post/178422291525/article-response)
 ---
