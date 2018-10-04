@@ -46,7 +46,7 @@ For Thursday:
 3. [Claire Nunez](https://docs.google.com/presentation/d/1rB-rms6X9hp6elIVK90TjXZyG1HTI8-4l2_1F4jyziE/edit?usp=sharing)
 4. [Rachel](https://docs.google.com/presentation/d/1EY6Tnxo0oPRgH7qAcu_mFHEBB5yXvgSgvTnLzFtdtbE/edit?usp=sharing)
 5. [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178700079609/mid-term-proposal-pixar-theory)
-6. Leo
+6. [Leo](https://docs.google.com/presentation/d/1fyzJN4dZBRz2eC2Y8JiSK8igZCoXn3iZpeYKwQ-u9Yw/edit#slide=id.gc6f9e470d_0_126)
 7. Hannah T.
 8. [Destin](https://docs.google.com/presentation/d/1yjWrRR3_ymFO4JF-WSuROlRt1islor1XxOCzwiT_bWc/edit?usp=sharing)
 9. Kasey
