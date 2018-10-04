@@ -47,9 +47,7 @@ For Thursday:
 4. [Rachel](https://docs.google.com/presentation/d/1EY6Tnxo0oPRgH7qAcu_mFHEBB5yXvgSgvTnLzFtdtbE/edit?usp=sharing)
 5. [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178700079609/mid-term-proposal-pixar-theory)
 6. [Leo](https://docs.google.com/presentation/d/1fyzJN4dZBRz2eC2Y8JiSK8igZCoXn3iZpeYKwQ-u9Yw/edit#slide=id.gc6f9e470d_0_126)
-7. Hannah T.
-8. [Destin](https://docs.google.com/presentation/d/1yjWrRR3_ymFO4JF-WSuROlRt1islor1XxOCzwiT_bWc/edit?usp=sharing)
-9. Kasey
-10. [Isabella](https://docs.google.com/presentation/d/1Y7m3jgfoFDfz_V4KdPB_N7QQNBy2jh2jtyvjSbuJ5RQ/edit#slide=id.g438eea9e13_0_53)
-11. [Julia Rose Herman](https://docs.google.com/presentation/d/17OcoJp5aAznZ8i1zYJtoFlAzBCaVbkCYNd35pKW_Uug/edit?usp=sharing) 
-12. [Ryan Slattery](https://docs.google.com/presentation/d/1t3XqIpdgtyTr2EKXkBYRvbiHouT0SrXDlDzxzGqDA14/edit#slide=id.g438ed794b9_0_62)
+7. [Destin](https://docs.google.com/presentation/d/1yjWrRR3_ymFO4JF-WSuROlRt1islor1XxOCzwiT_bWc/edit?usp=sharing)
+8. [Isabella](https://docs.google.com/presentation/d/1Y7m3jgfoFDfz_V4KdPB_N7QQNBy2jh2jtyvjSbuJ5RQ/edit#slide=id.g438eea9e13_0_53)
+9. [Julia Rose Herman](https://docs.google.com/presentation/d/17OcoJp5aAznZ8i1zYJtoFlAzBCaVbkCYNd35pKW_Uug/edit?usp=sharing) 
+10. [Ryan Slattery](https://docs.google.com/presentation/d/1t3XqIpdgtyTr2EKXkBYRvbiHouT0SrXDlDzxzGqDA14/edit#slide=id.g438ed794b9_0_62)
