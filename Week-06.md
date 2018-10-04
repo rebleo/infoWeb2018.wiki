@@ -48,7 +48,7 @@ For Thursday:
 5. [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178700079609/mid-term-proposal-pixar-theory)
 6. Leo
 7. Hannah T.
-8. Destin
+8. [Destin](https://docs.google.com/presentation/d/1yjWrRR3_ymFO4JF-WSuROlRt1islor1XxOCzwiT_bWc/edit?usp=sharing)
 9. Kasey
 10. [Isabella](https://docs.google.com/presentation/d/1Y7m3jgfoFDfz_V4KdPB_N7QQNBy2jh2jtyvjSbuJ5RQ/edit#slide=id.g438eea9e13_0_53)
 11. [Julia Rose Herman](https://docs.google.com/presentation/d/17OcoJp5aAznZ8i1zYJtoFlAzBCaVbkCYNd35pKW_Uug/edit?usp=sharing) 
