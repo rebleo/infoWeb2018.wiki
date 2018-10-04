@@ -38,7 +38,6 @@ For Thursday:
 ---
 #### Class 11 - Thursday October 4
 * Midterm Project Proposals
-* Code Studio
 
 ##### Midterm Project Proposals:
 1. [Katie Mays](https://docs.google.com/presentation/d/1l1wO0FuEhPGkoKxgi5tWQVGn1Zbw1u7r4otCu9R7F1o/edit?usp=sharing)
