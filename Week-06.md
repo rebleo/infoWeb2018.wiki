@@ -43,7 +43,7 @@ For Thursday:
 ##### Midterm Project Proposals:
 1. Katie Mays
 2. Kasper
-3. Claire N.
+3. [Claire Nunez](https://docs.google.com/presentation/d/1rB-rms6X9hp6elIVK90TjXZyG1HTI8-4l2_1F4jyziE/edit?usp=sharing)
 4. Rachel
 5. [Mariano Bulfamante](https://marianobulfamante.tumblr.com/post/178700079609/mid-term-proposal-pixar-theory)
 6. Leo
