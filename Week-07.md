@@ -9,7 +9,7 @@
 3. John
 4. Michaela
 5. Kelly
-6. Claire D.
+6. [Claire D.](https://spark.adobe.com/page/uzGAtkWI0F3Kf/)
 7. Erinn
 8. Julia
 9. Antonio
