@@ -1,6 +1,7 @@
 #### Class 12 - Thursday October 11
 * Midterm Project Proposals
 * Code Studio
+[Store user data in cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
 
 
 ##### Midterm Project Proposals:
