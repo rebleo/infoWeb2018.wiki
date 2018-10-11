@@ -4,7 +4,7 @@
 
 
 ##### Midterm Project Proposals:
-1. Sumaia
+1. [Sumaia](https://docs.google.com/presentation/d/1IVbMQyGJmRYZaTw1mIdYOnVxMwYV-TTu90RVzV3R6U0/edit?usp=sharing)
 2. Kaylin
 3. John
 4. Michaela
