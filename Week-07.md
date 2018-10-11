@@ -12,7 +12,7 @@
 6. [Erinn](https://goo.gl/u3U4H6)
 7. Julia
 8. [Antonio](http://storm.cis.fordham.edu/~yhong36/propersal/proindex.html)
-9.  [Evan](https://docs.google.com/presentation/d/1L9Hvuk9dfP5thEcx2BuTKHJmi5oSbcXdicXtJNVVtFM/edit#slide=id.g43b9fa29cc_0_11)
+9.  [Evan](https://docs.google.com/presentation/d/1L9Hvuk9dfP5thEcx2BuTKHJmi5oSbcXdicXtJNVVtFM/edit?usp=sharing)
 10. [Hannah L.](https://docs.google.com/presentation/d/1_nXQZ7kniX2hLvqVV6ZkcvZe-_kWW8kseU4Zw6iZDXo/edit#slide=id.gc6f73a04f_0_0)
 11. [Katie MG](https://docs.google.com/presentation/d/10XNGbi0lgMt0DsTjsCgT3r1kKpUHVG9gVI0-I1YDT_g/edit#slide=id.p)
 12. [Johnny](https://docs.google.com/presentation/d/1zUHl5IyDRFAQsQr7YU7M5i4hFgqzChuKt2J0-iNgVHA/edit?usp=sharing)
