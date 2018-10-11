@@ -20,4 +20,4 @@
 14. Ted
 15. Ryan
 16. Harry
-17. Mikel
+17. [Mikel] (https://docs.google.com/presentation/d/1H3tYBqyvL-FgR14EEoYtKgs4146hCkitU4iKp1Jh_4c/edit?usp=sharing)
