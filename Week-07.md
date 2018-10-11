@@ -5,7 +5,7 @@
 
 ##### Midterm Project Proposals:
 1. [Sumaia](https://docs.google.com/presentation/d/1IVbMQyGJmRYZaTw1mIdYOnVxMwYV-TTu90RVzV3R6U0/edit?usp=sharing)
-2. [Kaylin](https://docs.google.com/presentation/d/1xwr2rO0AJQIyx5JK0mBouF1uMdrny3tSTGmMh-0tdDM/edit#slide=id.g44d2852bbf_0_559)
+2. [Kaylin](https://docs.google.com/presentation/d/1xwr2rO0AJQIyx5JK0mBouF1uMdrny3tSTGmMh-0tdDM/edit?usp=sharing)
 3. [Michaela](https://docs.google.com/presentation/d/1FJgNDk-XZRA2I4A3-jqo0rtZHgdGrsv8Xb0yueb1CXY/edit#slide=id.g44d616e3b2_0_110)
 4. Kelly
 5. [Claire D.](https://spark.adobe.com/page/uzGAtkWI0F3Kf/)
