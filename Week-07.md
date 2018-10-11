@@ -16,7 +16,7 @@
 10. Evan
 11. Hanna L.
 12. Katie MG
-13. [Johnny](https://drive.google.com/file/d/1i364ohMQ3OCCRRzEM1KWKnw47X0EA9DZ/view?usp=sharing)
+13. [Johnny](https://docs.google.com/presentation/d/1zUHl5IyDRFAQsQr7YU7M5i4hFgqzChuKt2J0-iNgVHA/edit?usp=sharing)
 14. Ted
 15. Ryan
 16. Harry
