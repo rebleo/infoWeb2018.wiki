@@ -50,3 +50,4 @@ For Thursday:
 8. [Isabella](https://docs.google.com/presentation/d/1Y7m3jgfoFDfz_V4KdPB_N7QQNBy2jh2jtyvjSbuJ5RQ/edit#slide=id.g438eea9e13_0_53)
 9. [Julia Rose Herman](https://docs.google.com/presentation/d/17OcoJp5aAznZ8i1zYJtoFlAzBCaVbkCYNd35pKW_Uug/edit?usp=sharing) 
 10. [Ryan Slattery](https://docs.google.com/presentation/d/1t3XqIpdgtyTr2EKXkBYRvbiHouT0SrXDlDzxzGqDA14/edit#slide=id.g438ed794b9_0_62)
+11. [Kelly Czochanski](https://docs.google.com/presentation/d/1i4UVVabSPQjS8WLM5X9_gro8XbmLv2i8A8ChpP6gu4s/edit?usp=sharing)
