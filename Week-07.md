@@ -9,7 +9,7 @@
 3. [Michaela](https://docs.google.com/presentation/d/1FJgNDk-XZRA2I4A3-jqo0rtZHgdGrsv8Xb0yueb1CXY/edit#slide=id.g44d616e3b2_0_110)
 4. Kelly
 5. [Claire D.](https://spark.adobe.com/page/uzGAtkWI0F3Kf/)
-6. [Erinn] (https://goo.gl/u3U4H6)
+6. [Erinn](https://goo.gl/u3U4H6)
 7. Julia
 8. Antonio
 9.  [Evan](https://docs.google.com/presentation/d/1L9Hvuk9dfP5thEcx2BuTKHJmi5oSbcXdicXtJNVVtFM/edit#slide=id.g43b9fa29cc_0_11)
