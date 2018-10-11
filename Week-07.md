@@ -18,6 +18,5 @@
 12. Katie MG
 13. [Johnny](https://docs.google.com/presentation/d/1zUHl5IyDRFAQsQr7YU7M5i4hFgqzChuKt2J0-iNgVHA/edit?usp=sharing)
 14. Ted
-15. Ryan
-16. Harry
-17. [Mikel](https://docs.google.com/presentation/d/1H3tYBqyvL-FgR14EEoYtKgs4146hCkitU4iKp1Jh_4c/edit?usp=sharing)
+15. Harry
+16. [Mikel](https://docs.google.com/presentation/d/1H3tYBqyvL-FgR14EEoYtKgs4146hCkitU4iKp1Jh_4c/edit?usp=sharing)
