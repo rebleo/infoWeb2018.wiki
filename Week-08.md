@@ -1,7 +1,7 @@
 #### Class 13 - Monday October 15
 
 ##### Midterm Presentations:
-*
+* [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/)
 *
 *
 ---
