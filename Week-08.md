@@ -2,7 +2,7 @@
 
 ##### Midterm Presentations:
 * [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/)
-*
+* [Katie Mays](http://storm.cis.fordham.edu/~kmays/WebProgramming/MidtermProject/)
 *
 ---
 ##### Assignment:
