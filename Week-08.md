@@ -8,7 +8,7 @@
 * [Kasper](http://storm.cis.fordham.edu/%7Egrispino/web_week_8/)
 * [Sumaia](http://storm.cis.fordham.edu/~suakhand/Midterm/)
 * [Kaylin](http://storm.cis.fordham.edu/~kcavan/Web/)
-*[Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming%20midterm/opener.html)
+* [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming%20midterm/opener.html)
 ---
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
