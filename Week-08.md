@@ -5,7 +5,7 @@
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/WebProgramming/MidtermProject/)
 * [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/Week_7/)
 * [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/)
-* [Kasper](http://storm.cis.fordham.edu/%7Egrispino/web_week_8/)
+* [Kasper](http://storm.cis.fordham.edu/%7Egrispino/web_week8_v2/)
 * [Sumaia](http://storm.cis.fordham.edu/~suakhand/Midterm/)
 * [Kaylin](http://storm.cis.fordham.edu/~kcavan/Web/)
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming%20midterm/opener.html)
