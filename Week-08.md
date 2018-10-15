@@ -27,6 +27,7 @@
 
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
+* BONUS TXTS: [This Will Download a Zip w/ 4 different WebDev pdfs](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
 #### Class 14 - Thursday October 18
 ##### Midterm Presentations:
