@@ -6,6 +6,7 @@
 * [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/Week_7/)
 * [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/)
 * [Kasper](http://storm.cis.fordham.edu/%7Egrispino/web_week8/)
+* [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/midterm%20web/start.html)
 * [Sumaia](http://storm.cis.fordham.edu/~suakhand/Midterm/)
 * [Kaylin](http://storm.cis.fordham.edu/~kcavan/Web/)
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming%20midterm/opener.html)
