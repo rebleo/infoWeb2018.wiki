@@ -6,6 +6,7 @@
 * [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/Week_7/)
 * [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/)
 * [Kasper](http://storm.cis.fordham.edu/%7Egrispino/web_week_8/)
+[Sumaia](http://storm.cis.fordham.edu/~suakhand/Midterm/)
 ---
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
