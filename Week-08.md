@@ -12,6 +12,7 @@
 * [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/MIDTERM/homepage.html)
 * [Kasey Lacore](https://codepen.io/kasey-lacore/project/full/XpyaQW/)
 * [Mikel Panlilio](http://storm.cis.fordham.edu/~epanlilio/midterm%20project/index.html)
+* [Hannah Logerfo](http://storm.cis.fordham.edu/~hlogerfo/Midterm/index.html)
 ---
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
