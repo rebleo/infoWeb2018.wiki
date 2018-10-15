@@ -30,6 +30,4 @@
 * BONUS TXTS: [This Will Download a Zip w/ 4 different WebDev pdfs](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
 #### Class 14 - Thursday October 18
-##### Midterm Presentations:
-*
-*
+##### Midterm Presentations
