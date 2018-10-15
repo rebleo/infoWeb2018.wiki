@@ -20,6 +20,7 @@
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/cisc2350mt/mt.html)
 * [Kelly Czochanski](http://storm.cis.fordham.edu/~kczochanski/Midterm/midterm.html)
 * [Hannah Truelson](https://storm.cis.fordham.edu/~htruelson/WebMidterm/index.html)
+* [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/midterm2.html)
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 
