@@ -21,7 +21,7 @@
 
 
 ##### Assignment:
-
+* Read - [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194)
 
 ---
 #### Class 16 - Thursday October 25
