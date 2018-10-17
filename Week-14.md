@@ -2,7 +2,6 @@
 * CSS Layout
 * CSS Animation
 
-##### Resources:
 ##### RWD Resources:
 * [Responsive Web Design Is](https://responsivedesign.is/)
 * [Responsive Web Resources](https://bradfrost.github.io/this-is-responsive/resources.html)
