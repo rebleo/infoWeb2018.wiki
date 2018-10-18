@@ -24,7 +24,6 @@
 
 ---
 #### Class 16 - Thursday October 25
-##### Resources:
 
 
 ##### Assignment:
