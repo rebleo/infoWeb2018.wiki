@@ -27,7 +27,7 @@
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/midterm_website/)
 * [L30](https://storm.cis.fordham.edu/~leonardosantos/)
 * [Destin Piagentini](https://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Midterm)
-* [Yuxuan](https://storm.cis.fordham.edu/~ywu186/Index)
+* [Yuxuan](https://storm.cis.fordham.edu/~ywu186/Index.html)
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * BONUS TXTS: [This Will Download a Zip w/ 4 different WebDev pdfs](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
