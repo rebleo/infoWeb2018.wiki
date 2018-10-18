@@ -25,7 +25,7 @@
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/AcropolisDiner.html)
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/)
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/midterm_website/)
-* [Leo](https://storm.cis.fordham.edu/~leonardosantos/)
+* [L30](https://storm.cis.fordham.edu/~leonardosantos/)
 
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
