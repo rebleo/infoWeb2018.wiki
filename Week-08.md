@@ -22,11 +22,10 @@
 * [Hannah Truelson](https://storm.cis.fordham.edu/~htruelson/WebMidterm/index.html)
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/midterm2.html)
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/midsite/)
-* [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/AcropolisDiner.html)
+* [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/)
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/)
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/midterm_website/)
 * [L30](https://storm.cis.fordham.edu/~leonardosantos/)
-* [Destin Piagentini](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Midterm/index.html)
 
 ##### Assignment:
 * Read: [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
