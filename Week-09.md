@@ -1,7 +1,6 @@
 #### Class 15 - Monday October 22
 * Finish Midterm Presentations
-* CSS Layout
-* CSS Animation
+* CSS RWD Layout
 
 ##### RWD Resources:
 * [Responsive Web Design Is](https://responsivedesign.is/)
@@ -20,11 +19,12 @@
 * [CSS Grid + Responsive Layout](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - sometimes this link doesn't load - try it a few times
 
 ##### Assignment:
+For Thursday -->
 * Read - [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194)
 
 ---
 #### Class 16 - Thursday October 25
-
+* CSS Animation
 
 ##### Assignment:
 * 
