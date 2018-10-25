@@ -18,7 +18,7 @@
 * [CSS Grid + Responsive Layout](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - sometimes this link doesn't load - try it a few times
 
 ##### CSS + Animation Resources: (Please feel free to add to this!)
-* [Disney's 12 Principles of Animations](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
+* [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
 * [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
 * [MDN's Using CSS Animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
 * [MDN @keyframes at-rule](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
