@@ -19,6 +19,7 @@
 
 ##### CSS + Animation Resources: (Please feel free to add to this!)
 * [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
+* [MDN's Using CSS Animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
 * [Daneden's Animation Repo](https://github.com/daneden/animate.css)
 * [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
 
