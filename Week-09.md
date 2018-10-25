@@ -7,6 +7,7 @@
 * [Media Queries](https://mediaqueri.es/)
 * [Exporting Images for the Web](https://helpx.adobe.com/photoshop/how-to/export-image-web.html)
 * [Example of Responsive Image Gallery](https://www.w3schools.com/css/css_image_gallery.asp)
+* [Viewport Sized Typography](https://css-tricks.com/viewport-sized-typography/)
 ##### CSS Grid + Flexbox Resources:
 * [W3 CSS Flexbox](https://www.w3schools.com/css/css3_flexbox.asp)
 * [W3 Grid Layout](https://www.w3schools.com/css/css_grid.asp)
@@ -36,4 +37,5 @@ For Thursday -->
 * CSS Animation
 
 ##### Assignment:
-* 
+* Watch/Do:
+* Do: Create a "sketch" using HTML+CSS transition + animation properties. 
