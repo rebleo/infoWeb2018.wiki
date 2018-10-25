@@ -1,6 +1,5 @@
 #### Class 15 - Monday October 22
 * Finish Midterm Presentations
-* CSS RWD Layout
 
 ##### RWD Resources:
 * [Responsive Web Design Is](https://responsivedesign.is/)
@@ -24,6 +23,8 @@ For Thursday -->
 
 ---
 #### Class 16 - Thursday October 25
+* Discuss O'Reily Readings - Web 2.0 + Web Squared
+* CSS RWD Layout
 * CSS Animation
 
 ##### Assignment:
