@@ -17,6 +17,11 @@
 * [CSS Tricks - Complete Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [CSS Grid + Responsive Layout](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - sometimes this link doesn't load - try it a few times
 
+##### RWD Resources:
+* [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
+* [Daneden's Animation Repo](https://github.com/daneden/animate.css)
+* [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
+
 ##### Assignment:
 For Thursday -->
 * Read - [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194)
