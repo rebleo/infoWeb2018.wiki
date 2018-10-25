@@ -37,5 +37,5 @@ For Thursday -->
 * CSS Animation
 
 ##### Assignment:
-* Watch/Do:
+* Watch: [Dan Shiffman - Intro to JS Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * Do: Create a "sketch" using HTML+CSS transition + animation properties. 
