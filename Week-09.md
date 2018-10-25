@@ -40,4 +40,4 @@ For Thursday -->
 * (If yr new to programming) Watch: 
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1](https://www.youtube.com/watch?v=yPWkPOfnGsw&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 13min.
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.2](https://www.youtube.com/watch?v=MXs1cOlidWs)
-* Do: Create a webpage using CSS transition + animation properties. 
+* Do: Create a webpage using CSS transition + animation properties. 7min
