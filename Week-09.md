@@ -37,6 +37,6 @@ For Thursday -->
 * CSS Animation
 
 ##### Assignment:
-* Watch: 
-  * [Dan Shiffman - Intro to Programming w/ p5.js](https://www.youtube.com/watch?v=yPWkPOfnGsw&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* (If yr new to programming) Watch: 
+  * [Dan Shiffman - Intro to Programming w/ p5.js](https://www.youtube.com/watch?v=yPWkPOfnGsw&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 13min.
 * Do: Create a webpage using CSS transition + animation properties. 
