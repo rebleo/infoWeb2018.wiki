@@ -2,6 +2,7 @@
 
 
 ##### Resources:
+* [Intro 2 p5.js](https://p5js.org/get-started/)
 
 
 ##### Assignment:
