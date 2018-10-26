@@ -7,6 +7,7 @@
 * [Animate.css](https://daneden.github.io/animate.css/)
 * [CSS Shake](https://github.com/elrumordelaluz/csshake)
 * [Bounce.js](https://github.com/tictail/bounce.js)
+* [Anime.js](https://github.com/juliangarnier/anime)
 
 
 ##### Assignment:
