@@ -1,5 +1,7 @@
 #### Class 17 - Monday October 29
-
+* Disucss HW
+* More CSS Animating
+* Intro to JavaScript
 
 ##### Advanced Animation Resources:
 * [Animate.css](https://daneden.github.io/animate.css/)
@@ -8,7 +10,6 @@
 
 
 ##### Assignment:
-
 
 ---
 #### Class 18 - Thursday November 1
