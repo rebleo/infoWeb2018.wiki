@@ -37,6 +37,8 @@ For Thursday -->
 * CSS RWD Layout
 * CSS Animation
 
+[** Class Notes](https://github.com/rebleo/infoWeb2018/blob/master/week09/week09.pdf)
+
 ##### Assignment:
 * (If yr new to programming) Watch: 
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1](https://www.youtube.com/watch?v=yPWkPOfnGsw&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 13min.
