@@ -1,9 +1,10 @@
 #### Class 17 - Monday October 29
 
 
-##### Animation Resources:
+##### Advanced Animation Resources:
 * [Animate.css](https://daneden.github.io/animate.css/)
 * [CSS Shake](https://github.com/elrumordelaluz/csshake)
+* [Bounce.js](https://github.com/tictail/bounce.js)
 
 
 ##### Assignment:
