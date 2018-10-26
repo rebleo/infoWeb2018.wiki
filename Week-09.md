@@ -49,5 +49,5 @@ For Thursday -->
   * Do: Create a [p5.js web editor](https://editor.p5js.org/) Account + create a sketch based on techs + concepts from chapters 1.0 - 1.3. Post a link to your [work below](https://github.com/rebleo/infoWeb2018/wiki/Week-09#student-work)...
 
 ##### Student Work:
-* Prof Leopold [site](http://) - [p5.js sketch](https://editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM)
+* Prof Leopold [My Great Responsive/Animation Page](http://storm.cis.fordham.edu/~rleopold/week04/) - [My Great p5.js sketch](https://editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM)
 * name 2
