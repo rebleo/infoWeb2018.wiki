@@ -3,6 +3,7 @@
 
 ##### Animation Resources:
 * [Animate.css](https://daneden.github.io/animate.css/)
+* [CSS Shake](https://github.com/elrumordelaluz/csshake)
 
 
 ##### Assignment:
