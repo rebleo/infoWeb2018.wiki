@@ -1,7 +1,8 @@
 #### Class 17 - Monday October 29
 
 
-##### Resources:
+##### Animation Resources:
+* [Animate.css](https://daneden.github.io/animate.css/)
 
 
 ##### Assignment:
