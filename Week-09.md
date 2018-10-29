@@ -55,3 +55,4 @@ For Thursday -->
 * Mariano Bulfamante - [Responsive Webpage](http://storm.cis.fordham.edu/~mbulfamante/) | [p5 Sketch](https://editor.p5js.org/mbulfamante/sketches/ryuAhqXhX)
 * Claire Nunez - [Webpage](http://storm.cis.fordham.edu/~cnunez8/programming/responsivepage.html) | [one-earred bunny](https://editor.p5js.org/cnunez8/sketches/BJsZd2m2m)
 * Julia Rose Herman - [P5 Chocolate Chip Cookie](https://editor.p5js.org/juliaroseherman/full/BJ3Umam37)
+* Hannah Truelson - [Webpage](http://storm.cis.fordham.edu/~htruelson/AnimationHW/)
