@@ -61,7 +61,7 @@ For Thursday -->
 * Antonio Hong [webpage](http://storm.cis.fordham.edu/~yhong36/words/) | [P5](https://editor.p5js.org/antoniohyy/sketches/SkCLRCN2m)
 * Katie Moore-Gillon - [Sketch](https://editor.p5js.org/kmooregillon/full/B10baqmh7)
 * Claire Dillon - [Responsive CSS](http://storm.cis.fordham.edu/~cdillon11/responsive/), [Sketch](https://editor.p5js.org/the_dillster/sketches/BJIVl0N2X)
-* Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)
+* Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)| [Webpage](http://storm.cis.fordham.edu/~kcavan/halloween/animationexample.html)
 * Ryan Slattery - [Webpage](http://storm.cis.fordham.edu/~rslattery3/ResponsiveCSS/) | [Sketch](https://editor.p5js.org/rtslattery/sketches/HkNEN0N3Q)
 * Kasper Grispino - [Sketch](https://editor.p5js.org/kgrispino/sketches/HkORPRN37)
 * Kasey Lacore- [Sketch](https://editor.p5js.org/klacore/sketches/SywjVC42m) | [Webpage](https://codepen.io/kasey-lacore/pen/wYZNyP)
