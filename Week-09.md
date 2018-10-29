@@ -54,3 +54,4 @@ For Thursday -->
 * Sumaia Akhand - [webpage](http://storm.cis.fordham.edu/~suakhand/week%2009/index.html) | [p5.js sketch](https://editor.p5js.org/sumaiaakhand/sketches/By8NLIm27)
 * Mariano Bulfamante - [Responsive Webpage](http://storm.cis.fordham.edu/~mbulfamante/) | [p5 Sketch](https://editor.p5js.org/mbulfamante/sketches/ryuAhqXhX)
 * Claire Nunez - [Webpage](http://storm.cis.fordham.edu/~cnunez8/programming/responsivepage.html) | [one-earred bunny](https://editor.p5js.org/cnunez8/sketches/BJsZd2m2m)
+* Julia Rose Herman - [P5 Chocolate Chip Cookie](https://editor.p5js.org/juliaroseherman/full/BJ3Umam37)
