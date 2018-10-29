@@ -69,3 +69,4 @@ For Thursday -->
 * Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m) | [Webpage](http://storm.cis.fordham.edu/~ejaenichen/)
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
 * Kelly Czochanski - [sketch](https://editor.p5js.org/)
+* Michaela Connelly - [sketch](https://editor.p5js.org/mconnelly18/sketches/BkoDtkHnm)
