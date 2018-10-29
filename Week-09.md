@@ -65,7 +65,7 @@ For Thursday -->
 * Ryan Slattery - [Webpage](http://storm.cis.fordham.edu/~rslattery3/ResponsiveCSS/) | [Sketch](https://editor.p5js.org/rtslattery/sketches/HkNEN0N3Q)
 * Kasper Grispino - [Sketch](https://editor.p5js.org/kgrispino/sketches/HkORPRN37) | [Web](http://storm.cis.fordham.edu/~grispino/web_week_9/)
 * Kasey Lacore- [Sketch](https://editor.p5js.org/klacore/sketches/SywjVC42m) | [Webpage](https://codepen.io/kasey-lacore/pen/wYZNyP)
-* Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q)
+* Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q) | [Web](http://storm.cis.fordham.edu/~hlogerfo/Responsive:Transition%20Page/)
 * Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m) | [Webpage](http://storm.cis.fordham.edu/~ejaenichen/)
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
 * Kelly Czochanski - [sketch](https://editor.p5js.org/)| [webpage](https://codepen.io/kczochanski/full/mzggLb/) (terminal isn't letting me login)
