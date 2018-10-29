@@ -60,4 +60,4 @@ For Thursday -->
 * Johnny Nguyen - [Webpage](http://storm.cis.fordham.edu/~johnnynguyen/wk09/rw.html) | [P5](https://editor.p5js.org/jnguyen29/sketches/ryR45IVnm)
 * Katie Moore-Gillon - [Sketch](https://editor.p5js.org/kmooregillon/full/B10baqmh7)
 * Claire Dillon - [Responsive CSS/Animation](http://storm.cis.fordham.edu/~cdillon11/week09Thurs/) (my code is broken - trying to resolve)
-* Kaylin Cavan - [Sketch] (https://editor.p5js.org/kcavan/sketches/ryRgcpV37)
+* Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)
