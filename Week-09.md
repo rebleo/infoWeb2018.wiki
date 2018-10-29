@@ -58,6 +58,7 @@ For Thursday -->
 * Hannah Truelson - [Webpage](http://storm.cis.fordham.edu/~htruelson/AnimationHW/) | [Sketch](https://editor.p5js.org/htruelson/sketches/HJo4S-V2Q)
 * Katie Mays [Sketch](https://editor.p5js.org/katiemays/sketches/HJOI4ZE2X) | [Responsive]()
 * Johnny Nguyen - [Webpage](http://storm.cis.fordham.edu/~johnnynguyen/wk09/rw.html) | [P5](https://editor.p5js.org/jnguyen29/sketches/ryR45IVnm)
+* Antonio Hong [webpage](http://storm.cis.fordham.edu/~yhong36/words/)
 * Katie Moore-Gillon - [Sketch](https://editor.p5js.org/kmooregillon/full/B10baqmh7)
 * Claire Dillon - [Responsive CSS/Animation](http://storm.cis.fordham.edu/~cdillon11/week09Thurs/) (my code is broken - trying to resolve), [Sketch](https://editor.p5js.org/the_dillster/sketches/BJIVl0N2X)
 * Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)
