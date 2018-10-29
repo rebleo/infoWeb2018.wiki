@@ -68,7 +68,7 @@ For Thursday -->
 * Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q) | [Web](http://storm.cis.fordham.edu/~hlogerfo/Responsive:Transition%20Page/)
 * Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m) | [Webpage](http://storm.cis.fordham.edu/~ejaenichen/)
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
-* Kelly Czochanski - [sketch](https://editor.p5js.org/)| [webpage](https://codepen.io/kczochanski/full/mzggLb/) (terminal isn't letting me login)
+* Kelly Czochanski - [sketch](https://editor.p5js.org/)| [webpage](https://codepen.io/kczochanski/full/mzggLb/) (terminal isn't letting me login)http://storm.cis.fordham.edu/~kczochanski/halloween/halloween.html
 * Michaela Connelly - [sketch](https://editor.p5js.org/mconnelly18/sketches/BkoDtkHnm) | [webpage](http://storm.cis.fordham.edu/~mconnelly18/responsive/index12.html)
 * Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ | [animation]https://storm.cis.fordham.edu/~ywu186/animationHTML
 * Erinn Halasinski - [Webpage](https://goo.gl/MRRf98) | [Sketch](https://goo.gl/jbSE9h)
