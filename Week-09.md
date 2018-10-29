@@ -71,3 +71,4 @@ For Thursday -->
 * Kelly Czochanski - [sketch](https://editor.p5js.org/)
 * Michaela Connelly - [sketch](https://editor.p5js.org/mconnelly18/sketches/BkoDtkHnm)
 * Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ
+* Erinn Halasinski - [Webpage](https://goo.gl/MRRf98)
