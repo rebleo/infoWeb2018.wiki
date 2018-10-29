@@ -70,7 +70,7 @@ For Thursday -->
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
 * Kelly Czochanski - [sketch](https://editor.p5js.org/)| [webpage](https://codepen.io/kczochanski/full/mzggLb/) (terminal isn't letting me login)
 * Michaela Connelly - [sketch](https://editor.p5js.org/mconnelly18/sketches/BkoDtkHnm) | [webpage](http://storm.cis.fordham.edu/~mconnelly18/responsive/index12.html)
-* Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ
+* Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ | [animation]https://storm.cis.fordham.edu/~ywu186/animationHTML
 * Erinn Halasinski - [Webpage](https://goo.gl/MRRf98) | [Sketch](https://goo.gl/jbSE9h)
 * Isabella Cimato - [Sketch](https://editor.p5js.org/)
 * Anthony Palamara - [Page](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) | [Maritime Flag](https://editor.p5js.org/anthonypalamara/sketches/ByyPK6V27)
