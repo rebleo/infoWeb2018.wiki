@@ -70,3 +70,4 @@ For Thursday -->
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
 * Kelly Czochanski - [sketch](https://editor.p5js.org/)
 * Michaela Connelly - [sketch](https://editor.p5js.org/mconnelly18/sketches/BkoDtkHnm)
+* Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ
