@@ -14,7 +14,9 @@
 * [Code Academy](https://www.codecademy.com/learn/introduction-to-javascript)
 
 ##### Assignment:
-
+* Watch:
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
+  * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.5] (https://www.youtube.com/watch?v=LuGsp5KeJMM), 7 min
 ---
 #### Class 18 - Thursday November 1
 ##### Resources:
