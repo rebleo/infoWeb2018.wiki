@@ -68,3 +68,4 @@ For Thursday -->
 * Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q)
 * Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m)
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X)
+* Kelly Czochanski - [sketch](https://editor.p5js.org/)
