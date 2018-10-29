@@ -64,7 +64,7 @@ For Thursday -->
 * Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)
 * Ryan Slattery - [Webpage](http://storm.cis.fordham.edu/~rslattery3/ResponsiveCSS/) | [Sketch](https://editor.p5js.org/rtslattery/sketches/HkNEN0N3Q)
 * Kasper Grispino - [Sketch](https://editor.p5js.org/kgrispino/sketches/HkORPRN37)
-* Kasey Lacore- [Sketch](https://editor.p5js.org/klacore/sketches/SywjVC42m) | [Webpage] (https://codepen.io/kasey-lacore/pen/wYZNyP)
+* Kasey Lacore- [Sketch](https://editor.p5js.org/klacore/sketches/SywjVC42m) | [Webpage](https://codepen.io/kasey-lacore/pen/wYZNyP)
 * Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q)
 * Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m) | [Webpage](http://storm.cis.fordham.edu/~ejaenichen/)
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
