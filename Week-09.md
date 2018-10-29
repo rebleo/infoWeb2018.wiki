@@ -68,7 +68,7 @@ For Thursday -->
 * Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q)
 * Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m) | [Webpage](http://storm.cis.fordham.edu/~ejaenichen/)
 * Mikel Panlilio - [p5 Sketch](https://editor.p5js.org/epanlilio/sketches/rknzxJB3X) 
-* Kelly Czochanski - [sketch](https://editor.p5js.org/)
+* Kelly Czochanski - [sketch](https://editor.p5js.org/)| terminal is not letting me login to my storm server
 * Michaela Connelly - [sketch](https://editor.p5js.org/mconnelly18/sketches/BkoDtkHnm)
 * Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ
 * Erinn Halasinski - [Webpage](https://goo.gl/MRRf98)
