@@ -2,6 +2,7 @@
 * Disucss HW
 * More CSS Animating
 * Intro to JavaScript
+* Code Studio Jam!
 
 ##### Advanced Animation Resources:
 * [Animate.css](https://daneden.github.io/animate.css/)
