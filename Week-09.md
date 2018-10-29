@@ -66,3 +66,4 @@ For Thursday -->
 * Kasper Grispino - [Sketch](https://editor.p5js.org/kgrispino/sketches/HkORPRN37)
 * Kasey Lacore- [Sketch](https://editor.p5js.org/klacore/sketches/SywjVC42m)
 * Hannah Logerfo - [Sketch](https://editor.p5js.org/hlogerfo/full/HkYYy1S2Q)
+* Evan Jaenichen - [Sketch](https://editor.p5js.org/ejaenichen/sketches/rkWoVyS2m)
