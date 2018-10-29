@@ -64,3 +64,4 @@ For Thursday -->
 * Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)
 * Ryan Slattery - [Webpage](http://storm.cis.fordham.edu/~rslattery3/ResponsiveCSS/)
 * Kasper Grispino - [Sketch](https://editor.p5js.org/kgrispino/sketches/HkORPRN37)
+* Kasey Lacore- [Sketch](https://editor.p5js.org/klacore/sketches/SywjVC42m)
