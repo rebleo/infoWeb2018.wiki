@@ -9,6 +9,9 @@
 * [Bounce.js](https://github.com/tictail/bounce.js)
 * [Anime.js](https://github.com/juliangarnier/anime)
 
+##### JavaScript Resources:
+* [MDN JS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+* [Code Academy](https://www.codecademy.com/learn/introduction-to-javascript)
 
 ##### Assignment:
 
