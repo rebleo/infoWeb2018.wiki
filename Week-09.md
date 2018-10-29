@@ -73,5 +73,5 @@ For Thursday -->
 * Yuxuan Wu - [p5]https://editor.p5js.org/HaLIWoo/full/ryfkC1BhQ
 * Erinn Halasinski - [Webpage](https://goo.gl/MRRf98)
 * Isabella Cimato - [Sketch](https://editor.p5js.org/)
-* Anthony Palamara - [Page](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) | [Sketch](https://editor.p5js.org/anthonypalamara/sketches/ByyPK6V27)
+* Anthony Palamara - [Page](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) | [Maritime Flag](https://editor.p5js.org/anthonypalamara/sketches/ByyPK6V27)
 * Leo - [Sketch](https://editor.p5js.org/GoldLucasino0/sketches/H1V6RJS3X) | [CSS Animation](https://storm.cis.fordham.edu/~lsantos21/)
