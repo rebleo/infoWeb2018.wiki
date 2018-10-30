@@ -75,4 +75,4 @@ For Thursday -->
 * Isabella Cimato - [Sketch](https://editor.p5js.org/)
 * Anthony Palamara - [Page](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) | [Maritime Flag](https://editor.p5js.org/anthonypalamara/sketches/ByyPK6V27)
 * Leo - [Sketch](https://editor.p5js.org/GoldLucasino0/sketches/H1V6RJS3X) | [CSS Animation](https://storm.cis.fordham.edu/~lsantos21/)
-* Destin Piagentini - [Webpage](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Week9/)
+* Destin Piagentini - [Webpage](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Week9/)| [Sketch](https://editor.p5js.org/Destin715/sketches/SJkZrQS37)
