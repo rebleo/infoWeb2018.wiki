@@ -56,7 +56,7 @@ For Thursday -->
 * Claire Nunez - [Webpage](http://storm.cis.fordham.edu/~cnunez8/programming/responsivepage.html) | [one-earred bunny](https://editor.p5js.org/cnunez8/sketches/BJsZd2m2m)
 * Julia Rose Herman - [P5 Chocolate Chip Cookie](https://editor.p5js.org/juliaroseherman/full/BJ3Umam37) | [Webpage](http://storm.cis.fordham.edu/%7Ejherman17/hw/)
 * Hannah Truelson - [Webpage](http://storm.cis.fordham.edu/~htruelson/AnimationHW/) | [Sketch](https://editor.p5js.org/htruelson/sketches/HJo4S-V2Q)
-* Katie Mays [Sketch](https://editor.p5js.org/katiemays/sketches/HJOI4ZE2X) | [Responsive]()
+* Katie Mays [Sketch](https://editor.p5js.org/katiemays/sketches/HJOI4ZE2X) | [Responsive](storm.cis.fordham.edu/WebProgramming/rwdani.html)
 * Johnny Nguyen - [Webpage](http://storm.cis.fordham.edu/~johnnynguyen/wk09/rw.html) | [P5](https://editor.p5js.org/jnguyen29/sketches/ryR45IVnm)
 * Antonio Hong [webpage](http://storm.cis.fordham.edu/~yhong36/words/) | [P5](https://editor.p5js.org/antoniohyy/sketches/SkCLRCN2m)
 * Katie Moore-Gillon - [Sketch](https://editor.p5js.org/kmooregillon/full/B10baqmh7)
