@@ -26,7 +26,7 @@
 * Create a **separate JS file** + add interactive JS to a web page you've already started making.
 
 ##### Student Work:
-*
+* [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/week10/) - one of my images isn't showing up in the server. Trying to resolve. :(
 *
 *
 *
