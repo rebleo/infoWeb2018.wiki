@@ -50,7 +50,8 @@
 [Leo](https://storm.cis.fordham.edu/~lsantos21/)
 ---
 #### Class 18 - Thursday November 1
+* Intro to JavaScript 2
 
-
-##### Assignment:
+##### If you work on something over the weekend + want the class to look at it post below:
 * 
+*
