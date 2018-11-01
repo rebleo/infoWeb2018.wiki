@@ -14,6 +14,7 @@
 * [MDN JS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 * [Code Academy](https://www.codecademy.com/learn/introduction-to-javascript)
 * [EcmaScript 6 - const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+* [why var, let or const](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)
 
 ##### Coding Rainbow:
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
