@@ -35,7 +35,7 @@
 * [Kelly Czochanski](http://storm.cis.fordham.edu/~kczochanski/halloween/halloween.html)
 * [Destin Piagentini](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Week10/) Alerts - Broken (sort of)
 * [Mikel Panlilio](http://storm.cis.fordham.edu/~epanlilio/test%20site/)
-
+* [Katie Mays](http://storm.cis.fordham.edu/~kmays/WebProgramming/Homework/jsfirsttry.html)
 ---
 #### Class 18 - Thursday November 1
 
