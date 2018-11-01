@@ -15,7 +15,8 @@
 
 ---
 #### Class 20 - Thursday November 8
-##### Resources:
+* Intro to [jQuerey](https://jquery.com/)
+
 
 
 ##### Assignment:
