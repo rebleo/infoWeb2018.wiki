@@ -1,6 +1,5 @@
 #### Class 21 - Monday November 12
 
-
 ##### Resources:
 
 
