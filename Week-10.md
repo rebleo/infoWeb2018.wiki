@@ -44,6 +44,7 @@
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/wk09/colors.html)
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/JSHW/)
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/midterm2.html)
+* [Yuxuan Wu] (http://storm.cis.fordham.edu/~ywu186/week10/hw_week10)
 ---
 #### Class 18 - Thursday November 1
 
