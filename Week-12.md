@@ -4,7 +4,9 @@
 ##### Resources:
 
 
-##### Assignment:
+
+##### Assignment: 
+* Start thinking of an idea for your final project. You might want to research any number of the libraries we mentioned and see if something strikes you. 
 
 
 ---
@@ -13,4 +15,5 @@
 
 
 ##### Assignment:
-* 
+* Create a final project proposal. Be prepared to present your final website or javascript project to the class next week. Post a link to it w/ your name. 
+
