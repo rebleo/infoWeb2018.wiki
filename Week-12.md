@@ -15,5 +15,5 @@
 
 
 ##### Assignment:
-* Create a final project proposal. Be prepared to present your final website or javascript project to the class next week. Post a link to it w/ your name. 
+* Create a final project proposal complete with slide deck w/ sitemaps, wireframes, pseudo code, resources you plan to use, etc. Be prepared to present your final website or javascript project to the class next week. Post a link to it w/ your name. 
 
