@@ -40,7 +40,7 @@
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/WebProgramming/Homework/jsfirsttry.html)
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/midterm/homepage.html)
 * [Hannah Logerfo](http://storm.cis.fordham.edu/~hlogerfo/Midterm/index.html)| [Screenshot](https://hannahlogerfo.wordpress.com/2018/11/01/js-click-button-for-date-sorta/) Can't get the javascript button to show up on storm. 
-* [Erinn Halasinski](https://goo.gl/R29Rwh)
+* [Erinn Halasinski](https://goo.gl/R29Rwh)my js is being ~weird~
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/wk09/colors.html)
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/JSHW/)
 ---
