@@ -40,6 +40,7 @@
 * [Katie Mays](http://storm.cis.fordham.edu/~kmays/WebProgramming/Homework/jsfirsttry.html)
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/midterm/homepage.html)
 * [Hannah Logerfo](http://storm.cis.fordham.edu/~hlogerfo/Midterm/index.html) Can't get the javascript button to show up on storm. Lots of difficulty with js in general.
+* [Erinn Halasinski](https://goo.gl/R29Rwh)
 ---
 #### Class 18 - Thursday November 1
 
