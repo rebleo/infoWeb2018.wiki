@@ -1,16 +1,6 @@
 #### Class 26 - Monday December 3
-
-
-##### Resources:
-
-
-##### Assignment:
-
+* Final Project Studio
 
 ---
 #### Class 21 - Thursday December 6
-##### Resources:
-
-
-##### Assignment:
-* 
+* Final Project Presentations
