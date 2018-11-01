@@ -1,6 +1,6 @@
 #### Class 24 - Monday November 26
 * Final Project Proposals
-  *
+ *
   *
   *
   *
