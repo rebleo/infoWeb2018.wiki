@@ -28,7 +28,7 @@
 ##### Student Work:
 * [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/week10/) - one of my images isn't showing up in the server. Trying to resolve. :(
 * [Kaylin Cavan](https://imgur.com/gallery/BfrpRC7) -couldn't get my JS to run on storm server
-*
+* [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/Midterm/)-couldn't get object to resize
 *
 
 ---
