@@ -46,6 +46,7 @@
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/JSHW/)
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/midterm2.html)
 * [Yuxuan Wu] (http://storm.cis.fordham.edu/~ywu186/week10/hw_week10)
+* [Kasper Grispino](http://storm.cis.fordham.edu/~grispino/web_week_10/)
 ---
 #### Class 18 - Thursday November 1
 
