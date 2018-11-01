@@ -43,7 +43,7 @@
 * [Erinn Halasinski](https://goo.gl/R29Rwh) my js is being odd
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/wk09/colors.html)
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/JSHW/)
-* [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/midterm2.html/)
+* [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/midterm2.html)
 ---
 #### Class 18 - Thursday November 1
 
