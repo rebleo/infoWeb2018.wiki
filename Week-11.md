@@ -3,6 +3,10 @@
 * Intro to JS libraries
 * Intro to [p5.js](https://p5js.org/)
 
+##### Resources:
+* [MDN Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+* [W3 Schools Arrays](https://www.w3schools.com/js/js_arrays.asp)
+
 ##### Neat JavaScript Libraries:
 * [jQuerey](https://jquery.com/)
 * [three.js](https://threejs.org/) - for making 3D graphics things
