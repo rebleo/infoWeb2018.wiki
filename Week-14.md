@@ -1,18 +1,11 @@
 #### Class 24 - Monday November 26
-
-
-
-
-##### Assignment:
-
-
+* Final Project Proposals
+*
+*
+*
+*
+*
 
 ---
 #### Class 2 - Thursday November 29
-* 
-
-##### Resources:
-
-
-##### Assignment:
-* 
+* Final Project Studio
