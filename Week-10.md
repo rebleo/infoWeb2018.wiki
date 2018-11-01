@@ -32,6 +32,7 @@
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/responsivepage.html) I made a separate page because I didn't want to ruin my other one in case I made a mistake
 * [Sumaia Akhand](http://storm.cis.fordham.edu/~suakhand/javaScript%20/)
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/)
+* [Kelly Czochanski](http://storm.cis.fordham.edu/~kczochanski/halloween/halloween.html)
 
 ---
 #### Class 18 - Thursday November 1
