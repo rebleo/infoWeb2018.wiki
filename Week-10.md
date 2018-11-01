@@ -30,6 +30,7 @@
 * [Kaylin Cavan](https://imgur.com/gallery/BfrpRC7) -couldn't get my JS to run on storm server
 * [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/Midterm/)-couldn't get object to resize
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/responsivepage.html) I made a separate page because I didn't want to ruin my other one in case I made a mistake
+* [Sumaia Akhand](http://storm.cis.fordham.edu/~suakhand/javaScript%20/)
 
 ---
 #### Class 18 - Thursday November 1
