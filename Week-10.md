@@ -13,6 +13,7 @@
 ##### JavaScript Resources:
 * [MDN JS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 * [Code Academy](https://www.codecademy.com/learn/introduction-to-javascript)
+* [EcmaScript 6 - const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
 
 ##### Coding Rainbow:
   * [Dan Shiffman - Intro to Programming w/ p5.js Chapter 1.4](https://www.youtube.com/watch?v=riiJTF5-N7c), 17 min
