@@ -1,6 +1,7 @@
 #### Class 19 - Monday November 5
 * Beyond WebDev: making things w/ code
 * Intro to JS libraries
+* Arrays + For Loops in JS
 * Intro to [p5.js](https://p5js.org/)
 
 ##### Resources:
@@ -9,6 +10,7 @@
 
 ##### Neat JavaScript Libraries:
 * [jQuerey](https://jquery.com/)
+  * [Code Academy](https://www.codecademy.com/learn/learn-jquery)
 * [three.js](https://threejs.org/) - for making 3D graphics things
 * [AR.js](https://aframe.io/blog/arjs/) - built on top of three.js - easier way to make 3D graphic things
 * [Bootstrap.js](https://getbootstrap.com/) - for making responsive, grid like websites
