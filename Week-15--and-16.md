@@ -3,6 +3,11 @@
 ##### Class 21 - Thursday December 6
 * Final Project Presentations
 
+#### Advanced Resources:
+* More Creative Coding Frameworks
+  * [Processing](https://processing.org/)
+  * [Open Frame Works](https://openframeworks.cc/)
+  * [Cindr](https://libcinder.org/)
 ---
 
 ##### Class 28 : Monday December 10
