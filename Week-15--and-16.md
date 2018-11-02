@@ -3,7 +3,7 @@
 ##### Class 21 - Thursday December 6
 * Final Project Presentations
 
-#### Advanced Resources:
+##### Advanced Resources:
 * More Creative Coding Frameworks
   * [Processing](https://processing.org/)
   * [Open Frame Works](https://openframeworks.cc/)
