@@ -1,5 +1,11 @@
 #### Class 24 - Monday November 26
-* Final Project Proposals
+
+#### Resources:
+* Server Side Programming Resources:
+  * [Django (Python)](https://www.djangoproject.com/)
+  * [Node.js](https://nodejs.org/en/)
+  * [Express.js](http://expressjs.com/) - a Node.js module for web applications (handling routes, etc.)
+
 
 
 ---
