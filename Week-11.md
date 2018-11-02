@@ -9,6 +9,8 @@
 * [W3 Schools Arrays](https://www.w3schools.com/js/js_arrays.asp)
 
 ##### Neat JavaScript Libraries:
+* [p5.js](https://p5js.org/reference/)
+  * [p5.js Examples](https://p5js.org/examples/)
 * [jQuerey](https://jquery.com/)
   * [Code Academy](https://www.codecademy.com/learn/learn-jquery)
   * [w3 Schools](https://www.w3schools.com/jquery/)
