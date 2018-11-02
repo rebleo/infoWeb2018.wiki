@@ -18,6 +18,7 @@
   * [d3 Gallery](https://github.com/d3/d3/wiki/Gallery)
 * [three.js](https://threejs.org/) - for making 3D graphics things
   * [three.js examples](https://threejs.org/examples/)
+  * [three.js documenation](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene)
 * [AR.js](https://aframe.io/blog/arjs/) - built on top of three.js - easier way to make 3D graphic things
 * [Bootstrap.js](https://getbootstrap.com/) - for making responsive, grid like websites
 * [node.js](https://p5js.org/get-started/)
