@@ -12,5 +12,4 @@
 
 
 ---
-#### Class 2 - Thursday November 29
-* Final Project Studio
+#### Class 25 - Thursday November 29
