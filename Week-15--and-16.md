@@ -1,5 +1,5 @@
 ##### Class 26 - Monday December 3
-* Final Project 3 Minute Presentations
+* Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 
 ##### Class 21 - Thursday December 6
 * 
