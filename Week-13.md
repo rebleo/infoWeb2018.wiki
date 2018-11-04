@@ -1,5 +1,5 @@
 #### Class 23 - Monday November 19
-* Final Project Proposals
+* Final Project Concept 1 min Presentations (1 - 2 Slides)
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
