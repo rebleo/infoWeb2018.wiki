@@ -2,7 +2,7 @@
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 
 ##### Class 21 - Thursday December 6
-* 
+* In Class Code Studio
 
 ##### Advanced Resources:
 * More Creative Coding Frameworks
