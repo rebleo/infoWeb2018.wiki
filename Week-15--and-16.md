@@ -1,7 +1,8 @@
 ##### Class 26 - Monday December 3
-* Final Project Studio
+* Final Project 3 Minute Presentations
+
 ##### Class 21 - Thursday December 6
-* Final Project Presentations
+* 
 
 ##### Advanced Resources:
 * More Creative Coding Frameworks
