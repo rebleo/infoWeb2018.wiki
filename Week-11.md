@@ -1,7 +1,8 @@
 #### Class 19 - Monday November 5
 * Intro to JS libraries
-* Arrays + For Loops in JS
 * Intro to [p5.js](https://p5js.org/)
+* Operators + Arrays + For Loops in JS
+* Events in JS
 
 ##### Resources:
 * [MDN Events](https://developer.mozilla.org/en-US/docs/Web/Events)
