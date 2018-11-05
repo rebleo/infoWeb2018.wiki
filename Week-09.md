@@ -76,4 +76,4 @@ For Thursday -->
 * Anthony Palamara - [Page](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) | [Maritime Flag](https://editor.p5js.org/anthonypalamara/sketches/ByyPK6V27)
 * Leo - [Sketch](https://editor.p5js.org/GoldLucasino0/sketches/H1V6RJS3X) | [CSS Animation](https://storm.cis.fordham.edu/~lsantos21/)
 * Destin Piagentini - [Webpage](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/Week9/) | [Sketch](https://editor.p5js.org/Destin715/sketches/SJkZrQS37)
-* Rachel Smith - [Le Drapeau Francais](https://editor.p5js.org/smithrachel1/sketches/rJRa1b027)
+* Rachel Smith - [Le Drapeau Francais](https://editor.p5js.org/smithrachel1/sketches/rJRa1b027) || [CSS Animation](https://codepen.io/smithrachel1/pen/pQJjbE)
