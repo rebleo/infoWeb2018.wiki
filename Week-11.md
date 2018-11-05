@@ -1,6 +1,7 @@
 #### Class 19 - Monday November 5
 * Intro to JS libraries
 * Intro to [p5.js](https://p5js.org/)
+* Intro to [jQuerey](https://jquery.com/)
 * Operators, Arrays + For Loops in JS
 * Events in JS
 
@@ -36,8 +37,6 @@
 ---
 #### Class 20 - Thursday November 8
 * Beyond WebDev: making things w/ code
-* Intro to [jQuerey](https://jquery.com/)
-
 
 
 ##### Assignment:
