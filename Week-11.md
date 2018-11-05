@@ -37,6 +37,8 @@
 ---
 #### Class 20 - Thursday November 8
 * Beyond WebDev: making things w/ code
+* JS Events
+* JS Events w/ jQuery
 
 
 ##### Assignment:
