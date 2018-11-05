@@ -5,8 +5,10 @@
 * Intro to [p5.js](https://p5js.org/)
 
 ##### Resources:
+* [MDN Logical Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
 * [MDN Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 * [W3 Schools Arrays](https://www.w3schools.com/js/js_arrays.asp)
+* [MDN Return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return)
 
 ##### Neat JavaScript Libraries:
 * [p5.js](https://p5js.org/reference/)
