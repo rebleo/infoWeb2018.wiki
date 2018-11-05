@@ -8,6 +8,7 @@
 * Learning to code w/ p5.js: [Chapters 1 - 7 Playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 ##### Resources:
 * [MDN Events](https://developer.mozilla.org/en-US/docs/Web/Events)
+* [W3 HTML DOM](https://www.w3schools.com/js/js_htmldom.asp)
 * [W3 Build in DOM Elements](https://www.w3schools.com/js/js_htmldom_document.asp)
 * [MDN Logical Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
 * MDN [Strict Equality + Loose Equality in JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
