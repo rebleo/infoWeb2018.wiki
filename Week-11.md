@@ -6,6 +6,7 @@
 
 ##### Resources:
 * [MDN Logical Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
+* MDN [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/falsy)
 * [MDN Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 * [W3 Schools Arrays](https://www.w3schools.com/js/js_arrays.asp)
 * [MDN Return](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return)
