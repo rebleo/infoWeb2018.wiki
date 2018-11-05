@@ -1,7 +1,7 @@
 #### Class 19 - Monday November 5
 * Intro to JS libraries
 * Intro to [p5.js](https://p5js.org/)
-* Intro to [jQuerey](https://jquery.com/download/)
+* Intro to [jQuery](https://jquery.com/download/)
 * Operators, Arrays + For Loops in JS
 
 ##### Coding Rainbow:
@@ -33,13 +33,15 @@
 * [Bootstrap.js](https://getbootstrap.com/) - for making responsive, grid like websites
 * [node.js](https://p5js.org/get-started/)
 ##### Assignment:
-
+* For Thursday: Download JQuery + get the sample code running.
+* For Thursday: If you are interested in working w/ p5.js - get a sketch of your own running w/ a local server. Keep going through the video tutorials to go over the programming concepts talked about in class.
+* Look through the various JS Libraries to start to get an idea of what tools you want to commit to learning for the final. 
+* If you haven't already, start adding event listeners to your code (JQuery will make this process easier).
 ---
 #### Class 20 - Thursday November 8
 * Beyond WebDev: making things w/ code
 * JS Events
 * JS Events w/ jQuery
-
 
 ##### Assignment:
 * 
