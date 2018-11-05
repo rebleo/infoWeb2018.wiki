@@ -1,5 +1,4 @@
 #### Class 19 - Monday November 5
-* Beyond WebDev: making things w/ code
 * Intro to JS libraries
 * Arrays + For Loops in JS
 * Intro to [p5.js](https://p5js.org/)
@@ -32,6 +31,7 @@
 
 ---
 #### Class 20 - Thursday November 8
+* Beyond WebDev: making things w/ code
 * Intro to [jQuerey](https://jquery.com/)
 
 
