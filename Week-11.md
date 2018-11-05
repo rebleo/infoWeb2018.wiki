@@ -5,6 +5,7 @@
 * Intro to [p5.js](https://p5js.org/)
 
 ##### Resources:
+* [MDN Events](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [W3 Build in DOM Elements](https://www.w3schools.com/js/js_htmldom_document.asp)
 * [MDN Logical Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
 * MDN [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/falsy)
