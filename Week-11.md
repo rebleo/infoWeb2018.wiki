@@ -10,7 +10,7 @@
 * [MDN Events](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [W3 Build in DOM Elements](https://www.w3schools.com/js/js_htmldom_document.asp)
 * [MDN Logical Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
-* MDN [== and ===](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
+* MDN [Strict Equality + Loose Equality in JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
 * MDN [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/falsy)
 * [MDN Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 * [W3 Schools Arrays](https://www.w3schools.com/js/js_arrays.asp)
