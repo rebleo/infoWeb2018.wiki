@@ -4,6 +4,8 @@
 * Operators + Arrays + For Loops in JS
 * Events in JS
 
+##### Coding Rainbow:
+* [Chapters 1 - 7 Playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 ##### Resources:
 * [MDN Events](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [W3 Build in DOM Elements](https://www.w3schools.com/js/js_htmldom_document.asp)
