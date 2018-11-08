@@ -45,4 +45,4 @@
 * JS Events w/ jQuery
 
 ##### Assignment:
-* 
+* [Claire Nunez](https://editor.p5js.org/cnunez8/sketches/Hyy92_An7) I struggled getting this on the server/setting it up but I want to explore p5 a bit more
