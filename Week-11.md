@@ -40,9 +40,10 @@
 * If you haven't already, start adding event listeners to your code (JQuery will make this process easier).
 ---
 #### Class 20 - Thursday November 8
+* Look @ HW
 * Beyond Web-Dev: Making Things w/ Code
 * Intro to jQuery 2
-* JS + Objects
+* Intro to Final
 * Catch up code studio
 
 ##### Assignment:
