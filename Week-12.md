@@ -1,4 +1,5 @@
 #### Class 21 - Monday November 12
+* Objects in JS
 
 ##### Resources:
 
