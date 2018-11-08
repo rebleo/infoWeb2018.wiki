@@ -34,8 +34,8 @@
 * [node.js](https://nodejs.org/en/)
 ##### Assignment:
 * For Thursday: Download JQuery + get the sample code running.
-* For Thursday: If new to programming - go through this week's notes + play with the sample code to review arrays + for loops. 
-* For Thursday: If you are interested in working w/ p5.js - get a sketch of your own running w/ a local server. Keep going through the video tutorials to go over the programming concepts talked about in class.
+* If new to programming - go through this week's notes + play with the sample code to review arrays + for loops. 
+* If you are interested in working w/ p5.js - get a sketch of your own running w/ a local server. Keep going through the video tutorials to go over the programming concepts talked about in class.
 * Look through the various JS Libraries to start to get an idea of what tools you want to commit to learning for the final. 
 * If you haven't already, start adding event listeners to your code (JQuery will make this process easier).
 ---
