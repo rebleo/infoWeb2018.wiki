@@ -46,4 +46,4 @@
 
 ##### Assignment:
 * [Claire Nunez](https://editor.p5js.org/cnunez8/sketches/Hyy92_An7) I struggled getting this on the server/setting it up but I want to explore p5 a bit more
-* [Leo](https://storm.cis.fordham.edu/~lsantos21/) Jquery - I don't know what's going on 💯 
+* [Leo](https://storm.cis.fordham.edu/~lsantos21/) Jquery Sample Code - I don't know what's going on 💯 
