@@ -40,7 +40,6 @@
 * If you haven't already, start adding event listeners to your code (JQuery will make this process easier).
 ---
 #### Class 20 - Thursday November 8
-* Beyond WebDev: making things w/ code
 * JS Events
 * JS Events w/ jQuery
 
