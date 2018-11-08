@@ -40,8 +40,9 @@
 * If you haven't already, start adding event listeners to your code (JQuery will make this process easier).
 ---
 #### Class 20 - Thursday November 8
-* JS Events
-* JS Events w/ jQuery
+* Intro to jQuery 2
+* JS + Objects
+* Catch up code studio
 
 ##### Assignment:
 * [Claire Nunez](https://editor.p5js.org/cnunez8/sketches/Hyy92_An7) I struggled getting this on the server/setting it up but I want to explore p5 a bit more
