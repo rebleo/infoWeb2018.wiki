@@ -51,7 +51,3 @@
 ---
 #### Class 18 - Thursday November 1
 * Intro to JavaScript 2
-
-##### If you work on something over the weekend + want the class to look at it post below:
-* 
-*
