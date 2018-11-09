@@ -1,11 +1,11 @@
 #### Class 21 - Monday November 12
 * Objects in JS
 * Programming w/ p5.js
+* Working w/ data
 
 ##### Resources:
 * [p5.js reference](https://p5js.org/reference/)
 * [p5.js examples](https://p5js.org/examples/)
-
 
 ##### Assignment: 
 * Start thinking of an idea for your final project. You might want to research any number of the libraries we mentioned and see if something strikes you. 
