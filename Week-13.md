@@ -3,6 +3,7 @@
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
+* [react.js](https://reactjs.org/)
 * [Electron](https://electronjs.org/)
 * [WebRTC](https://webrtc.org/)
 ##### Assignment:
