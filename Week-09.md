@@ -59,7 +59,7 @@ For Thursday -->
 * Katie Mays [Sketch](https://editor.p5js.org/katiemays/sketches/HJOI4ZE2X) | [Responsive](http://storm.cis.fordham.edu/~kmays/WebProgramming/Homework/rwdani.html)
 * Johnny Nguyen - [Webpage](http://storm.cis.fordham.edu/~johnnynguyen/wk09/rw.html) | [P5](https://editor.p5js.org/jnguyen29/sketches/ryR45IVnm)
 * Antonio Hong [webpage](http://storm.cis.fordham.edu/~yhong36/words/) | [P5](https://editor.p5js.org/antoniohyy/sketches/SkCLRCN2m)
-* Katie Moore-Gillon - [Sketch](https://editor.p5js.org/kmooregillon/full/B10baqmh7)
+* Katie Moore-Gillon - [Sketch](https://editor.p5js.org/kmooregillon/full/B10baqmh7), [Responsive Images](file:///Users/KatieMoore-Gillon/Desktop/public_html/Week_9/responsive_images.html)
 * Claire Dillon - [Responsive CSS](http://storm.cis.fordham.edu/~cdillon11/responsive/), [Sketch](https://editor.p5js.org/the_dillster/sketches/BJIVl0N2X)
 * Kaylin Cavan - [Sketch](https://editor.p5js.org/kcavan/sketches/ryRgcpV37)| [Webpage](http://storm.cis.fordham.edu/~kcavan/halloween/animationexample.html)
 * Ryan Slattery - [Webpage](http://storm.cis.fordham.edu/~rslattery3/ResponsiveCSS/) | [Sketch](https://editor.p5js.org/rtslattery/sketches/HkNEN0N3Q)
