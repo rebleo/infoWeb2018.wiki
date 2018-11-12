@@ -54,3 +54,4 @@
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/Week11HW/) - Does not work. I'm pretty sure there is something wrong with my .js file.
 * [Julia Rose Herman](https://docs.google.com/document/d/1SabW-Yfgurh73NoLax5t1K2w-Oh_MuJjguLN24VxCHA/edit?usp=sharing) - Didn't know we were suppose to return a deliverable for this assignment, so here are some notes I took summarizing arrays, for loops, and DOM
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/wk11/jqsample.html) - Playing with JQuery functions
+* [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) - Implemented a JQuery function
