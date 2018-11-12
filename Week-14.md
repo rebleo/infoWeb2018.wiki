@@ -1,9 +1,10 @@
 #### Class 24 - Monday November 26
 
 #### Resources:
-* Server Side Programming Resources:
+* Server Side + Advanced JS Programming Resources:
   * [Django (Python)](https://www.djangoproject.com/)
   * [Node.js](https://nodejs.org/en/)
+  * [Node Package Manager -NPM](https://www.npmjs.com)
   * [Express.js](http://expressjs.com/) - a Node.js module for web applications (handling routes, etc.)
   * [Digital Ocean](https://www.digitalocean.com/) - runs w/ node.js + cheap
   * [WebSockets w/ Socket.io](https://www.socket.io)
