@@ -52,5 +52,5 @@
 #### Class 22 - Thursday November 15
 
 ##### Assignment:
-* Create a final project proposal complete with slide deck w/ sitemaps, wireframes, pseudo code, resources you plan to use, etc. Be prepared to present your final website or javascript project to the class next week. Post a link to it w/ your name. 
+* Create a 1 minute final project proposal with 1-2 slides.  Post your slides online + post a link to it w/ your name here. 
 
