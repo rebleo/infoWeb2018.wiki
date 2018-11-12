@@ -7,6 +7,7 @@
 * [p5.js reference](https://p5js.org/reference/)
 * [p5.js examples](https://p5js.org/examples/)
 * [Classes / Objects in p5](https://p5js.org/examples/objects-objects.html)
+* [Pretty JSON](https://packagecontrol.io/packages/Pretty%20JSON)
 
 ##### Assignment: 
 * Start thinking of an idea for your final project. You might want to research any number of the libraries we mentioned and see if something strikes you. 
