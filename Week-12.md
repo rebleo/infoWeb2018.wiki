@@ -52,5 +52,5 @@
 #### Class 22 - Thursday November 15
 
 ##### Assignment:
-* Create a 1 minute final project proposal with 1-2 slides.  Post your slides online + post a link to it w/ your name here. 
+* Create a 1 minute final project proposal with 1-2 slides.  Post your slides online + post a link to it w/ your name [here](https://github.com/rebleo/infoWeb2018/wiki/Week-13#final-project-concept-1-min-presentations-1---2-slides). 
 
