@@ -9,6 +9,7 @@
 * [Classes / Objects in p5](https://p5js.org/examples/objects-objects.html)
 * [Pretty JSON](https://packagecontrol.io/packages/Pretty%20JSON)
 * MDN:
+  * [JS Object Notation](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
   * [Load JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
   * [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   * [.push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
