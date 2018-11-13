@@ -56,3 +56,4 @@
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/wk11/jqsample.html) - Playing with JQuery functions
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/responsivepage/) - Implemented a JQuery function
 * [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/week11/) - My CSS isn't working on the server, but it works if I put it into [CodePen](https://codepen.io/clairedilly/pen/pQNxqP). **UPDATE:** I just didn't have my CSS linked - here's the [resolved site](http://storm.cis.fordham.edu/~cdillon11/week11/)!
+* [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/week_11/)
