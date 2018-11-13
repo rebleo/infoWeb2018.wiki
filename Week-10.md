@@ -48,6 +48,7 @@
 * [Yuxuan Wu] (http://storm.cis.fordham.edu/~ywu186/week10/hw_week10)
 * [Kasper Grispino](http://storm.cis.fordham.edu/~grispino/web_week_10/)
 [Leo](https://storm.cis.fordham.edu/~lsantos21/)
+* [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/week_10/)
 ---
 #### Class 18 - Thursday November 1
 * Intro to JavaScript 2
