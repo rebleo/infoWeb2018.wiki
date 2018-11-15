@@ -13,6 +13,7 @@
   * [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   * [.push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
   * [.splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+  * [Time + Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date )
 * [p5.js reference](https://p5js.org/reference/)
 * [p5.js examples](https://p5js.org/examples/)
 * Allison Parish Notes:
