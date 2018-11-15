@@ -15,6 +15,7 @@
   * [.splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
   * [Time + Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date )
   * [The Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+* [Canvas Inspiration](https://code.tutsplus.com/articles/21-ridiculously-impressive-html5-canvas-experiments--net-14210)
 * [Shiffman's Nature of Code](https://natureofcode.com/)
 * [p5.js reference](https://p5js.org/reference/)
 * [p5.js examples](https://p5js.org/examples/)
