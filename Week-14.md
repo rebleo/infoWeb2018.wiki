@@ -1,4 +1,5 @@
 #### Class 24 - Monday November 26
+* The Canvas
 
 #### Resources:
 * Server Side + Advanced JS Programming Resources:
