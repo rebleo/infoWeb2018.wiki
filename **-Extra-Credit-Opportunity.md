@@ -4,5 +4,5 @@ Go to the Whitney Museum of American Art + see the exhibition [Programmed: Rules
 Using your Student ID the price of admission is $18. BUT they have "pay-what-you-wish" (maybe a dime?) admission on Friday evenings after 7.  
 
 ##### Student Whitney Trips:
-* 
+* [Claire Nunez](http://claire-nunez.website/2018/11/17/the-whitney-extra-credit-response/)
 * 
