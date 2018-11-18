@@ -2,7 +2,7 @@
 
 #### Final Project Concept 1 min Presentations (1 - 2 Slides)
 * [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
-*
+* [Mariano Bulfamante](https://docs.google.com/presentation/d/1CGC7E0DK0svYtOinK2MKbLcEobOT7AWYLfQqMHnhKtE/edit?usp=sharing)
 *
 
 ##### Advanced JS Resources:
@@ -11,4 +11,3 @@
 * [Electron](https://electronjs.org/)
 * [WebRTC](https://webrtc.org/)
 ##### Assignment:
-
