@@ -1,7 +1,7 @@
 #### Class 23 - Monday November 19
 
 #### Final Project Concept 1 min Presentations (1 - 2 Slides)
-* 
+* [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
 *
 *
 
