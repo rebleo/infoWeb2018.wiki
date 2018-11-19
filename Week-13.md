@@ -3,7 +3,7 @@
 #### Final Project Concept 1 min Presentations (1 - 2 Slides)
 * [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
 * [Mariano Bulfamante](https://docs.google.com/presentation/d/1CGC7E0DK0svYtOinK2MKbLcEobOT7AWYLfQqMHnhKtE/edit?usp=sharing)
-*
+* [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.p)
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
