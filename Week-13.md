@@ -11,6 +11,7 @@
 * [Mikel Panlilio](https://docs.google.com/presentation/d/1kMNG8u5kns5sVYOFiS7kYHrhu9d98Cu9tcbKH942o7s/edit?usp=sharing)
 * [Claire Nunez](https://docs.google.com/presentation/d/1IFuVUO4IGhRa3KrLewtMugObW3TmQwLlE6UVSmJxh-Q/edit?usp=sharing)
 * [Johnny Nguyen](https://docs.google.com/presentation/d/1w7kEE-Qfpkg7g7L9XU9Uw2nH5GkVTZdWaQ3NVV1_qGM/edit?usp=sharing)
+* [Kaylin Cavan](https://docs.google.com/presentation/d/14O_PPOluhd5jESAk0-BhKwDdxHH3HcbKwPbUqjFlFiA/edit?usp=sharing)
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
