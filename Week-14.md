@@ -2,16 +2,18 @@
 * The Canvas
 
 #### Resources:
+
 * Server Side + Advanced JS Programming Resources:
   * [Django (Python)](https://www.djangoproject.com/)
   * [Node.js](https://nodejs.org/en/)
   * [Node Package Manager -NPM](https://www.npmjs.com)
   * [Express.js](http://expressjs.com/) - a Node.js module for web applications (handling routes, etc.)
+  * [react.js](https://reactjs.org/)
+  * [Electron](https://electronjs.org/)
+  * [WebRTC](https://webrtc.org/)
   * [Digital Ocean](https://www.digitalocean.com/) - runs w/ node.js + cheap
   * [WebSockets w/ Socket.io](https://www.socket.io)
   * [Peer to Peer w/ Peer.js](https://peerjs.com/docs/)
-
-
 
 ---
 #### Class 25 - Thursday November 29
