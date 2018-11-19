@@ -16,6 +16,7 @@
 * [Kasey Lacore](https://docs.google.com/presentation/d/1UEJejvBEZY5Y2qMOZyqULPNiVsEQ-sUB99DU5qDD9BE/edit?usp=sharing)
 * [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
 * [Leo](https://docs.google.com/presentation/d/1RkEsyqeP1JVhNB5EzpDa6bzOQzabzcuB0cGGEzCgBjA/edit?usp=sharing)
+* [Michaela](https://docs.google.com/presentation/d/1cqyk-9jNMIZWy-wzW5yDiQoFuopCx5ZR7HQh8Sg3OBs/edit#slide=id.p)
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
 * [react.js](https://reactjs.org/)
