@@ -26,4 +26,4 @@
 * [Anthony Palamara](https://docs.google.com/presentation/d/1M9EvyvQ2vn5xz3qRhdpTTL1WejKyBHQK-4JzMv8BSlA/edit?usp=sharing)
 
 ##### Assignment:
-* Begin working on your final project. Keeping your final project in mind - use this week to try out a coding exercise. Try out a library, function or set of functions you have not worked with before. Begin building a prototype for a page of your site. [Post for next week](https://github.com/rebleo/infoWeb2018/wiki/Week-14#student-work). Be prepared to talk about your ** code ** with the class.  
+* Begin working on your final project. Keeping your final project in mind - use this week to try out a coding exercise. Try out a library, function or set of functions you have not worked with before. Begin building a prototype for a page of your site. Upload your page(s) to your server. [Post a link for next week](https://github.com/rebleo/infoWeb2018/wiki/Week-14#student-work). Be prepared to talk about your **code** with the class.  
