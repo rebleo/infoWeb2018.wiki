@@ -1,8 +1,8 @@
 #### Class 24 - Monday November 26
+* Go Over HW
 * The Canvas
 
 #### Resources:
-
 * Server Side + Advanced JS Programming Resources:
   * [Django (Python)](https://www.djangoproject.com/)
   * [Node.js](https://nodejs.org/en/)
@@ -15,5 +15,9 @@
   * [WebSockets w/ Socket.io](https://www.socket.io)
   * [Peer to Peer w/ Peer.js](https://peerjs.com/docs/)
 
+#### Student Work:
+*
+*
 ---
 #### Class 25 - Thursday November 29
+* Go Over HW
