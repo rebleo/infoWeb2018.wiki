@@ -23,6 +23,7 @@
 * [Ted Shinozuka](https://docs.google.com/presentation/d/1MYtcMFPX_lLIyKKfhZHyKj3n0cp4UDmV4ZsTYlNoMhI/edit?usp=sharing)
 * [Kelly Czochanski](https://docs.google.com/presentation/d/1hYQIx_-bIKtOKhzRcD75-ft9xcN26AIPqoVFF9WonJA/edit?usp=sharing)
 * [Hannah Logerfo](https://docs.google.com/presentation/d/1SwS-8tARw9Fi85z1MLbeYcJUIfRHVmjzmgnMlm6M1eo/edit?usp=sharing)
+* [Anthony Palamara](https://docs.google.com/presentation/d/1M9EvyvQ2vn5xz3qRhdpTTL1WejKyBHQK-4JzMv8BSlA/edit?usp=sharing)
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
 * [react.js](https://reactjs.org/)
