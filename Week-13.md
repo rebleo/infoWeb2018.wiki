@@ -5,6 +5,7 @@
 * [Mariano Bulfamante](https://docs.google.com/presentation/d/1CGC7E0DK0svYtOinK2MKbLcEobOT7AWYLfQqMHnhKtE/edit?usp=sharing)
 * [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.p)
 * [Julia Rose Herman](https://docs.google.com/presentation/d/1TibqWbcCwiIQVbchD_DNn1WZvP8rE9WJdPC9CTEoK5c/edit?usp=sharing)
+* [Katie Moore-Gillon](https://docs.google.com/presentation/d/1yr5A0sADsW4zAVji1AjZUC2ooR6g_nbpy7G0VnzlW0w/edit#slide=id.g481eeafba8_0_0)
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
