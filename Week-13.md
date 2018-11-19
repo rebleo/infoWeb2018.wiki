@@ -20,7 +20,7 @@
 * [Michaela](https://docs.google.com/presentation/d/1cqyk-9jNMIZWy-wzW5yDiQoFuopCx5ZR7HQh8Sg3OBs/edit#slide=id.p)
 * [Katie Mays](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing)
 * [Erinn Halasinski](https://docs.google.com/presentation/d/1_0WdjZEhv7Vx4exjmdIOaWGSylCQWJJkDrflWkEosOc/edit?usp=sharing)
-
+* [Ted Shinozuka](https://docs.google.com/presentation/d/1MYtcMFPX_lLIyKKfhZHyKj3n0cp4UDmV4ZsTYlNoMhI/edit?usp=sharing)
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
 * [react.js](https://reactjs.org/)
