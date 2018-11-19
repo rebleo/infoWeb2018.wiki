@@ -9,6 +9,7 @@
 * [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
 * [Destin Piagentini](https://docs.google.com/presentation/d/1_PlPb6YNB9oSlNT8FH7LysAIp5hb9RFQ7dxvW3TD0kk/edit?usp=sharing)
 * [Mikel Panlilio](https://docs.google.com/presentation/d/1kMNG8u5kns5sVYOFiS7kYHrhu9d98Cu9tcbKH942o7s/edit?usp=sharing)
+* [Claire Nunez](https://docs.google.com/presentation/d/1IFuVUO4IGhRa3KrLewtMugObW3TmQwLlE6UVSmJxh-Q/edit?usp=sharing)
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
