@@ -6,6 +6,7 @@
 * [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.p)
 * [Julia Rose Herman](https://docs.google.com/presentation/d/1TibqWbcCwiIQVbchD_DNn1WZvP8rE9WJdPC9CTEoK5c/edit?usp=sharing)
 * [Katie Moore-Gillon](https://docs.google.com/presentation/d/1yr5A0sADsW4zAVji1AjZUC2ooR6g_nbpy7G0VnzlW0w/edit#slide=id.g481eeafba8_0_0)
+* [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
 
 ##### Advanced JS Resources:
 * [node.js](https://nodejs.org/en/)
