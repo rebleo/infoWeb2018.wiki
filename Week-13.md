@@ -27,7 +27,7 @@
 * [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
 * [Harry Wu](https://docs.google.com/presentation/d/11WOBDNAxbIH87cusfVZQN1UoqMmmVXPsPJ8ujtNym6U/edit?usp=sharing)
 * [Rachel Smith](https://docs.google.com/presentation/d/1pT24po_03ImajuMwL78XxApSthvhY_sOrzO7qn8N0kY/edit#slide=id.g4822b08e8d_2_94)
-* [Evan Jaenichen] (https://docs.google.com/presentation/d/1x--j9w0uzbM3zRgixDm3WqsvyYVNdmx4H4jaOM-uVBg/edit?usp=sharing)
+* [Evan Jaenichen](https://docs.google.com/presentation/d/1x--j9w0uzbM3zRgixDm3WqsvyYVNdmx4H4jaOM-uVBg/edit?usp=sharing)
 ##### Assignment:
 * Begin working on your final project. Keeping your final project in mind - use this week to try out a coding exercise. Try out a library, function or set of functions you have not worked with before (this could be CSS animations, variables + arrays, event handlers, etc). Begin building a prototype for a page of your site. **Upload your page(s) to your server**. [Post a link for next week](https://github.com/rebleo/infoWeb2018/wiki/Week-14#student-work). Be prepared to talk about your **code** with the class.  
 * Next to your link post a **technical** question or programming problem you would like to talk about in class.
