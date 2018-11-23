@@ -16,7 +16,7 @@
   * [Peer to Peer w/ Peer.js](https://peerjs.com/docs/)
 
 #### Student Work:
-*
+* [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/)
 *
 ---
 #### Class 25 - Thursday November 29
