@@ -17,7 +17,7 @@
 
 #### Student Work:
 * [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/) I remember someone made a log in screen - how difficult was it?
-* * It's not difficult, it is just a form tag in html. But to get any functionality you need a php server, which is not hard you just need some basic coding knowledge. You can see the html for yourself for how simple it is [No_Style](file:///Users/Kasper/Desktop/webpage_RPG/Game/index%202.html)[Style](http://storm.cis.fordham.edu/~grispino/unused/index_style.html)
+* * It's not difficult, it is just a form tag in html. But to get any functionality you need a php server, which is not hard you just need some basic coding knowledge. You can see the html for yourself for how simple it is [No_Style](file:///Users/Kasper/Desktop/webpage_RPG/Game/index%202.html)||[Style](http://storm.cis.fordham.edu/~grispino/unused/index_style.html)
 *
 ---
 #### Class 25 - Thursday November 29
