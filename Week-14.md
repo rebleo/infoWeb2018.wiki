@@ -38,7 +38,7 @@
 * [Hannah Logerfo](http://storm.cis.fordham.edu/~hlogerfo/) I changed from my original idea to now improving my midterm website to make it more professional looking and technically advanced (well as advanced as I can make it). I also intend to add CSS animation and if I can some JS. I added a fly in effect for my site, will adjust it later but wanted to test it out and see if it would work. Still trying to figure out how I want to go about editing my site whether it be with bootstrap or some hardcoding. 
 * Katie Mays - [Code](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/) - Ideas of how to alter this code so that it looks more like an outrun photo, how to pair your p5 with css/html to position it in a container/div on a page
 * Kaylin Cavan- I changed my idea to an animation that goes along with music, but I'm having trouble figuring out how to insert audio to play when the page opens. [animation so far](https://editor.p5js.org/kcavan/sketches/BJxZ-ec0Q)
----
+* Trying to add a little java. If it doesn't work I'll just stick to css and html. [Template](https://storm.cis.fordham.edu/~lsantos21/)
 
 #### Assignment:
 * Work on your final
