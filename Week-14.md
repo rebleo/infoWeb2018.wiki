@@ -21,6 +21,7 @@
 * [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/) I remember someone made a log in screen - how difficult was it?
   * It's not difficult, you just need a form tag in html. But to get any functionality you need a php server (which is not hard, you just need some basic coding knowledge). You can see  how simple the html here [No_Style](http://storm.cis.fordham.edu/~grispino/unused/index_no_style.html) || [Style](http://storm.cis.fordham.edu/~grispino/unused/index_style.html) -Kasper
 * [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/Midterm/) For my final I am adding CSS animations, maybe some JS, and responsiveness to my Midterm website. For this assignment, I added a CSS animation to the first page. I am not sure why the gif and another word are moving along with the one word I applied the class to. 
+* [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming2/bookpage.html) I am trying really hard to get this button behind the book-- any suggestions? I've been struggling to find some #goodcode for this. It also doesn't go anywhere yet. 
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
