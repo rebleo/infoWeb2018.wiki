@@ -22,3 +22,4 @@
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
+* Code Studio
