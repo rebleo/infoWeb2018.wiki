@@ -1,6 +1,6 @@
 #### Class 24 - Monday November 26
 * Go Over HW
-* The Canvas
+* The Canvas (if we have time)
 
 #### Resources:
 * [MDN - This](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
@@ -34,6 +34,10 @@
 * [Erinn Halasinski](https://www.reaperandcompany.org/) This is the current website that we have running for the clothing brand, and we are in the process of recoding it to work with the storm server. I'll definitely need helping implementing fonts into the HTML. Would also love advice with resizing icons to work with different browsers/devices. 
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/final/pong.html) I have the basic structure of the game in place. There are still some bugs that I have to figure out how to iron out. I am also trying to implement the scoring system. I will try to work on the aesthetic of the game after its main functionality is complete.
 * Kelly Czochanski- I am having a lot of issues currently with my project. First of all, my project will not load on my storm server, and second of all, when I open the file in my browser, nothing even shows up. I have started coding my first game and am halfway through it, but nothing is showing up. It was showing in my browser yesterday when I coded it and now it is not working. I am posting screenshots of my files and the folders to see if maybe we can figure out the issue in class. I am hoping after I figure this out, that I will have at least 2 games coded by Thursday.
+
+#### Assignment:
+* Work on your final
+* Be prepared with your 3 min presentation for Monday. Half the class will present Monday and the other half Thursday. The rest of our class time will be dedicated to code studio. Come to class prepared to break up into groups + with questions for your classmates. 
 
 ---
 #### Class 25 - Thursday November 29
