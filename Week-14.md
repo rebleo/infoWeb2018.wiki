@@ -4,8 +4,7 @@
 
 #### Resources:
 * [MDN - This](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
-* [Regular Expressions](https://www.regular-expressions.info/)
-* [MDN - RegEx](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
+* [MDN - Regular Expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
 * Server Side + Advanced JS Programming Resources:
   * [Django (Python)](https://www.djangoproject.com/)
   * [Node.js](https://nodejs.org/en/)
