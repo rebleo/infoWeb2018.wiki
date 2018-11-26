@@ -25,6 +25,7 @@
 * [Kasper](http://storm.cis.fordham.edu/~grispino/week_14/Game/) I'm having a bit trouble to get out of an event loop once I enter it. For example, in enter an if statement
 * [Destin](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/FinalTest/) A lot of questions.
 * [Rachel](http://rachfortheskyy.tumblr.com/post/180524069582/wireframe-for-final-project) I unfortunately left my laptop at home so I can't post what I have done so far for my project. I made a wireframe and sitemap to supplement until I have my laptop back. My main issues so far are that while I want to do a really cool P5 project but am continuing to find it more difficult than expected -- I may change my plan and try to make something different with more sophisticated CSS than I have done in the past.
+* [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/FINAL/TheLanding.html) -- I'm trying to figure out how to add and animate a gradient when the image is hovered over. I'm also trying to figure out how to import a font from a folder on my computer. I'm working on creating assets for the actual art page in Adobe Illustrator as well. 
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
