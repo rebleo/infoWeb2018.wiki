@@ -31,6 +31,8 @@
 * [Evan Jaenichen](http://storm.cis.fordham.edu/~ejaenichen/?C=M;O=A) -- This is my site currently, and I also made the Sitemap and Wireframe [HERE](https://docs.google.com/presentation/d/1Mtx6QDTYG5i5DniAgs0QD9CZTSd7nVJOMpyLLGV6rdo/edit?usp=sharing) My main concern is getting the blog page and sign up page to not only work in a simple fashion, but look aesthetically pleasing, with some possible animations.
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/Final/) So far so good. I created a sprite that can be controlled, and have created other textures that will soon be implemented. I am now trying to figure out how to scroll the background and stage with the movement of the player.
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/Final/) I’m still trying to figure out the direction I want to go with my design, but I am also having difficulty finding resources on how to add audio. I have also slightly changed the concept of the website from what I originally proposed. 
+* [Erinn Halasinski](https://www.reaperandcompany.org/) This is the current website that we have running for the clothing brand, and we are in the process of recoding it to work with the storm server. I'll definitely need helping implementing fonts into the HTML. Would also love advice with resizing icons to work with different browsers/devices. 
+
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
