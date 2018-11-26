@@ -1,6 +1,7 @@
 #### Class 24 - Monday November 26
+* JS Logic, Time + the Canvas
 * Go Over HW
-* JS Logic, Time + the Canvas (if time)
+* Code Studio
 
 #### Resources:
 * [MDN - This](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
