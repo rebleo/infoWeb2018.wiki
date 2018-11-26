@@ -23,6 +23,7 @@
 * [Julia Rose Herman](http://storm.cis.fordham.edu/%7Ejherman17/Midterm/) For my final I am adding CSS animations, maybe some JS, and responsiveness to my Midterm website. For this assignment, I added a CSS animation to the first page. I am not sure why the gif and another word are moving along with the one word I applied the class to. 
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming2/bookpage.html) I am trying really hard to get this button behind the book-- any suggestions? I've been struggling to find some #goodcode for this. It also doesn't go anywhere yet. 
 * [Kasper](http://storm.cis.fordham.edu/~grispino/week_14/Game/) I'm having a bit trouble to get out of an event loop once I enter it. For example, in enter an if statement
+* [Destin](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/FinalTest/) A lot of questions.
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
