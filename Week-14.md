@@ -30,6 +30,7 @@
 * [Claire Dillon](http://storm.cis.fordham.edu/~cdillon11/FINAL/TheLanding.html) -- I'm trying to figure out how to add and animate a gradient when the image is hovered over. I'm also trying to figure out how to import a font from a folder on my computer. I'm working on creating assets for the actual art page in Adobe Illustrator as well. 
 * [Evan Jaenichen](http://storm.cis.fordham.edu/~ejaenichen/?C=M;O=A) -- This is my site currently, and I also made the Sitemap and Wireframe [HERE](https://docs.google.com/presentation/d/1Mtx6QDTYG5i5DniAgs0QD9CZTSd7nVJOMpyLLGV6rdo/edit?usp=sharing) My main concern is getting the blog page and sign up page to not only work in a simple fashion, but look aesthetically pleasing, with some possible animations.
 * [Ryan Slattery](http://storm.cis.fordham.edu/~rslattery3/Final/) So far so good. I created a sprite that can be controlled, and have created other textures that will soon be implemented. I am now trying to figure out how to scroll the background and stage with the movement of the player.
+* [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/Final/) I’m still trying to figure out the direction I want to go with my design, but I am also having difficulty finding resources on how to add audio. I have also slightly changed the concept of the website from what I originally proposed. 
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
