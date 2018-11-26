@@ -33,6 +33,7 @@
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/Final/) I’m still trying to figure out the direction I want to go with my design, but I am also having difficulty finding resources on how to add audio. I have also slightly changed the concept of the website from what I originally proposed. 
 * [Erinn Halasinski](https://www.reaperandcompany.org/) This is the current website that we have running for the clothing brand, and we are in the process of recoding it to work with the storm server. I'll definitely need helping implementing fonts into the HTML. Would also love advice with resizing icons to work with different browsers/devices. 
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/final/pong.html) I have the basic structure of the game in place. There are still some bugs that I have to figure out how to iron out. I am also trying to implement the scoring system. I will try to work on the aesthetic of the game after its main functionality is complete.
+* Kelly Czochanski- I am having a lot of issues currently with my project. First of all, my project will not load on my storm server, and second of all, when I open the file in my browser, nothing even shows up. I have started coding my first game and am halfway through it, but nothing is showing up. I am posting screenshots of my files and the folders to see if maybe we can figure out the issue in class.
 
 ---
 #### Class 25 - Thursday November 29
