@@ -1,5 +1,5 @@
 #### Class 24 - Monday November 26
-* JS Logic, Time + the Canvas
+* (Quick) JS Logic, Time + the Canvas
 * Go Over HW
 * Code Studio
 
