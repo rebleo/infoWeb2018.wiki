@@ -1,8 +1,10 @@
 ##### Class 26 - Monday December 3
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * Run Script to Figure out Final Project Presentation Schedule
+* In Class Code Studio
 
 ##### Class 21 - Thursday December 6
+* Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
 
 ##### Advanced Resources:
