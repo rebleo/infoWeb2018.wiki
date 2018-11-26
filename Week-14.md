@@ -24,7 +24,7 @@
 * [Claire Nunez](http://storm.cis.fordham.edu/~cnunez8/programming2/bookpage.html) I am trying really hard to get this button behind the book-- any suggestions? I've been struggling to find some #goodcode for this. It also doesn't go anywhere yet. 
 * [Kasper](http://storm.cis.fordham.edu/~grispino/week_14/Game/) I'm having a bit trouble to get out of an event loop once I enter it. For example, in enter an if statement
 * [Destin](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/FinalTest/) A lot of questions.
-*[Rachel] (http://rachfortheskyy.tumblr.com/post/180524069582/wireframe-for-final-project) I unfortunately left my laptop at home so I can't post what I have done so far for my project. I made a wireframe and sitemap to supplement until I have my laptop back. My main issues so far are that while I want to do a really cool P5 project but am continuing to find it more difficult than expected -- I may change my plan and try to make something different with more complicated CSS. 
+* [Rachel](http://rachfortheskyy.tumblr.com/post/180524069582/wireframe-for-final-project) I unfortunately left my laptop at home so I can't post what I have done so far for my project. I made a wireframe and sitemap to supplement until I have my laptop back. My main issues so far are that while I want to do a really cool P5 project but am continuing to find it more difficult than expected -- I may change my plan and try to make something different with more complicated CSS. 
 ---
 #### Class 25 - Thursday November 29
 * Go Over HW
