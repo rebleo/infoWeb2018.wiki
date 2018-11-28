@@ -46,6 +46,7 @@
 * Kaylin Cavan- I changed my idea to an animation that goes along with music, but I'm having trouble figuring out how to insert audio to play when the page opens. [animation so far](https://editor.p5js.org/kcavan/sketches/BJxZ-ec0Q)
 * Trying to add a little java. If it doesn't work I'll just stick to css and html. [Template](https://storm.cis.fordham.edu/~lsantos21/)
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/) - So far, I've figure out how to take in input from the user using JS.  I'm having a hard time pulling HTML source code from another website (Yelp is what I want to use).
+* [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/) Biggest issue so far is deciding how to implement my graphical effect (I've tried CSS, JS, and Jquery, none are perfect)
 
 #### Assignment:
 * Work on your final
