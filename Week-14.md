@@ -49,6 +49,7 @@
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/) - So far, I've figure out how to take in input from the user using JS.  I'm having a hard time pulling HTML source code from another website (Yelp is what I want to use).
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/) Biggest issue so far is deciding how to implement my graphical effect (I've tried CSS, JS, and Jquery, none are perfect)
 * [Sumaia Akhand](http://storm.cis.fordham.edu/~suakhand/Final/) - For the final project, I'm going to make a hangman game style webpage. So far, I only did the HTML and CSS. I have to figure out the javaScript. 
+
 *[Katie Moore-Gillon](file:///Users/KatieMoore-Gillon/Desktop/bootstrap/Final_Website_HP.html) I want to try and make the carousel images full screen and then get a nav block up and running. From there, I need to do my pages, and I want to work out some sort of grid or sliding transition or both.
 #### Assignment:
 * Work on your final
