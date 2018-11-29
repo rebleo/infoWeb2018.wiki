@@ -50,6 +50,7 @@
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/) Biggest issue so far is deciding how to implement my graphical effect (I've tried CSS, JS, and Jquery, none are perfect)
 * [Sumaia Akhand](http://storm.cis.fordham.edu/~suakhand/Final/) - For the final project, I'm going to make a hangman game style webpage. So far, I only did the HTML and CSS. I have to figure out the javaScript. 
 * [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/bootstrap/Final_Website_HP.html) I want to try and make the carousel images full screen and then get a nav block up and running. From there, I need to do my pages, and I want to work out some sort of grid or sliding transition or both.
+* [Mikel Panlilio](https://codepen.io/epanlilio/pen/pQQmpd) Using Codepen for now to test it. There's no CSS for now because I wanted to focus on getting it to work first. Hopefully it'll look a lot better by the final. 
 #### Assignment:
 * Work on your final
 * Be prepared with your 3 min presentation for Monday. Half the class will present Monday and the other half Thursday. The rest of our class time will be dedicated to code studio. Come to class prepared to break up into groups + with questions for your classmates. 
