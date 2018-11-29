@@ -43,6 +43,7 @@
 * Katie Mays - [Code](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/) - Ideas of how to alter this code so that it looks more like an outrun photo, how to pair your p5 with css/html to position it in a container/div on a page
   * [this](https://p5js.org/examples/instance-mode-instance-container.html) page on p5's resource page seems helpful but I am confused by the wording
   * [this page](https://github.com/processing/p5.js/wiki/Positioning-your-canvas) is extremely helpful and answers all my positioning questions!
+  * [this solved it](http://www.joemckaystudio.com/multisketches/)
 * Kaylin Cavan- I changed my idea to an animation that goes along with music, but I'm having trouble figuring out how to insert audio to play when the page opens. [animation so far](http://storm.cis.fordham.edu/~kcavan/FinalProject/)
   * [This](https://stackoverflow.com/questions/19199670/how-to-create-a-visualizer-for-audio-player) could help with your project - Kasper
 * Trying to add a little java. If it doesn't work I'll just stick to css and html. [Template](https://storm.cis.fordham.edu/~lsantos21/)
