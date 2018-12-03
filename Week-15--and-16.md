@@ -5,6 +5,7 @@
 
 Student Work:
 * [Claire Nunez](https://docs.google.com/presentation/d/1IFuVUO4IGhRa3KrLewtMugObW3TmQwLlE6UVSmJxh-Q/edit?usp=sharing)
+* [Katie Moore-Gillon](https://docs.google.com/presentation/d/1yqBIf8JcUw5ZC9bx83r5Cy3Xtax-sydSNu8-74SrYOI/edit#slide=id.g339bb45b86_0_133)
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
