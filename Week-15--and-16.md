@@ -21,6 +21,7 @@ Student Work:
 * [Erinn Halasinski](https://goo.gl/kV9wDZ)
 * [Michaela Connelly](https://docs.google.com/presentation/d/1p4PnxY9-vuwC36ihepLMzj6TvOkqoM7ZcsnamkzwNIY/edit?usp=sharing)
 * [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
+* [Antonio Hong] (http://storm.cis.fordham.edu/~yhong36/final%20project1/)
 
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
