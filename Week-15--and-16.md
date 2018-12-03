@@ -11,7 +11,7 @@ Student Work:
 * [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
 * [Mikel Panlilio](https://docs.google.com/presentation/d/1bDsilaDF5oFzB1sRt0vV3QOMb-tcq-VhHO_GAtm2Ch8/edit?usp=sharing)
 * [Kasey Lacore](https://docs.google.com/presentation/d/1ZdvIAeCQcSJ137eCu6iJ8B8Jfn_HGebB3iKjOBXTkjA/edit?usp=sharing)
-
+* [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/)
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
