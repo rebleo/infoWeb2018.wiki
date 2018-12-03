@@ -6,3 +6,4 @@ Using your Student ID the price of admission is $18. BUT they have "pay-what-you
 ##### Student Whitney Trips:
 * [Claire Nunez](http://claire-nunez.website/2018/11/17/the-whitney-extra-credit-response/)
 * [Katie Mays](https://docs.google.com/document/d/1YIJrFBCtqbnZrKf6BrhiFsbId0-4lrf3JwUcPn2slPs/edit?usp=sharing)
+* [Evan Jaenichen](https://docs.google.com/presentation/d/1PaVnzzDr0OfjajwdXh1DMztz7g4MNghuiskNk-4VDaM/edit?usp=sharing)
