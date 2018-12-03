@@ -16,6 +16,7 @@ Student Work:
 * [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
 * [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
 * Katie Mays | [Slides](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing) + [Storm](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/)
+* [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
