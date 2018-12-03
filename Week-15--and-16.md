@@ -23,7 +23,7 @@ Student Work:
 * [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
 * [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/final%20project1/)
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/)
-* [Rachel Smith (https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.g4999bc152a_0_82)
+* [Rachel Smith](https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.g4999bc152a_0_82)
 
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
