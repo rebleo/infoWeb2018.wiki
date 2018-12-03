@@ -8,6 +8,8 @@ Student Work:
 * [Katie Moore-Gillon](https://docs.google.com/presentation/d/1yqBIf8JcUw5ZC9bx83r5Cy3Xtax-sydSNu8-74SrYOI/edit#slide=id.g339bb45b86_0_133)
 * [Destin Piagentini](https://docs.google.com/presentation/d/1OwRwUZAp_wxIjC3saURluYMG_2Ut5sqizn-FBJS23hI/edit?usp=sharing)
 * [Julia Rose Herman](https://docs.google.com/presentation/d/1jkc1qgdS1i1eIaHu7BXefzLMH8YUGVFZI05Vfv1NYWI/edit?usp=sharing)
+* [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
+
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
