@@ -25,7 +25,7 @@ Student Work:
 * [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/final%20project1/)
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/)
 * [Rachel Smith](https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.g4999bc152a_0_82)
-
+* [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.g499b495c36_0_5) || [And Game Itself](http://storm.cis.fordham.edu/~rslattery3/Final/
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
