@@ -19,6 +19,7 @@ Student Work:
 * [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
 * [Erinn Halasinski](https://goo.gl/kV9wDZ)
 * [Michaela Connelly](https://docs.google.com/presentation/d/1p4PnxY9-vuwC36ihepLMzj6TvOkqoM7ZcsnamkzwNIY/edit?usp=sharing)
+* [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/)
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
