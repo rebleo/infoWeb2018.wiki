@@ -16,6 +16,7 @@ Student Work:
 * [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
 * [Kelly Czochanski](https://docs.google.com/presentation/d/1hYQIx_-bIKtOKhzRcD75-ft9xcN26AIPqoVFF9WonJA/edit?usp=sharing)
 * [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
+* [Evan](https://docs.google.com/presentation/d/1x--j9w0uzbM3zRgixDm3WqsvyYVNdmx4H4jaOM-uVBg/edit)
 * Katie Mays | [Slides](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing) + [Storm](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/)
 * [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
 * [Erinn Halasinski](https://goo.gl/kV9wDZ)
@@ -23,7 +24,7 @@ Student Work:
 * [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
 * [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/final%20project1/)
 * [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/)
-* [Rachel Smith](https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.p)
+* [Rachel Smith](https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.g4999bc152a_0_82)
 
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
