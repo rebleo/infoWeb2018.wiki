@@ -14,6 +14,7 @@ Student Work:
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/)
 * [Hannah Logerfo](https://docs.google.com/presentation/d/1ckxnP49sq3tocfT3a6RY32UYa4SSmHjaumXTqQZ24rg/edit?usp=sharing)
 * [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
+* [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
