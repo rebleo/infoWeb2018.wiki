@@ -14,12 +14,13 @@ Student Work:
 * [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/)
 * [Hannah Logerfo](https://docs.google.com/presentation/d/1ckxnP49sq3tocfT3a6RY32UYa4SSmHjaumXTqQZ24rg/edit?usp=sharing)
 * [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
+* [Kelly Czochanski]([Kelly Czochanski](https://docs.google.com/presentation/d/1hYQIx_-bIKtOKhzRcD75-ft9xcN26AIPqoVFF9WonJA/edit?usp=sharing))
 * [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
 * Katie Mays | [Slides](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing) + [Storm](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/)
 * [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
 * [Erinn Halasinski](https://goo.gl/kV9wDZ)
 * [Michaela Connelly](https://docs.google.com/presentation/d/1p4PnxY9-vuwC36ihepLMzj6TvOkqoM7ZcsnamkzwNIY/edit?usp=sharing)
-* [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/)
+
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
