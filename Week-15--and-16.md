@@ -28,6 +28,7 @@ Student Work:
 * [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.g499b495c36_0_5) || [And Game Itself](http://storm.cis.fordham.edu/~rslattery3/Final/)
 * [Johnny Nguyen](https://docs.google.com/presentation/d/1w7kEE-Qfpkg7g7L9XU9Uw2nH5GkVTZdWaQ3NVV1_qGM/edit?usp=sharing) | | [Project](http://storm.cis.fordham.edu/~johnnynguyen/edit/pong.html)
 * [Kasper Grispino](https://docs.google.com/presentation/d/1CWzgjfC1LBMopkFo_T7TAnfY9zfgH-BH4K9Dwqgz5XU/edit?usp=sharing)
+* [Leo](https://docs.google.com/presentation/d/1u1K4f3id4W3zCBGiiZdLOW_McLHuSJ8fZUur8-byeqk/edit#slide=id.g1f88252dc4_0_162)
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
