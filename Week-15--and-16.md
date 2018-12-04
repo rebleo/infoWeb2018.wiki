@@ -39,7 +39,12 @@ Student Work:
 * Katie Mays | [Slides](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing) + [Storm](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/)
 
 ##### Design / Color Resources:
+* [Color RGB to Hex Converter](https://www.rapidtables.com/convert/color/rgb-to-hex.html)
+* [0 to 255.com](http://www.0to255.com/)
+* [Adobe Color](https://color.adobe.com/create/color-wheel/)
+* [Material Design - Color Colection](https://material.io/collections/color/#!/?view.left=0&view.right=1&primary.color=39ff00&secondary.color=619e49)
 * [Canva Color Palette Generator](https://www.canva.com/color-palette/)
+
 ##### Advanced Resources:
 * More Creative Coding Frameworks
   * [Processing](https://processing.org/)
