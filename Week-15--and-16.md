@@ -51,7 +51,7 @@ Student Work:
   * [Open Frame Works](https://openframeworks.cc/)
   * [Cindr](https://libcinder.org/)
 ---
-
+##### [Post your final project presentations + projects here.](https://github.com/rebleo/infoWeb2018/wiki/*-Final-Projects#final-project-presentation--sites)
 ##### Class 28 : Monday December 10
 * Final Project 5 Minute Presentations
 ##### Class 29: Thursday December 13
