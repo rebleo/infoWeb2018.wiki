@@ -4,34 +4,39 @@
 * In Class Code Studio
 
 Student Work:
+* [Mikel Panlilio](https://docs.google.com/presentation/d/1bDsilaDF5oFzB1sRt0vV3QOMb-tcq-VhHO_GAtm2Ch8/edit?usp=sharing)
+* [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
+* [Kasper Grispino](https://docs.google.com/presentation/d/1CWzgjfC1LBMopkFo_T7TAnfY9zfgH-BH4K9Dwqgz5XU/edit?usp=sharing)
 * [Claire Nunez](https://docs.google.com/presentation/d/1IFuVUO4IGhRa3KrLewtMugObW3TmQwLlE6UVSmJxh-Q/edit?usp=sharing)
 * [Katie Moore-Gillon](https://docs.google.com/presentation/d/1yqBIf8JcUw5ZC9bx83r5Cy3Xtax-sydSNu8-74SrYOI/edit#slide=id.g339bb45b86_0_133)
-* [Destin Piagentini](https://docs.google.com/presentation/d/1OwRwUZAp_wxIjC3saURluYMG_2Ut5sqizn-FBJS23hI/edit?usp=sharing)
-* [Julia Rose Herman](https://docs.google.com/presentation/d/1jkc1qgdS1i1eIaHu7BXefzLMH8YUGVFZI05Vfv1NYWI/edit?usp=sharing)
-* [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
-* [Mikel Panlilio](https://docs.google.com/presentation/d/1bDsilaDF5oFzB1sRt0vV3QOMb-tcq-VhHO_GAtm2Ch8/edit?usp=sharing)
-* [Kasey Lacore](https://docs.google.com/presentation/d/1ZdvIAeCQcSJ137eCu6iJ8B8Jfn_HGebB3iKjOBXTkjA/edit?usp=sharing)
-* [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/)
-* [Hannah Logerfo](https://docs.google.com/presentation/d/1ckxnP49sq3tocfT3a6RY32UYa4SSmHjaumXTqQZ24rg/edit?usp=sharing)
-* [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
-* [Kelly Czochanski](https://docs.google.com/presentation/d/1hYQIx_-bIKtOKhzRcD75-ft9xcN26AIPqoVFF9WonJA/edit?usp=sharing)
-* [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
-* [Evan](https://docs.google.com/presentation/d/1x--j9w0uzbM3zRgixDm3WqsvyYVNdmx4H4jaOM-uVBg/edit?usp=sharing)
-* Katie Mays | [Slides](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing) + [Storm](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/)
-* [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
-* [Erinn Halasinski](https://goo.gl/kV9wDZ)
-* [Michaela Connelly](https://docs.google.com/presentation/d/1p4PnxY9-vuwC36ihepLMzj6TvOkqoM7ZcsnamkzwNIY/edit?usp=sharing)
-* [Sumaia Akhand](https://docs.google.com/presentation/d/1at6ZD7FqbOGivoFhTQgqfL4dm-knLfBAhAQZgukIxwc/edit#slide=id.p)
-* [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/final%20project1/)
-* [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/)
-* [Rachel Smith](https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.g4999bc152a_0_82)
-* [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.g499b495c36_0_5) || [And Game Itself](http://storm.cis.fordham.edu/~rslattery3/Final/)
-* [Johnny Nguyen](https://docs.google.com/presentation/d/1w7kEE-Qfpkg7g7L9XU9Uw2nH5GkVTZdWaQ3NVV1_qGM/edit?usp=sharing) | | [Project](http://storm.cis.fordham.edu/~johnnynguyen/edit/pong.html)
-* [Kasper Grispino](https://docs.google.com/presentation/d/1CWzgjfC1LBMopkFo_T7TAnfY9zfgH-BH4K9Dwqgz5XU/edit?usp=sharing)
 * [Leo](https://docs.google.com/presentation/d/1u1K4f3id4W3zCBGiiZdLOW_McLHuSJ8fZUur8-byeqk/edit#slide=id.g1f88252dc4_0_162)
+* [Evan](https://docs.google.com/presentation/d/1x--j9w0uzbM3zRgixDm3WqsvyYVNdmx4H4jaOM-uVBg/edit?usp=sharing)
+* [Ryan Slattery](https://docs.google.com/presentation/d/187ebNQ75rKX7Cr1VqTS5lMUl3iaYzHb6alONa30JL2U/edit#slide=id.g499b495c36_0_5) || [And Game Itself](http://storm.cis.fordham.edu/~rslattery3/Final/)
+* [Claire Dillon](https://docs.google.com/presentation/d/1Ghm0XgR8aD-j_tAck_Ep367547s_OJ9i3FYzp0RjITQ/edit?usp=sharing)
+* [Anthony Palamara](http://storm.cis.fordham.edu/~anthonypalamara/fin/)
+* [Julia Rose Herman](https://docs.google.com/presentation/d/1jkc1qgdS1i1eIaHu7BXefzLMH8YUGVFZI05Vfv1NYWI/edit?usp=sharing)
+* [Rachel Smith](https://docs.google.com/presentation/d/1iFUa1auaAxZ8k43PhKSxDE3HczhbhGl4PcNe4ioTNI4/edit#slide=id.g4999bc152a_0_82)
+
 ##### Class 21 - Thursday December 6
 * Final Project Content, Sitemaps + Wireframe - 3 min Presentations
 * In Class Code Studio
+
+Student Work:
+* [Kelly Czochanski](https://docs.google.com/presentation/d/1hYQIx_-bIKtOKhzRcD75-ft9xcN26AIPqoVFF9WonJA/edit?usp=sharing)
+* Mariano
+* [Ted Shinozuka](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/)
+* [Hannah Logerfo](https://docs.google.com/presentation/d/1ckxnP49sq3tocfT3a6RY32UYa4SSmHjaumXTqQZ24rg/edit?usp=sharing)
+* [Johnny Nguyen](https://docs.google.com/presentation/d/1w7kEE-Qfpkg7g7L9XU9Uw2nH5GkVTZdWaQ3NVV1_qGM/edit?usp=sharing) | | [Project](http://storm.cis.fordham.edu/~johnnynguyen/edit/pong.html)
+* [Destin Piagentini](https://docs.google.com/presentation/d/1OwRwUZAp_wxIjC3saURluYMG_2Ut5sqizn-FBJS23hI/edit?usp=sharing)
+* [Kasey Lacore](https://docs.google.com/presentation/d/1ZdvIAeCQcSJ137eCu6iJ8B8Jfn_HGebB3iKjOBXTkjA/edit?usp=sharing)
+* [Michaela Connelly](https://docs.google.com/presentation/d/1p4PnxY9-vuwC36ihepLMzj6TvOkqoM7ZcsnamkzwNIY/edit?usp=sharing)
+* [Erinn Halasinski](https://goo.gl/kV9wDZ)
+* [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
+* [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/final%20project1/)
+* [Isabella](https://docs.google.com/presentation/d/1Ccxqzwa_j4sbbW00sgYnAczx0xSwHM96jf67iNsiRvg/edit?usp=sharing)
+* [Hannah Truelson](https://docs.google.com/presentation/d/1raE4S_Xo0GzsuRkMz8Gerdi6HbgAL6j2YnQ9BztQDUs/edit?usp=sharing)
+* Harry
+* Katie Mays | [Slides](https://docs.google.com/presentation/d/17aUIM04kgGCQk6bL_KjAwcA8e4p2n6ihs5oMbXO5YuA/edit?usp=sharing) + [Storm](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/)
 
 ##### Advanced Resources:
 * More Creative Coding Frameworks
