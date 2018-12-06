@@ -23,7 +23,7 @@ Student Work:
 
 Student Work:
 * [Kelly Czochanski](https://docs.google.com/presentation/d/1hYQIx_-bIKtOKhzRcD75-ft9xcN26AIPqoVFF9WonJA/edit?usp=sharing)
-* Mariano
+* [Mariano Bulfamante](http://storm.cis.fordham.edu/~mbulfamante/)
 * [Ted Shinozuka](https://docs.google.com/presentation/d/18vpd72Xq8sbz3XpJwrz6WkVrQUaTKp37jKW2chKmqN0/edit?usp=sharing)
 * [Hannah Logerfo](https://docs.google.com/presentation/d/1ckxnP49sq3tocfT3a6RY32UYa4SSmHjaumXTqQZ24rg/edit?usp=sharing)
 * [Johnny Nguyen](https://docs.google.com/presentation/d/1w7kEE-Qfpkg7g7L9XU9Uw2nH5GkVTZdWaQ3NVV1_qGM/edit?usp=sharing) | | [Project](http://storm.cis.fordham.edu/~johnnynguyen/edit/pong.html)
