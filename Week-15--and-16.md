@@ -28,7 +28,7 @@ Student Work:
 * [Hannah Logerfo](https://docs.google.com/presentation/d/1ckxnP49sq3tocfT3a6RY32UYa4SSmHjaumXTqQZ24rg/edit?usp=sharing)
 * [Johnny Nguyen](https://docs.google.com/presentation/d/1w7kEE-Qfpkg7g7L9XU9Uw2nH5GkVTZdWaQ3NVV1_qGM/edit?usp=sharing) | | [Project](http://storm.cis.fordham.edu/~johnnynguyen/edit/pong.html)
 * [Destin Piagentini](https://docs.google.com/presentation/d/1OwRwUZAp_wxIjC3saURluYMG_2Ut5sqizn-FBJS23hI/edit?usp=sharing)
-* [Kasey Lacore](https://docs.google.com/presentation/d/1ZdvIAeCQcSJ137eCu6iJ8B8Jfn_HGebB3iKjOBXTkjA/edit?usp=sharing)
+* [Kasey Lacore](https://codepen.io/klacore/full/NEwaqR/)
 * [Michaela Connelly](https://docs.google.com/presentation/d/1p4PnxY9-vuwC36ihepLMzj6TvOkqoM7ZcsnamkzwNIY/edit?usp=sharing)
 * [Erinn Halasinski](https://goo.gl/kV9wDZ)
 * [Kaylin Cavan](https://docs.google.com/presentation/d/1gxAfOmUkyCw8a0naxtIfRGWxSqH4Ba46iCEgwU6Wdvg/edit?usp=sharing)
