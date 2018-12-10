@@ -59,5 +59,5 @@ Student Work:
 ##### Class 29: Thursday December 13
 * Final Project User Testing
 
-##### [Final Project Web Sites + Blog Posts due Friday December 14th by 6pm](https://github.com/rebleo/infoWeb2018/wiki/*-Final-Projects#final-project-presentation--sites
+##### [Final Project Web Sites + Blog Posts due Friday December 14th by 6pm](https://github.com/rebleo/infoWeb2018/wiki/*-Final-Projects#final-project-presentation--sites)
 * Web Sites + Blog Posts due Friday December 14th by 6pm
