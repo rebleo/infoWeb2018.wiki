@@ -6,3 +6,4 @@
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany)
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/FinalProject/)
 * [Mikel Panlilio](https://codepen.io/epanlilio/pen/wQVxEL)
+* [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/final.html)
