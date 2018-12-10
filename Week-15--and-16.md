@@ -55,7 +55,8 @@ Student Work:
 ---
 ##### Class 28 : Monday December 10
 * Final Project User Testing
+* During your user testing you should take notes on the feedback you get from your classmates. In addition to finishing your final website you will write a blog post about your process making your final including site maps, wireframes, sketches, technical resources, user feedback etc. The post should be at least three thoughtfully written paragraphs. 
 ##### Class 29: Thursday December 13
 * Final Project User Testing
-* Final Project Web Sites due Friday December 14th by 6pm
-##### [Post your final projects here.](https://github.com/rebleo/infoWeb2018/wiki/*-Final-Projects#final-project-presentation--sites)
+* Final Project Web Sites + Blog Posts due Friday December 14th by 6pm
+##### [Post your final projects + Blog posts here.](https://github.com/rebleo/infoWeb2018/wiki/*-Final-Projects#final-project-presentation--sites)
