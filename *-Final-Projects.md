@@ -5,5 +5,5 @@
 * [Hannah Truelson](https://storm.cis.fordham.edu/~htruelson/Final/)
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany)
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/FinalProject/)
-* [Mikel Panlilio](https://codepen.io/epanlilio/pen/wQVxEL)
+* [Mikel Panlilio](http://storm.cis.fordham.edu/~epanlilio/Raplib%20prototype/)
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/final.html)
