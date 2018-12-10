@@ -51,7 +51,7 @@ Student Work:
   * [Open Frame Works](https://openframeworks.cc/)
   * [Cindr](https://libcinder.org/)
 ---
-[The Final Project Prompt](https://github.com/rebleo/infoWeb2018/blob/master/week11/final.pdf) details a 5pm oral presentation. **WE ARE NO LONGER GOING TO DO PRESENTATIONS** - instead we will do user testing the last two days of class. Come prepared with a working prototype of your final project for your classmates to interact with to give you feed back. 
+#### [The Final Project Prompt](https://github.com/rebleo/infoWeb2018/blob/master/week11/final.pdf) details a 5pm oral presentation. **WE ARE NO LONGER GOING TO DO PRESENTATIONS** - instead we will do user testing the last two days of class. Come prepared with a working prototype of your final project for your classmates to interact with to give you feed back. 
 ---
 ##### Class 28 : Monday December 10
 * Final Project User Testing
