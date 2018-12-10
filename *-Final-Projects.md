@@ -7,4 +7,3 @@ Note: Instead of a final project presentation you are required to write a blog p
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany)
 * [Michaela Connelly](http://storm.cis.fordham.edu/~mconnelly18/FinalProject/)
 * [Mikel Panlilio](http://storm.cis.fordham.edu/~epanlilio/Raplib%20prototype/)
-* [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/final.html)
