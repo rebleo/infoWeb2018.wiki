@@ -1,4 +1,4 @@
 ##### [Final Project Prompt](https://github.com/rebleo/infoWeb2018/blob/master/week11/final.pdf)
 ##### Final Project Presentation + Sites
-*
+* [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/katie-website/myWebsite.html)
 *
