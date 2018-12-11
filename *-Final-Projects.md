@@ -5,4 +5,5 @@ Note: Instead of a final project presentation you are required to write a blog p
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/edit/start.html)
 * [Hannah Truelson](https://storm.cis.fordham.edu/~htruelson/Final/)
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany)
+* [Claire Nunez Response](http://claire-nunez.website/2018/12/11/final-project-a-thought-journal/)|| [Site]
 
