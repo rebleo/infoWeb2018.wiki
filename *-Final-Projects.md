@@ -5,4 +5,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/edit/start.html)
 * [Hannah Truelson](https://storm.cis.fordham.edu/~htruelson/Final/)
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany)
-* [Mikel Panlilio](http://storm.cis.fordham.edu/~epanlilio/Raplib%20prototype/)
+
