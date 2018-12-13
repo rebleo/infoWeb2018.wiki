@@ -5,5 +5,5 @@ Note: Instead of a final project presentation you are required to write a blog p
 * [Johnny Nguyen](http://storm.cis.fordham.edu/~johnnynguyen/edit/start.html)
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany)
 * [Claire Nunez Response](http://claire-nunez.website/2018/12/11/final-project-a-thought-journal/)|| [Site](http://storm.cis.fordham.edu/~cnunez8/programming2/bookpage.html)
-* [Antonio Hong](http://storm.cis.fordham.edu/~yhong36/final%20project1/) Test this game please!
+* [Antonio Hong site](http://storm.cis.fordham.edu/~yhong36/final%20project1/) [blog](https://yiyang.home.blog/2018/12/13/my-final-project/)
 * Mariano Bulfamante - [Final Project](http://storm.cis.fordham.edu/~mbulfamante/) | [Blog Post](https://marianobulfamante.tumblr.com/post/181051551359/photos-site-map-wireframes-mockups-for-the)
