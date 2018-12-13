@@ -8,3 +8,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * [Antonio Hong site](http://storm.cis.fordham.edu/~yhong36/final%20project1/) | [blog](https://yiyang.home.blog/2018/12/13/my-final-project/)
 * Mariano Bulfamante - [Final Project](http://storm.cis.fordham.edu/~mbulfamante/) | [Blog Post](https://marianobulfamante.tumblr.com/post/181051551359/photos-site-map-wireframes-mockups-for-the)
 * Mikel Panlilio -[Final Project](http://storm.cis.fordham.edu/~epanlilio/RaplibsFinal_MikelPanlilio/) | [Blog Post](https://www.mikelpanlilio.com/blog/2018/12/13/final-project-reflection)
+* Kasper - [https://storm.cis.fordham.edu/~grispino/mobilenet/]
