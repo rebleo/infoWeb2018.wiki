@@ -17,4 +17,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Michaela Connelly -[Project](http://storm.cis.fordham.edu/~mconnelly18/FinalProject/)| [Blog](https://docs.google.com/document/d/1i811Dd0iAYTLf9iomVhzz14-fcTOFr2Z8FZ6dD8joKE/edit)
 * Rachel Smith -[Final Project and Blog](http://storm.cis.fordham.edu/~rsmith108/CSFINAL/index.html)
 * Kasey Lacore [Project](https://codepen.io/klacore/full/NEwaqR)| [Response](https://kaseynmdd.tumblr.com/post/181110293854/final-project-response)
-* Leo [Website](https://storm.cis.fordham.edu/~lsantos21/)
+* Leo [Project](https://storm.cis.fordham.edu/~lsantos21/) | [Response](https://docs.google.com/document/d/1QBNa5B7oLayIJM82A33FPng88T43Rj5pMDcXE519uFE/edit?usp=sharing)
