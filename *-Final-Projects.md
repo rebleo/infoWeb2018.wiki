@@ -15,3 +15,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Claire Dillon - [Website](http://storm.cis.fordham.edu/~cdillon11/FINAL/TheLanding.html)//Response
 * Kaylin Cavan - [Final Project](http://storm.cis.fordham.edu/~kcavan/FinalProject/firstpage.html)| [Response](https://docs.google.com/document/d/1GkoO8o3wWTUYTY1ABMrpXL29QVyuWVehjkNkfz-O-M8/edit?usp=sharing)
 * Michaela Connelly -[Project](http://storm.cis.fordham.edu/~mconnelly18/FinalProject/)| [Blog](https://docs.google.com/document/d/1i811Dd0iAYTLf9iomVhzz14-fcTOFr2Z8FZ6dD8joKE/edit)
+* Rachel Smith -[Final Project and Blog](http://storm.cis.fordham.edu/~rsmith108/CSFINAL/index.html)
