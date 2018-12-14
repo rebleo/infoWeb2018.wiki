@@ -1,7 +1,7 @@
 ##### [Final Project Prompt](https://github.com/rebleo/infoWeb2018/blob/master/week11/final.pdf)
 Note: Instead of a final project presentation you are required to write a blog post + link in addition to your final project below. By Friday December 14, 6pm.
 ##### Final Project Sites + Blog Posts
-* [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/katie-website/myWebsite.html)
+* [Katie Moore-Gillon](http://storm.cis.fordham.edu/~mooregillon/katie-website/myWebsite.html) | [Response](https://katieinfoweb.tumblr.com/post/181088011491/final-project-process)
 * Johnny Nguyen - [Project](http://storm.cis.fordham.edu/~johnnynguyen/edit/start.html) | [Response](https://docs.google.com/document/d/1reitvAKSfoDzJB0Nw67SCanxLcvIJrCeMuexr9QXFLA/edit?usp=sharing)
 * [Erinn Halasinski](http://storm.cis.fordham.edu/~ehalasinski/reaperandcompany) || [Blog](https://goo.gl/1CVRgA)
 * [Claire Nunez Response](http://claire-nunez.website/2018/12/11/final-project-a-thought-journal/)|| [Site](http://storm.cis.fordham.edu/~cnunez8/programming2/bookpage.html)
