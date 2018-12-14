@@ -24,3 +24,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Kelly Czochanski: [Response](https://docs.google.com/document/d/1lInvjIvWf_HeAxehto9ZhG4OarUPm3GDUbM4knRrs_8/edit?usp=sharing)|| [Arcade Site](http://storm.cis.fordham.edu/~kczochanski/final_project/)
 * Julia Rose Herman [Website](http://storm.cis.fordham.edu/%7Ejherman17/final/final/)|| [Reflection](https://juliarose.online/2018/12/14/info-and-web-programming-final-reflection/)
 * Hannah Logerfo [Final Project Site](http://storm.cis.fordham.edu/~hlogerfo/Final/secondindex.html) || [Reflection](https://docs.google.com/document/d/1U2NBT_LGb1TIsZDWf68vEeOXPyDEGbjuBVz_dmKg_I0/edit?usp=sharing)
+* Destin Piagentini [Totally Not Twitter](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/FinalTest/index.html) || [Google Doc](https://docs.google.com/document/d/1oTVTfKTACIDloI9ZAMC7k8Tz7Jywn-fVkctMwcwtuxM/edit?usp=sharing)
