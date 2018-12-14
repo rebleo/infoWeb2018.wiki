@@ -18,3 +18,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Rachel Smith -[Final Project and Blog](http://storm.cis.fordham.edu/~rsmith108/CSFINAL/index.html)
 * Kasey Lacore [Project](https://codepen.io/klacore/full/NEwaqR)| [Response](https://kaseynmdd.tumblr.com/post/181110293854/final-project-response)
 * Leo [Project](https://storm.cis.fordham.edu/~lsantos21/) | [Response](https://docs.google.com/document/d/1QBNa5B7oLayIJM82A33FPng88T43Rj5pMDcXE519uFE/edit?usp=sharing)
+* Evan [Blog Post](https://docs.google.com/presentation/d/18sIu1Vj5aDl8Za3eujsLaSuHQxVFsly5heTnyjVNwaU/edit?usp=sharing) | [Project](http://storm.cis.fordham.edu/~ejaenichen/index.html)
