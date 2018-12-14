@@ -20,3 +20,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Leo [Project](https://storm.cis.fordham.edu/~lsantos21/) | [Response](https://docs.google.com/document/d/1QBNa5B7oLayIJM82A33FPng88T43Rj5pMDcXE519uFE/edit?usp=sharing)
 * Evan [Blog Post](https://docs.google.com/presentation/d/18sIu1Vj5aDl8Za3eujsLaSuHQxVFsly5heTnyjVNwaU/edit?usp=sharing) | [Project](http://storm.cis.fordham.edu/~ejaenichen/index.html)
 * [Hannah Truelson ](https://storm.cis.fordham.edu/~htruelson/Final/index)|| [Blog](https://truelsonnmdd.blogspot.com/2018/12/making-my-website-was-very-fun-and.html)
+* Ryan Slattery ([Project](http://storm.cis.fordham.edu/~rslattery3/Final/))
