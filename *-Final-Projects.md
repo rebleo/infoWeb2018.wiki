@@ -23,3 +23,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Kasper [Website](https://storm.cis.fordham.edu/~grispino/mobilenet/) NOTE: ONLY WORKS IN CHROME (Also if you don't see white text in the webcam view, reload the page) [Write-Up](https://docs.google.com/document/d/1YBvZ-O9C51JVnHbFqUGtGL7uPzmn7oGbVZElUhg_0h0/edit?usp=sharing)
 * Kelly Czochanski: [Response](https://docs.google.com/document/d/1lInvjIvWf_HeAxehto9ZhG4OarUPm3GDUbM4knRrs_8/edit?usp=sharing)|| [Arcade Site](http://storm.cis.fordham.edu/~kczochanski/final_project/)
 * Julia Rose Herman [Website](http://storm.cis.fordham.edu/%7Ejherman17/final/final/)|| [Reflection](https://juliarose.online/2018/12/14/info-and-web-programming-final-reflection/)
+* Hannah Logerfo [Final Project Site](http://storm.cis.fordham.edu/~hlogerfo/Final/secondindex.html) || [Reflection](https://docs.google.com/document/d/1U2NBT_LGb1TIsZDWf68vEeOXPyDEGbjuBVz_dmKg_I0/edit?usp=sharing)
