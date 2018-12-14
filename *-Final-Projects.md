@@ -26,3 +26,4 @@ Note: Instead of a final project presentation you are required to write a blog p
 * Hannah Logerfo [Final Project Site](http://storm.cis.fordham.edu/~hlogerfo/Final/secondindex.html) || [Reflection](https://docs.google.com/document/d/1U2NBT_LGb1TIsZDWf68vEeOXPyDEGbjuBVz_dmKg_I0/edit?usp=sharing)
 * Destin Piagentini [Totally Not Twitter](http://storm.cis.fordham.edu/~dpiagentini/InfoandWebProgramming/FinalTest/index.html) || [Google Doc](https://docs.google.com/document/d/1oTVTfKTACIDloI9ZAMC7k8Tz7Jywn-fVkctMwcwtuxM/edit?usp=sharing)
 * Anthony Palamara [Site](http://storm.cis.fordham.edu/~anthonypalamara/fin/) || [Reflection](https://docs.google.com/document/d/1VsqNiyvwt_X5jTEpabqTuxDxmSSjZMqQEikUb0QGx08/edit?usp=sharing)
+* Ted Shinozuka [Site](http://storm.cis.fordham.edu/~tshinozuka/final_project_prototype/)|[Blog](https://docs.google.com/document/d/1brY5N3Ob6qIXbkqpr0IQIT4dyw3gfiLGRxtSnLm21Zo/edit?usp=sharing)
