@@ -9,3 +9,4 @@ Using your Student ID the price of admission is $18. BUT they have "pay-what-you
 * [Evan Jaenichen](https://docs.google.com/presentation/d/1PaVnzzDr0OfjajwdXh1DMztz7g4MNghuiskNk-4VDaM/edit?usp=sharing)
 * [Kaylin Cavan](https://docs.google.com/document/d/1e9E50EGJfhVvkj7LXkj1z1f03s4BGelUCuHjLLBOEsI/edit?usp=sharing)
 * [Erinn Halasinski](https://goo.gl/RkLFsU)
+* [Rachel Smith](https://docs.google.com/document/d/1pbnihTtMgHUjIB73DQsvtrvXfIkkcjMnIaeoaJVG8KI/edit?usp=sharing)
