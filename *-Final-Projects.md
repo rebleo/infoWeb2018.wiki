@@ -8,7 +8,7 @@ Note: Instead of a final project presentation you are required to write a blog p
 * [Antonio Hong site](http://storm.cis.fordham.edu/~yhong36/final%20project1/) | [blog](https://yiyang.home.blog/2018/12/13/my-final-project/)
 * Mariano Bulfamante - [Final Project](http://storm.cis.fordham.edu/~mbulfamante/) | [Blog Post](https://marianobulfamante.tumblr.com/post/181051551359/photos-site-map-wireframes-mockups-for-the)
 * Mikel Panlilio -[Final Project](http://storm.cis.fordham.edu/~epanlilio/RaplibsFinal_MikelPanlilio/) | [Blog Post](https://www.mikelpanlilio.com/blog/2018/12/13/final-project-reflection)
-* [Kasper](https://storm.cis.fordham.edu/~grispino/mobilenet/)
+* [Kasper](https://storm.cis.fordham.edu/~grispino/mobilenet/) NOTE: ONLY WORKS IN CHROME
 * Katie Mays | [Storm Server](http://storm.cis.fordham.edu/~kmays/WebProgramming/FinalProject/) + [Presentation](https://docs.google.com/document/d/16MGOB3xEKZIBocLQ6rqS88nl34Az7rcUlQIAV4nS6Q8/edit?usp=sharing)
 * [Isabella Cimato](http://storm.cis.fordham.edu/~icimato/final.html) | [Blog](https://docs.google.com/document/d/1TQzkBJDGh2wj3p7QGew7r7BpZ91flBVa3hklVmPi6KU/edit?usp=sharing)
 * Sumaia Akhand - [Final Project Site](http://storm.cis.fordham.edu/~suakhand/Finalproject/page1.html) | [Blog Post](https://sumaiasblog.wordpress.com/2018/12/14/final-project-hangman-game/)
