@@ -13,3 +13,4 @@ Using your Student ID the price of admission is $18. BUT they have "pay-what-you
 * [Leo](https://docs.google.com/document/d/16Znx3ngYay3hl1rZH_npfLSczDtA_azol_XYvXFH-y0/edit?usp=sharing)
 * [Ryan](http://storm.cis.fordham.edu/~rslattery3/Whitney/)
 * [Michaela](https://docs.google.com/document/d/1hYy9MlWUN712tBRD9cY1nhy9ThAc37wzt3eD9Anz6lk/edit)
+* [Isabella](https://docs.google.com/document/d/18nhamplLRWmAtiu7LGAvAxtPHPogmR3KRz4Nbkfd8lo/edit?usp=sharing)
